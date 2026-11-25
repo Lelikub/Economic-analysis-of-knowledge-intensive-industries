@@ -1,0 +1,323 @@
+{
+  "numerical_status": "PASS",
+  "visual_status": "PASS",
+  "figures": [
+    {
+      "filename": "01_costs.png",
+      "status": "PASS",
+      "finite_data": true,
+      "labels_inside_canvas": true,
+      "resolution_px": [
+        1634,
+        627
+      ],
+      "features": {
+        "largest_capex_item": "ПО",
+        "largest_opex_item": "Персонал"
+      },
+      "source_ranges": [
+        {
+          "min": 0.35,
+          "max": 1.3,
+          "count": 4
+        },
+        {
+          "min": 45.0,
+          "max": 230.0,
+          "count": 4
+        }
+      ],
+      "axes": [
+        {
+          "xlabel": "млн USD",
+          "ylabel": "",
+          "xlim": [
+            0.0,
+            1.7550000000000001
+          ],
+          "ylim": [
+            3.5900000000000003,
+            -0.5900000000000001
+          ]
+        },
+        {
+          "xlabel": "тыс. USD/год",
+          "ylabel": "",
+          "xlim": [
+            0.0,
+            310.5
+          ],
+          "ylim": [
+            3.5900000000000003,
+            -0.5900000000000001
+          ]
+        }
+      ],
+      "visual_review": "PASS: текущий PNG и его PDF-размещение просмотрены основным агентом"
+    },
+    {
+      "filename": "02_reliability_classifier.png",
+      "status": "PASS",
+      "finite_data": true,
+      "labels_inside_canvas": true,
+      "resolution_px": [
+        1634,
+        627
+      ],
+      "features": {
+        "hazard_monotonic": "increasing",
+        "hazard_min": [
+          0.0,
+          0.0
+        ],
+        "hazard_max": [
+          9750.0,
+          0.43131337979295165
+        ],
+        "no_interior_extrema": true
+      },
+      "source_ranges": [
+        {
+          "min": 0.0,
+          "max": 9750.0,
+          "count": 150
+        },
+        {
+          "min": 0.0,
+          "max": 0.43131337979295165,
+          "count": 150
+        },
+        {
+          "min": 20.0,
+          "max": 9930.0,
+          "count": 4
+        }
+      ],
+      "axes": [
+        {
+          "xlabel": "Наработка, ч",
+          "ylabel": "h(t), 1 / тыс. ч",
+          "xlim": [
+            -487.5,
+            10237.5
+          ],
+          "ylim": [
+            -0.021565668989647582,
+            0.4528790487825992
+          ]
+        },
+        {
+          "xlabel": "Прогноз",
+          "ylabel": "Факт",
+          "xlim": [
+            -0.5,
+            1.5
+          ],
+          "ylim": [
+            1.5,
+            -0.5
+          ]
+        }
+      ],
+      "visual_review": "PASS: текущий PNG и его PDF-размещение просмотрены основным агентом"
+    },
+    {
+      "filename": "03_NPV_Recall.png",
+      "status": "PASS",
+      "finite_data": true,
+      "labels_inside_canvas": true,
+      "resolution_px": [
+        1634,
+        627
+      ],
+      "features": {
+        "linearity": "affine, no inflections or asymptotes",
+        "minimum": [
+          0,
+          -21115517.38436922
+        ],
+        "maximum": [
+          1,
+          8303853.705693631
+        ],
+        "annual_break_even_recall": 0.6390206060606061,
+        "npv_zero_recall": 0.717741970748706,
+        "base": [
+          0.9,
+          5361916.596687346
+        ],
+        "fixed_fpr_60": [
+          0.6,
+          -3463894.7303315094
+        ],
+        "drift_mixed_years": [
+          0.6,
+          -18164632.6487059
+        ]
+      },
+      "source_ranges": [
+        {
+          "min": 0.0,
+          "max": 1.0,
+          "count": 201
+        },
+        {
+          "min": -21.11551738436922,
+          "max": 8.303853705693632,
+          "count": 201
+        }
+      ],
+      "axes": [
+        {
+          "xlabel": "Recall, доля выявленных дефектов",
+          "ylabel": "NPV за 5 лет, млн USD",
+          "xlim": [
+            -0.02,
+            1.02
+          ],
+          "ylim": [
+            -27.881972735083675,
+            15.070309056408089
+          ]
+        }
+      ],
+      "visual_review": "PASS: текущий PNG и его PDF-размещение просмотрены основным агентом"
+    },
+    {
+      "filename": "04_cash_flows.png",
+      "status": "PASS",
+      "finite_data": true,
+      "labels_inside_canvas": true,
+      "resolution_px": [
+        1634,
+        627
+      ],
+      "features": {
+        "base_dpp_years": 1.5963810972943184,
+        "drift_dpp_years": 1.5963810972943184,
+        "drift_payback_caveat": "first crossing does not imply final positive NPV"
+      },
+      "source_ranges": [
+        {
+          "min": 0.0,
+          "max": 5.0,
+          "count": 6
+        },
+        {
+          "min": -3.2,
+          "max": 2.3049568,
+          "count": 6
+        },
+        {
+          "min": -9.4731296,
+          "max": 2.3049568,
+          "count": 6
+        },
+        {
+          "min": -3.2,
+          "max": 5.361916596687346,
+          "count": 6
+        },
+        {
+          "min": -18.1646326487059,
+          "max": 0.7578002893299789,
+          "count": 6
+        }
+      ],
+      "axes": [
+        {
+          "xlabel": "Год",
+          "ylabel": "FCF, млн USD",
+          "xlim": [
+            -0.646,
+            5.646000000000001
+          ],
+          "ylim": [
+            -10.06203392,
+            2.89386112
+          ]
+        },
+        {
+          "xlabel": "Год",
+          "ylabel": "Накопленный приведённый FCF, млн USD",
+          "xlim": [
+            -0.25,
+            5.25
+          ],
+          "ylim": [
+            -19.340960110975562,
+            6.538244058957008
+          ]
+        }
+      ],
+      "visual_review": "PASS: текущий PNG и его PDF-размещение просмотрены основным агентом"
+    },
+    {
+      "filename": "05_drift.png",
+      "status": "PASS",
+      "finite_data": true,
+      "labels_inside_canvas": true,
+      "resolution_px": [
+        1634,
+        627
+      ],
+      "features": {
+        "npv_damage": 23526549.245393246,
+        "drift_annual_saving": -12138912.0
+      },
+      "source_ranges": [
+        {
+          "min": -18.1646326487059,
+          "max": 23.526549245393248,
+          "count": 3
+        }
+      ],
+      "axes": [
+        {
+          "xlabel": "млн USD",
+          "ylabel": "",
+          "xlim": [
+            -28.170516303289695,
+            33.53243289997704
+          ],
+          "ylim": [
+            2.5400000000000005,
+            -0.54
+          ]
+        }
+      ],
+      "visual_review": "PASS: текущий PNG и его PDF-размещение просмотрены основным агентом"
+    }
+  ],
+  "interactive": {
+    "status": "PASS",
+    "offline": true,
+    "point_count": 201,
+    "source": "recall_sensitivity.csv",
+    "features": {
+      "linearity": "affine, no inflections or asymptotes",
+      "minimum": [
+        0,
+        -21115517.38436922
+      ],
+      "maximum": [
+        1,
+        8303853.705693631
+      ],
+      "annual_break_even_recall": 0.6390206060606061,
+      "npv_zero_recall": 0.717741970748706,
+      "base": [
+        0.9,
+        5361916.596687346
+      ],
+      "fixed_fpr_60": [
+        0.6,
+        -3463894.7303315094
+      ],
+      "drift_mixed_years": [
+        0.6,
+        -18164632.6487059
+      ]
+    }
+  }
+}

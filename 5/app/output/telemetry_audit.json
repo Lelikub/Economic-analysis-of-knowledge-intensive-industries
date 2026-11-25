@@ -1,0 +1,214 @@
+{
+  "status": "PASS",
+  "row_count": 10200,
+  "rows_retained": 10200,
+  "rows_removed": 0,
+  "missing_values": 0,
+  "duplicate_ids": 0,
+  "duplicate_rows": 0,
+  "pump_count_observed": 140,
+  "dtype_schema": {
+    "ids": "int",
+    "pump_id": "str",
+    "sensors": "float",
+    "labels": "binary int"
+  },
+  "findings": [
+    {
+      "test_id": "numeric_finite",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Все числовые параметры конечны",
+      "value": null
+    },
+    {
+      "test_id": "integer_pumps",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Положительное целое pumps",
+      "value": 140
+    },
+    {
+      "test_id": "integer_cycles_per_pump",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Положительное целое cycles_per_pump",
+      "value": 250
+    },
+    {
+      "test_id": "integer_years",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Положительное целое years",
+      "value": 5
+    },
+    {
+      "test_id": "annual_failures",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Отказы согласованы с циклами",
+      "value": null
+    },
+    {
+      "test_id": "physical_params",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "β, η, годовой фонд >0",
+      "value": null
+    },
+    {
+      "test_id": "rates",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Допустимые финансовые ставки и качества",
+      "value": null
+    },
+    {
+      "test_id": "costs",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Неотрицательные затраты; положительная предотвращённая стоимость",
+      "value": null
+    },
+    {
+      "test_id": "cost_structure",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Наличие статей затрат и бюджета дрейфа",
+      "value": null
+    },
+    {
+      "test_id": "nonempty_telemetry",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Телеметрия не пуста",
+      "value": null
+    },
+    {
+      "test_id": "record_ids",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Уникальные положительные ID; это не время",
+      "value": null
+    },
+    {
+      "test_id": "pump_ids",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "ID насосов соответствуют парку",
+      "value": null
+    },
+    {
+      "test_id": "binary_labels",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Классы бинарные",
+      "value": null
+    },
+    {
+      "test_id": "telemetry_finite",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Нет NaN/Inf в телеметрии",
+      "value": null
+    },
+    {
+      "test_id": "telemetry_nonnegative",
+      "status": "PASS",
+      "severity": "BLOCKER",
+      "message": "Физически невозможные значения блокируют анализ",
+      "value": null
+    },
+    {
+      "test_id": "engineering_screen",
+      "status": "PASS",
+      "severity": "WARNING",
+      "message": "ASSUMPTION: вибрация ≤30 мм/с, температура ≤150°C, вакуум ≤1 Па, наработка ≤100000 ч; подозрения сохраняются",
+      "value": []
+    }
+  ],
+  "outlier_audit": {
+    "operating_hours": {
+      "unit": "hours",
+      "min": 100.1,
+      "max": 7799.2,
+      "mean": 3946.508950980392,
+      "median": 3936.0,
+      "q01": 175.87900000000002,
+      "q99": 7719.5,
+      "three_iqr_bounds": [
+        -9577.5,
+        17463.675000000003
+      ],
+      "outlier_count": 0,
+      "outliers_with_degradation": 0,
+      "action": "RETAIN: статистический выброс не доказывает ошибку датчика"
+    },
+    "vibration_rms_mm_s": {
+      "unit": "mm/s",
+      "min": 0.5,
+      "max": 5.639,
+      "mean": 1.651112156862745,
+      "median": 1.611,
+      "q01": 0.675,
+      "q99": 4.167170000000003,
+      "three_iqr_bounds": [
+        -0.2999999999999994,
+        3.5219999999999994
+      ],
+      "outlier_count": 171,
+      "outliers_with_degradation": 171,
+      "action": "RETAIN: статистический выброс не доказывает ошибку датчика"
+    },
+    "temperature_bearing_c": {
+      "unit": "°C",
+      "min": 38.0,
+      "max": 98.28,
+      "mean": 52.584316666666666,
+      "median": 52.01,
+      "q01": 38.0,
+      "q99": 82.08120000000002,
+      "three_iqr_bounds": [
+        18.580000000000013,
+        85.70999999999998
+      ],
+      "outlier_count": 58,
+      "outliers_with_degradation": 58,
+      "action": "RETAIN: статистический выброс не доказывает ошибку датчика"
+    },
+    "vacuum_chamber_pa": {
+      "unit": "Pa",
+      "min": 1.0000662301687879e-05,
+      "max": 0.00016022702468355244,
+      "mean": 1.2626650565550721e-05,
+      "median": 1.1436909067502743e-05,
+      "q01": 1.001852567515608e-05,
+      "q99": 3.54568711182981e-05,
+      "three_iqr_bounds": [
+        3.7255254320624315e-06,
+        1.974542993561654e-05
+      ],
+      "outlier_count": 237,
+      "outliers_with_degradation": 157,
+      "action": "RETAIN: статистический выброс не доказывает ошибку датчика"
+    },
+    "hazard_rate_calculated": {
+      "unit": "1/hour",
+      "min": 1.1211177561598232e-06,
+      "max": 0.0003226651080918132,
+      "mean": 0.00014200319683023497,
+      "median": 0.00013263512389344382,
+      "q01": 2.3327340790796086e-06,
+      "q99": 0.00031838518657115026,
+      "three_iqr_bounds": [
+        -0.0004480105658900061,
+        0.0007266659674837464
+      ],
+      "outlier_count": 0,
+      "outliers_with_degradation": 0,
+      "action": "RETAIN: статистический выброс не доказывает ошибку датчика"
+    }
+  },
+  "timestamp_interpretation": "record identifier, no time spacing inferred",
+  "sampling_caveat": "Телеметрия не является доказанным годовым потоком; частота деградаций не заменяет annual_failures_mean."
+}

@@ -1,0 +1,9 @@
+﻿type,item,value,unit,share,source
+CAPEX,edge_ai_hardware,1000000.0,USD,0.3125,variant_02_params.json#capex_structure_usd.edge_ai_hardware
+CAPEX,digital_twin_software_licenses,1300000.0,USD,0.40625,variant_02_params.json#capex_structure_usd.digital_twin_software_licenses
+CAPEX,isa95_system_integration,550000.0,USD,0.171875,variant_02_params.json#capex_structure_usd.isa95_system_integration
+CAPEX,cleanroom_iso_validation,350000.0,USD,0.109375,variant_02_params.json#capex_structure_usd.cleanroom_iso_validation
+OPEX,sensors_maintenance_annual,55000.0,USD/year,0.12222222222222222,variant_02_params.json#opex_structure_usd.sensors_maintenance_annual
+OPEX,software_cloud_subscription_annual,120000.0,USD/year,0.26666666666666666,variant_02_params.json#opex_structure_usd.software_cloud_subscription_annual
+OPEX,mlops_reliability_labor_annual,230000.0,USD/year,0.5111111111111111,variant_02_params.json#opex_structure_usd.mlops_reliability_labor_annual
+OPEX,sensor_recalibration_drift_annual,45000.0,USD/year,0.1,variant_02_params.json#opex_structure_usd.sensor_recalibration_drift_annual

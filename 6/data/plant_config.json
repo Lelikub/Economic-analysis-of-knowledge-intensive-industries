@@ -1,0 +1,41 @@
+{
+    "schema_version": "6.2.0",
+    "project_metadata": {
+        "facility_name": "Saxony-Anhalt Battery Recovery Hub (SBRH-45)",
+        "location": "Bitterfeld-Wolfen, Saxony-Anhalt, Germany",
+        "base_currency": "USD",
+        "calibration_date": "Autumn 2026",
+        "tax_note": "KSt 15% + Soli 0.825% + Gewerbesteuer ~14.2% = ~30.0%; Hebesatz зависит от муниципалитета"
+    },
+    "financial_parameters": {
+        "capex_usd": 115000000.0,
+        "fixed_opex_annual_usd": 16200000.0,
+        "nominal_capacity_tpa": 45000.0,
+        "wacc": 0.092,
+        "asset_lifetime_years": 12,
+        "corporate_tax_rate": 0.3,
+        "depreciation_method": "straight_line",
+        "salvage_value_usd": 0.0,
+        "working_capital_usd": 0.0,
+        "capacity_expansion_capex_proxy": "capex / nominal_capacity (slide 25, average proxy)"
+    },
+    "operational_unit_costs": {
+        "variable_process_cost_usd_per_ton": 860.0,
+        "secondary_scrap_revenue_usd_per_ton": 220.0,
+        "avoided_ghg_emissions_tco2_per_ton": 1.9,
+        "carbon_price_usd_per_tco2": 85.0,
+        "carbon_monetization_factor": 0.3,
+        "carbon_income_note": "монетизация предотвращённых выбросов через kappa; НЕ продажа квот EU ETS",
+        "epr_subsidy_usd_per_ton": 75.0
+    },
+    "logistics_framework": {
+        "c0_base_collection_cost_usd_per_ton": 130.0,
+        "baseline_adr_transport_usd_per_ton": 310.0,
+        "regional_waste_pool_tpa": 70000.0,
+        "collection_cost_model": "c(q) = c0 / (1 - q)",
+        "collection_cost_scope": "collection_only; ADR — константа на тонну",
+        "block1_cm_includes_baseline_collection": true,
+        "block3_margin_before_collection": "m = cm + c0",
+        "block3_fixed_costs_include_capital_annuity": true
+    }
+}

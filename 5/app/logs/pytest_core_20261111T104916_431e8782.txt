@@ -1,0 +1,63 @@
+.............................E.EEE                                       [100%]
+=================================== ERRORS ====================================
+_____________ ERROR at setup of test_harness_mutation_and_history _____________
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:707: in _rmtree_unsafe
+    os.rmdir(path)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+
+During handling of the above exception, another exception occurred:
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:852: in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:711: in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+_ ERROR at setup of test_development_red_does_not_block_independent_verification _
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:707: in _rmtree_unsafe
+    os.rmdir(path)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+
+During handling of the above exception, another exception occurred:
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:852: in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:711: in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+____________ ERROR at setup of test_altered_ground_truth_rejected _____________
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:707: in _rmtree_unsafe
+    os.rmdir(path)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+
+During handling of the above exception, another exception occurred:
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:852: in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:711: in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+_________ ERROR at setup of test_plot_geometry_ignores_undrawn_ticks __________
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:707: in _rmtree_unsafe
+    os.rmdir(path)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+
+During handling of the above exception, another exception occurred:
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:852: in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\shutil.py:711: in _rmtree_unsafe
+    onexc(os.rmdir, path, err)
+E   PermissionError: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+============================== warnings summary ===============================
+tests/test_core.py::test_harness_mutation_and_history
+tests/test_core.py::test_development_red_does_not_block_independent_verification
+tests/test_core.py::test_altered_ground_truth_rejected
+tests/test_core.py::test_plot_geometry_ignores_undrawn_ticks
+  C:\work\Economic analysis of knowledge‑intensive industries\.venv\Lib\site-packages\_pytest\pathlib.py:102: PytestWarning: (rm_rf) unknown function <built-in function scandir> when removing \\?\C:\work\Economic analysis of knowledge‑intensive industries\5\app\logs\pytest_tmp:
+  <class 'PermissionError'>: [WinError 5] Отказано в доступе: '\\\\?\\C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\pytest_tmp'
+    warnings.warn(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR tests/test_core.py::test_harness_mutation_and_history - PermissionError...
+ERROR tests/test_core.py::test_development_red_does_not_block_independent_verification
+ERROR tests/test_core.py::test_altered_ground_truth_rejected - PermissionErro...
+ERROR tests/test_core.py::test_plot_geometry_ignores_undrawn_ticks - Permissi...
+30 passed, 4 warnings, 4 errors in 0.75s
+

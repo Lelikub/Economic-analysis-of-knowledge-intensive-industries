@@ -1,0 +1,2588 @@
+{
+  "tco": {
+    "capex": 3200000.0,
+    "annual_opex": 450000.0,
+    "total": 4871555.175571753,
+    "nominal_total": 5450000.0,
+    "yearly": [
+      {
+        "year": 1,
+        "nominal_opex": 450000.0,
+        "discount_factor": 0.9025270758122743,
+        "discounted_opex": 406137.1841155234
+      },
+      {
+        "year": 2,
+        "nominal_opex": 450000.0,
+        "discount_factor": 0.8145551225742547,
+        "discounted_opex": 366549.8051584146
+      },
+      {
+        "year": 3,
+        "nominal_opex": 450000.0,
+        "discount_factor": 0.7351580528648507,
+        "discounted_opex": 330821.1237891828
+      },
+      {
+        "year": 4,
+        "nominal_opex": 450000.0,
+        "discount_factor": 0.6635000477119591,
+        "discounted_opex": 298575.0214703816
+      },
+      {
+        "year": 5,
+        "nominal_opex": 450000.0,
+        "discount_factor": 0.598826757862779,
+        "discounted_opex": 269472.0410382505
+      }
+    ],
+    "capex_shares": {
+      "edge_ai_hardware": 0.3125,
+      "digital_twin_software_licenses": 0.40625,
+      "isa95_system_integration": 0.171875,
+      "cleanroom_iso_validation": 0.109375
+    },
+    "opex_shares": {
+      "sensors_maintenance_annual": 0.12222222222222222,
+      "software_cloud_subscription_annual": 0.26666666666666666,
+      "mlops_reliability_labor_annual": 0.5111111111111111,
+      "sensor_recalibration_drift_annual": 0.1
+    }
+  },
+  "reliability": {
+    "hazard_4500": 0.00015785676488171344,
+    "survival_120_given_4500": 0.980912492847142,
+    "max_abs_residual": 0.0,
+    "mean_abs_residual": 0.0,
+    "max_rel_residual_pct": 0.0,
+    "curve": [
+      {
+        "hours": 0.0,
+        "hazard": 0.0,
+        "conditional_survival_120": 0.9999259611128746
+      },
+      {
+        "hours": 65.43624161073825,
+        "hazard": 6.451352639990229e-07,
+        "conditional_survival_120": 0.9998169029153385
+      },
+      {
+        "hours": 130.8724832214765,
+        "hazard": 1.5885093522483896e-06,
+        "conditional_survival_120": 0.9996866976547059
+      },
+      {
+        "hours": 196.30872483221475,
+        "hazard": 2.6909672533594095e-06,
+        "conditional_survival_120": 0.9995417417010284
+      },
+      {
+        "hours": 261.744966442953,
+        "hazard": 3.9113688291335126e-06,
+        "conditional_survival_120": 0.9993849895221495
+      },
+      {
+        "hours": 327.18120805369125,
+        "hazard": 5.227713606795716e-06,
+        "conditional_survival_120": 0.9992182547117366
+      },
+      {
+        "hours": 392.6174496644295,
+        "hazard": 6.625938600935101e-06,
+        "conditional_survival_120": 0.9990427900155521
+      },
+      {
+        "hours": 458.05369127516775,
+        "hazard": 8.096144180360473e-06,
+        "conditional_survival_120": 0.9988595233174725
+      },
+      {
+        "hours": 523.489932885906,
+        "hazard": 9.630919765038338e-06,
+        "conditional_survival_120": 0.9986691748895618
+      },
+      {
+        "hours": 588.9261744966443,
+        "hazard": 1.1224475180237013e-05,
+        "conditional_survival_120": 0.998472323146765
+      },
+      {
+        "hours": 654.3624161073825,
+        "hazard": 1.2872140803147495e-05,
+        "conditional_survival_120": 0.9982694447208851
+      },
+      {
+        "hours": 719.7986577181207,
+        "hazard": 1.4570057724769854e-05,
+        "conditional_survival_120": 0.9980609404271799
+      },
+      {
+        "hours": 785.234899328859,
+        "hazard": 1.631497458341536e-05,
+        "conditional_survival_120": 0.997847152904683
+      },
+      {
+        "hours": 850.6711409395973,
+        "hazard": 1.8104108331444477e-05,
+        "conditional_survival_120": 0.9976283790607656
+      },
+      {
+        "hours": 916.1073825503355,
+        "hazard": 1.9935045354571503e-05,
+        "conditional_survival_120": 0.9974048791253446
+      },
+      {
+        "hours": 981.5436241610737,
+        "hazard": 2.1805669153205647e-05,
+        "conditional_survival_120": 0.9971768834101152
+      },
+      {
+        "hours": 1046.979865771812,
+        "hazard": 2.3714106128200165e-05,
+        "conditional_survival_120": 0.9969445974657991
+      },
+      {
+        "hours": 1112.4161073825503,
+        "hazard": 2.5658684074479646e-05,
+        "conditional_survival_120": 0.9967082060915188
+      },
+      {
+        "hours": 1177.8523489932886,
+        "hazard": 2.7637899821754935e-05,
+        "conditional_survival_120": 0.9964678765029449
+      },
+      {
+        "hours": 1243.2885906040267,
+        "hazard": 2.9650393604176015e-05,
+        "conditional_survival_120": 0.9962237608717215
+      },
+      {
+        "hours": 1308.724832214765,
+        "hazard": 3.1694928475168364e-05,
+        "conditional_survival_120": 0.9959759983868114
+      },
+      {
+        "hours": 1374.1610738255033,
+        "hazard": 3.377037356906812e-05,
+        "conditional_survival_120": 0.9957247169467051
+      },
+      {
+        "hours": 1439.5973154362414,
+        "hazard": 3.587569033992669e-05,
+        "conditional_survival_120": 0.9954700345626871
+      },
+      {
+        "hours": 1505.0335570469797,
+        "hazard": 3.800992113542691e-05,
+        "conditional_survival_120": 0.9952120605331406
+      },
+      {
+        "hours": 1570.469798657718,
+        "hazard": 4.0172179624472246e-05,
+        "conditional_survival_120": 0.9949508964343905
+      },
+      {
+        "hours": 1635.9060402684563,
+        "hazard": 4.236164271236994e-05,
+        "conditional_survival_120": 0.9946866369630623
+      },
+      {
+        "hours": 1701.3422818791946,
+        "hazard": 4.457754366169804e-05,
+        "conditional_survival_120": 0.9944193706571461
+      },
+      {
+        "hours": 1766.7785234899327,
+        "hazard": 4.681916619924375e-05,
+        "conditional_survival_120": 0.9941491805171481
+      },
+      {
+        "hours": 1832.214765100671,
+        "hazard": 4.908583943611645e-05,
+        "conditional_survival_120": 0.9938761445442941
+      },
+      {
+        "hours": 1897.6510067114093,
+        "hazard": 5.1376933463590154e-05,
+        "conditional_survival_120": 0.9936003362093816
+      },
+      {
+        "hours": 1963.0872483221474,
+        "hazard": 5.36918555144334e-05,
+        "conditional_survival_120": 0.9933218248632608
+      },
+      {
+        "hours": 2028.5234899328857,
+        "hazard": 5.6030046600569016e-05,
+        "conditional_survival_120": 0.9930406760978827
+      },
+      {
+        "hours": 2093.959731543624,
+        "hazard": 5.8390978554404155e-05,
+        "conditional_survival_120": 0.9927569520652466
+      },
+      {
+        "hours": 2159.3959731543623,
+        "hazard": 6.077415141419299e-05,
+        "conditional_survival_120": 0.9924707117602978
+      },
+      {
+        "hours": 2224.8322147651006,
+        "hazard": 6.317909110415556e-05,
+        "conditional_survival_120": 0.9921820112728028
+      },
+      {
+        "hours": 2290.268456375839,
+        "hazard": 6.560534736838458e-05,
+        "conditional_survival_120": 0.9918909040124039
+      },
+      {
+        "hours": 2355.7046979865772,
+        "hazard": 6.805249192428008e-05,
+        "conditional_survival_120": 0.9915974409103808
+      },
+      {
+        "hours": 2421.140939597315,
+        "hazard": 7.052011680670548e-05,
+        "conditional_survival_120": 0.9913016706011056
+      },
+      {
+        "hours": 2486.5771812080534,
+        "hazard": 7.300783287851827e-05,
+        "conditional_survival_120": 0.9910036395857151
+      },
+      {
+        "hours": 2552.0134228187917,
+        "hazard": 7.551526848679926e-05,
+        "conditional_survival_120": 0.9907033923801656
+      },
+      {
+        "hours": 2617.44966442953,
+        "hazard": 7.804206824714045e-05,
+        "conditional_survival_120": 0.990400971649512
+      },
+      {
+        "hours": 2682.8859060402683,
+        "hazard": 8.05878919408768e-05,
+        "conditional_survival_120": 0.9900964183300056
+      },
+      {
+        "hours": 2748.3221476510066,
+        "hazard": 8.315241351225806e-05,
+        "conditional_survival_120": 0.9897897717403779
+      },
+      {
+        "hours": 2813.758389261745,
+        "hazard": 8.573532015432963e-05,
+        "conditional_survival_120": 0.989481069683504
+      },
+      {
+        "hours": 2879.194630872483,
+        "hazard": 8.833631147378584e-05,
+        "conditional_survival_120": 0.9891703485394762
+      },
+      {
+        "hours": 2944.630872483221,
+        "hazard": 9.095509872632644e-05,
+        "conditional_survival_120": 0.9888576433509907
+      },
+      {
+        "hours": 3010.0671140939594,
+        "hazard": 9.359140411512338e-05,
+        "conditional_survival_120": 0.9885429879018386
+      },
+      {
+        "hours": 3075.5033557046977,
+        "hazard": 9.624496014592534e-05,
+        "conditional_survival_120": 0.988226414789192
+      },
+      {
+        "hours": 3140.939597315436,
+        "hazard": 9.891550903311495e-05,
+        "conditional_survival_120": 0.9879079554902985
+      },
+      {
+        "hours": 3206.3758389261743,
+        "hazard": 0.00010160280215171126,
+        "conditional_survival_120": 0.9875876404241201
+      },
+      {
+        "hours": 3271.8120805369126,
+        "hazard": 0.00010430659953089527,
+        "conditional_survival_120": 0.9872654990083964
+      },
+      {
+        "hours": 3337.248322147651,
+        "hazard": 0.00010702666938514134,
+        "conditional_survival_120": 0.9869415597125554
+      },
+      {
+        "hours": 3402.6845637583892,
+        "hazard": 0.00010976278767947724,
+        "conditional_survival_120": 0.9866158501068467
+      },
+      {
+        "hours": 3468.120805369127,
+        "hazard": 0.0001125147377257779,
+        "conditional_survival_120": 0.9862883969080367
+      },
+      {
+        "hours": 3533.5570469798654,
+        "hazard": 0.00011528230980733217,
+        "conditional_survival_120": 0.9859592260219635
+      },
+      {
+        "hours": 3598.9932885906037,
+        "hazard": 0.00011806530082921302,
+        "conditional_survival_120": 0.9856283625832226
+      },
+      {
+        "hours": 3664.429530201342,
+        "hazard": 0.00012086351399224068,
+        "conditional_survival_120": 0.9852958309922246
+      },
+      {
+        "hours": 3729.8657718120803,
+        "hazard": 0.0001236767584885513,
+        "conditional_survival_120": 0.9849616549498421
+      },
+      {
+        "hours": 3795.3020134228186,
+        "hazard": 0.000126504849216985,
+        "conditional_survival_120": 0.984625857489842
+      },
+      {
+        "hours": 3860.738255033557,
+        "hazard": 0.00012934760651668226,
+        "conditional_survival_120": 0.9842884610092807
+      },
+      {
+        "hours": 3926.174496644295,
+        "hazard": 0.00013220485591743423,
+        "conditional_survival_120": 0.9839494872970216
+      },
+      {
+        "hours": 3991.610738255033,
+        "hazard": 0.00013507642790547048,
+        "conditional_survival_120": 0.9836089575605206
+      },
+      {
+        "hours": 4057.0469798657714,
+        "hazard": 0.0001379621577034917,
+        "conditional_survival_120": 0.9832668924510098
+      },
+      {
+        "hours": 4122.48322147651,
+        "hazard": 0.0001408618850638648,
+        "conditional_survival_120": 0.9829233120872031
+      },
+      {
+        "hours": 4187.919463087248,
+        "hazard": 0.00014377545407399497,
+        "conditional_survival_120": 0.982578236077627
+      },
+      {
+        "hours": 4253.355704697986,
+        "hazard": 0.0001467027129729794,
+        "conditional_survival_120": 0.9822316835416804
+      },
+      {
+        "hours": 4318.791946308725,
+        "hazard": 0.00014964351397872346,
+        "conditional_survival_120": 0.981883673129514
+      },
+      {
+        "hours": 4384.2281879194625,
+        "hazard": 0.00015259771312477327,
+        "conditional_survival_120": 0.9815342230408085
+      },
+      {
+        "hours": 4449.664429530201,
+        "hazard": 0.0001555651701061812,
+        "conditional_survival_120": 0.9811833510425338
+      },
+      {
+        "hours": 4515.100671140939,
+        "hazard": 0.00015854574813377805,
+        "conditional_survival_120": 0.9808310744857532
+      },
+      {
+        "hours": 4580.536912751678,
+        "hazard": 0.00016153931379627853,
+        "conditional_survival_120": 0.98047741032154
+      },
+      {
+        "hours": 4645.973154362416,
+        "hazard": 0.00016454573692969198,
+        "conditional_survival_120": 0.9801223751160649
+      },
+      {
+        "hours": 4711.4093959731545,
+        "hazard": 0.0001675648904935549,
+        "conditional_survival_120": 0.9797659850649079
+      },
+      {
+        "hours": 4776.845637583892,
+        "hazard": 0.00017059665045353721,
+        "conditional_survival_120": 0.9794082560066446
+      },
+      {
+        "hours": 4842.28187919463,
+        "hazard": 0.0001736408956700128,
+        "conditional_survival_120": 0.9790492034357542
+      },
+      {
+        "hours": 4907.718120805369,
+        "hazard": 0.00017669750779221308,
+        "conditional_survival_120": 0.9786888425148903
+      },
+      {
+        "hours": 4973.154362416107,
+        "hazard": 0.0001797663711576141,
+        "conditional_survival_120": 0.978327188086555
+      },
+      {
+        "hours": 5038.5906040268455,
+        "hazard": 0.00018284737269623236,
+        "conditional_survival_120": 0.9779642546842123
+      },
+      {
+        "hours": 5104.026845637583,
+        "hazard": 0.00018594040183952864,
+        "conditional_survival_120": 0.977600056542875
+      },
+      {
+        "hours": 5169.463087248322,
+        "hazard": 0.00018904535043364265,
+        "conditional_survival_120": 0.9772346076091954
+      },
+      {
+        "hours": 5234.89932885906,
+        "hazard": 0.0001921621126566993,
+        "conditional_survival_120": 0.9768679215510923
+      },
+      {
+        "hours": 5300.335570469798,
+        "hazard": 0.00019529058493994753,
+        "conditional_survival_120": 0.9765000117669341
+      },
+      {
+        "hours": 5365.771812080537,
+        "hazard": 0.00019843066589250851,
+        "conditional_survival_120": 0.9761308913943139
+      },
+      {
+        "hours": 5431.2080536912745,
+        "hazard": 0.00020158225622952583,
+        "conditional_survival_120": 0.9757605733184291
+      },
+      {
+        "hours": 5496.644295302013,
+        "hazard": 0.00020474525870352566,
+        "conditional_survival_120": 0.9753890701800961
+      },
+      {
+        "hours": 5562.080536912751,
+        "hazard": 0.00020791957803880471,
+        "conditional_survival_120": 0.9750163943834127
+      },
+      {
+        "hours": 5627.51677852349,
+        "hazard": 0.00021110512086868142,
+        "conditional_survival_120": 0.9746425581030964
+      },
+      {
+        "hours": 5692.953020134228,
+        "hazard": 0.00021430179567545033,
+        "conditional_survival_120": 0.974267573291507
+      },
+      {
+        "hours": 5758.389261744966,
+        "hazard": 0.00021750951273289573,
+        "conditional_survival_120": 0.9738914516853765
+      },
+      {
+        "hours": 5823.825503355704,
+        "hazard": 0.0002207281840512265,
+        "conditional_survival_120": 0.9735142048122598
+      },
+      {
+        "hours": 5889.261744966442,
+        "hazard": 0.00022395772332430418,
+        "conditional_survival_120": 0.9731358439967205
+      },
+      {
+        "hours": 5954.697986577181,
+        "hazard": 0.0002271980458790448,
+        "conditional_survival_120": 0.9727563803662649
+      },
+      {
+        "hours": 6020.134228187919,
+        "hazard": 0.00023044906862688106,
+        "conditional_survival_120": 0.9723758248570403
+      },
+      {
+        "hours": 6085.5704697986575,
+        "hazard": 0.00023371071001718064,
+        "conditional_survival_120": 0.9719941882193048
+      },
+      {
+        "hours": 6151.006711409395,
+        "hazard": 0.0002369828899925202,
+        "conditional_survival_120": 0.9716114810226831
+      },
+      {
+        "hours": 6216.442953020134,
+        "hazard": 0.00024026552994572373,
+        "conditional_survival_120": 0.9712277136612193
+      },
+      {
+        "hours": 6281.879194630872,
+        "hazard": 0.00024355855267857608,
+        "conditional_survival_120": 0.9708428963582338
+      },
+      {
+        "hours": 6347.31543624161,
+        "hazard": 0.0002468618823621312,
+        "conditional_survival_120": 0.9704570391709972
+      },
+      {
+        "hours": 6412.751677852349,
+        "hazard": 0.0002501754444985363,
+        "conditional_survival_120": 0.9700701519952266
+      },
+      {
+        "hours": 6478.1879194630865,
+        "hazard": 0.00025349916588429964,
+        "conditional_survival_120": 0.9696822445694158
+      },
+      {
+        "hours": 6543.624161073825,
+        "hazard": 0.00025683297457493434,
+        "conditional_survival_120": 0.9692933264790052
+      },
+      {
+        "hours": 6609.060402684563,
+        "hazard": 0.00026017679985091086,
+        "conditional_survival_120": 0.9689034071603996
+      },
+      {
+        "hours": 6674.496644295302,
+        "hazard": 0.0002635305721848603,
+        "conditional_survival_120": 0.9685124959048408
+      },
+      {
+        "hours": 6739.93288590604,
+        "hazard": 0.0002668942232099679,
+        "conditional_survival_120": 0.9681206018621414
+      },
+      {
+        "hours": 6805.3691275167785,
+        "hazard": 0.00027026768568950515,
+        "conditional_survival_120": 0.967727734044287
+      },
+      {
+        "hours": 6870.805369127516,
+        "hazard": 0.0002736508934874457,
+        "conditional_survival_120": 0.9673339013289108
+      },
+      {
+        "hours": 6936.241610738254,
+        "hazard": 0.0002770437815401199,
+        "conditional_survival_120": 0.9669391124626484
+      },
+      {
+        "hours": 7001.677852348993,
+        "hazard": 0.00028044628582885955,
+        "conditional_survival_120": 0.9665433760643768
+      },
+      {
+        "hours": 7067.114093959731,
+        "hazard": 0.00028385834335358965,
+        "conditional_survival_120": 0.9661467006283426
+      },
+      {
+        "hours": 7132.5503355704695,
+        "hazard": 0.000287279892107327,
+        "conditional_survival_120": 0.9657490945271853
+      },
+      {
+        "hours": 7197.986577181207,
+        "hazard": 0.000290710871051545,
+        "conditional_survival_120": 0.9653505660148582
+      },
+      {
+        "hours": 7263.422818791946,
+        "hazard": 0.00029415122009236874,
+        "conditional_survival_120": 0.9649511232294531
+      },
+      {
+        "hours": 7328.859060402684,
+        "hazard": 0.00029760088005756444,
+        "conditional_survival_120": 0.9645507741959325
+      },
+      {
+        "hours": 7394.295302013422,
+        "hazard": 0.00030105979267429025,
+        "conditional_survival_120": 0.9641495268287719
+      },
+      {
+        "hours": 7459.731543624161,
+        "hazard": 0.00030452790054757674,
+        "conditional_survival_120": 0.9637473889345178
+      },
+      {
+        "hours": 7525.1677852348985,
+        "hazard": 0.00030800514713950623,
+        "conditional_survival_120": 0.9633443682142616
+      },
+      {
+        "hours": 7590.604026845637,
+        "hazard": 0.0003114914767490641,
+        "conditional_survival_120": 0.962940472266039
+      },
+      {
+        "hours": 7656.040268456375,
+        "hazard": 0.00031498683449263185,
+        "conditional_survival_120": 0.9625357085871494
+      },
+      {
+        "hours": 7721.476510067114,
+        "hazard": 0.0003184911662850997,
+        "conditional_survival_120": 0.9621300845764071
+      },
+      {
+        "hours": 7786.912751677852,
+        "hazard": 0.0003220044188215711,
+        "conditional_survival_120": 0.9617236075363186
+      },
+      {
+        "hours": 7852.34899328859,
+        "hazard": 0.00032552653955963745,
+        "conditional_survival_120": 0.9613162846751977
+      },
+      {
+        "hours": 7917.785234899328,
+        "hazard": 0.0003290574767021994,
+        "conditional_survival_120": 0.9609081231092121
+      },
+      {
+        "hours": 7983.221476510066,
+        "hazard": 0.0003325971791808147,
+        "conditional_survival_120": 0.9604991298643727
+      },
+      {
+        "hours": 8048.657718120805,
+        "hazard": 0.0003361455966395514,
+        "conditional_survival_120": 0.9600893118784579
+      },
+      {
+        "hours": 8114.093959731543,
+        "hazard": 0.0003397026794193282,
+        "conditional_survival_120": 0.9596786760028868
+      },
+      {
+        "hours": 8179.5302013422815,
+        "hazard": 0.0003432683785427211,
+        "conditional_survival_120": 0.9592672290045324
+      },
+      {
+        "hours": 8244.96644295302,
+        "hazard": 0.00034684264569922167,
+        "conditional_survival_120": 0.9588549775674843
+      },
+      {
+        "hours": 8310.402684563758,
+        "hazard": 0.00035042543323092826,
+        "conditional_survival_120": 0.9584419282947616
+      },
+      {
+        "hours": 8375.838926174496,
+        "hazard": 0.0003540166941186549,
+        "conditional_survival_120": 0.9580280877099733
+      },
+      {
+        "hours": 8441.275167785234,
+        "hazard": 0.00035761638196844163,
+        "conditional_survival_120": 0.9576134622589327
+      },
+      {
+        "hours": 8506.711409395972,
+        "hazard": 0.00036122445099845266,
+        "conditional_survival_120": 0.9571980583112285
+      },
+      {
+        "hours": 8572.147651006711,
+        "hazard": 0.00036484085602624805,
+        "conditional_survival_120": 0.9567818821617483
+      },
+      {
+        "hours": 8637.58389261745,
+        "hazard": 0.0003684655524564145,
+        "conditional_survival_120": 0.9563649400321618
+      },
+      {
+        "hours": 8703.020134228187,
+        "hazard": 0.00037209849626854466,
+        "conditional_survival_120": 0.955947238072363
+      },
+      {
+        "hours": 8768.456375838925,
+        "hazard": 0.0003757396440055496,
+        "conditional_survival_120": 0.9555287823618712
+      },
+      {
+        "hours": 8833.892617449665,
+        "hazard": 0.00037938895276229596,
+        "conditional_survival_120": 0.9551095789111965
+      },
+      {
+        "hours": 8899.328859060402,
+        "hazard": 0.00038304638017455314,
+        "conditional_survival_120": 0.9546896336631663
+      },
+      {
+        "hours": 8964.76510067114,
+        "hazard": 0.0003867118844082436,
+        "conditional_survival_120": 0.9542689524942164
+      },
+      {
+        "hours": 9030.201342281878,
+        "hazard": 0.0003903854241489821,
+        "conditional_survival_120": 0.9538475412156497
+      },
+      {
+        "hours": 9095.637583892616,
+        "hazard": 0.00039406695859189634,
+        "conditional_survival_120": 0.9534254055748594
+      },
+      {
+        "hours": 9161.073825503356,
+        "hazard": 0.00039775644743171926,
+        "conditional_survival_120": 0.9530025512565208
+      },
+      {
+        "hours": 9226.510067114094,
+        "hazard": 0.0004014538508531427,
+        "conditional_survival_120": 0.9525789838837527
+      },
+      {
+        "hours": 9291.946308724831,
+        "hazard": 0.00040515912952142504,
+        "conditional_survival_120": 0.9521547090192489
+      },
+      {
+        "hours": 9357.38255033557,
+        "hazard": 0.000408872244573244,
+        "conditional_survival_120": 0.9517297321663785
+      },
+      {
+        "hours": 9422.818791946309,
+        "hazard": 0.00041259315760778554,
+        "conditional_survival_120": 0.9513040587702616
+      },
+      {
+        "hours": 9488.255033557047,
+        "hazard": 0.00041632183067806256,
+        "conditional_survival_120": 0.9508776942188153
+      },
+      {
+        "hours": 9553.691275167785,
+        "hazard": 0.0004200582262824556,
+        "conditional_survival_120": 0.950450643843774
+      },
+      {
+        "hours": 9619.127516778522,
+        "hazard": 0.0004238023073564678,
+        "conditional_survival_120": 0.9500229129216841
+      },
+      {
+        "hours": 9684.56375838926,
+        "hazard": 0.00042755403726468734,
+        "conditional_survival_120": 0.9495945066748752
+      },
+      {
+        "hours": 9750.0,
+        "hazard": 0.00043131337979295165,
+        "conditional_survival_120": 0.9491654302724055
+      }
+    ]
+  },
+  "classifier": {
+    "tp": 180,
+    "tn": 9930,
+    "fp": 70,
+    "fn": 20,
+    "recall": 0.9,
+    "fpr": 0.007,
+    "precision": 0.72,
+    "f_beta": 0.8894117647058822,
+    "beta_cost": 4.47213595499958,
+    "statuses": {
+      "recall": "PASS",
+      "fpr": "PASS",
+      "precision": "PASS",
+      "f_beta": "PASS"
+    }
+  },
+  "baseline_economics": {
+    "recall": 0.9,
+    "fpr": 0.007,
+    "cycles": 35000,
+    "normal_cycles": 34978,
+    "expected_tp": 19.8,
+    "expected_fp": 244.846,
+    "expected_fn": 2.1999999999999993,
+    "tp_cost": 594000.0,
+    "fp_cost": 5876304.0,
+    "fn_cost": 1055999.9999999998,
+    "reactive_cost": 10560000.0,
+    "avoided_cost": 8910000.0,
+    "opex": 450000.0,
+    "annual_saving": 2583696.0,
+    "recall_star": 0.6390206060606061,
+    "threshold_status": "ATTAINABLE"
+  },
+  "empirical_economics": {
+    "recall": 0.9,
+    "fpr": 0.007,
+    "cycles": 35000,
+    "normal_cycles": 34978,
+    "expected_tp": 19.8,
+    "expected_fp": 244.846,
+    "expected_fn": 2.1999999999999993,
+    "tp_cost": 594000.0,
+    "fp_cost": 5876304.0,
+    "fn_cost": 1055999.9999999998,
+    "reactive_cost": 10560000.0,
+    "avoided_cost": 8910000.0,
+    "opex": 450000.0,
+    "annual_saving": 2583696.0,
+    "recall_star": 0.6390206060606061,
+    "threshold_status": "ATTAINABLE"
+  },
+  "investments": {
+    "base": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 2080285.9205776171,
+          "cumulative_discounted": -1119714.0794223829
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1877514.3687523617,
+          "cumulative_discounted": 757800.2893299789
+        },
+        {
+          "year": 3,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": 1694507.553025597,
+          "cumulative_discounted": 2452307.842355576
+        },
+        {
+          "year": 4,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": 1529338.9467740045,
+          "cumulative_discounted": 3981646.7891295804
+        },
+        {
+          "year": 5,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": 1380269.8075577656,
+          "cumulative_discounted": 5361916.596687346
+        }
+      ],
+      "npv": 5361916.596687346,
+      "irr": 0.663805256834,
+      "irr_status": "PASS",
+      "dpp": 1.5963810972943184,
+      "dpp_status": "PASS"
+    },
+    "drift": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 2080285.9205776171,
+          "cumulative_discounted": -1119714.0794223829
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1877514.3687523617,
+          "cumulative_discounted": 757800.2893299789
+        },
+        {
+          "year": 3,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": -6964247.511272382,
+          "cumulative_discounted": -6206447.221942403
+        },
+        {
+          "year": 4,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": -6285421.941581572,
+          "cumulative_discounted": -12491869.163523976
+        },
+        {
+          "year": 5,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": -5672763.485181924,
+          "cumulative_discounted": -18164632.6487059
+        }
+      ],
+      "npv": -18164632.6487059,
+      "irr": null,
+      "irr_status": "NOT_COMPUTABLE",
+      "dpp": 1.5963810972943184,
+      "dpp_status": "PASS"
+    },
+    "nwc_one_time": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 2080285.9205776171,
+          "cumulative_discounted": -1119714.0794223829
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1787913.3052691936,
+          "cumulative_discounted": 668199.2258468107
+        },
+        {
+          "year": 3,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": 1613640.1672104634,
+          "cumulative_discounted": 2281839.393057274
+        },
+        {
+          "year": 4,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": 1456353.941525689,
+          "cumulative_discounted": 3738193.334582963
+        },
+        {
+          "year": 5,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": 1314398.86419286,
+          "cumulative_discounted": 5052592.198775823
+        }
+      ],
+      "npv": 5052592.198775822,
+      "irr": 0.641874740518,
+      "irr_status": "PASS",
+      "dpp": 1.626268665333186,
+      "dpp_status": "PASS"
+    },
+    "nwc_zero": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 1981007.9422382668,
+          "cumulative_discounted": -1218992.0577617332
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1787913.3052691936,
+          "cumulative_discounted": 568921.2475074604
+        },
+        {
+          "year": 3,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": 1613640.1672104634,
+          "cumulative_discounted": 2182561.414717924
+        },
+        {
+          "year": 4,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": 1456353.941525689,
+          "cumulative_discounted": 3638915.356243613
+        },
+        {
+          "year": 5,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -0.0,
+          "fcf": 2194956.8,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": 1314398.86419286,
+          "cumulative_discounted": 4953314.220436473
+        }
+      ],
+      "npv": 4953314.220436472,
+      "irr": 0.625477495228,
+      "irr_status": "PASS",
+      "dpp": 1.6817959540707137,
+      "dpp_status": "PASS"
+    },
+    "empirical_rates_scenario": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 2080285.9205776171,
+          "cumulative_discounted": -1119714.0794223829
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1877514.3687523617,
+          "cumulative_discounted": 757800.2893299789
+        },
+        {
+          "year": 3,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": 1694507.553025597,
+          "cumulative_discounted": 2452307.842355576
+        },
+        {
+          "year": 4,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": 1529338.9467740045,
+          "cumulative_discounted": 3981646.7891295804
+        },
+        {
+          "year": 5,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": 1380269.8075577656,
+          "cumulative_discounted": 5361916.596687346
+        }
+      ],
+      "npv": 5361916.596687346,
+      "irr": 0.663805256834,
+      "irr_status": "PASS",
+      "dpp": 1.5963810972943184,
+      "dpp_status": "PASS"
+    }
+  },
+  "drift": {
+    "start_year": 3,
+    "annual_economics": [
+      {
+        "recall": 0.9,
+        "fpr": 0.007,
+        "cycles": 35000,
+        "normal_cycles": 34978,
+        "expected_tp": 19.8,
+        "expected_fp": 244.846,
+        "expected_fn": 2.1999999999999993,
+        "tp_cost": 594000.0,
+        "fp_cost": 5876304.0,
+        "fn_cost": 1055999.9999999998,
+        "reactive_cost": 10560000.0,
+        "avoided_cost": 8910000.0,
+        "opex": 450000.0,
+        "annual_saving": 2583696.0,
+        "recall_star": 0.6390206060606061,
+        "threshold_status": "ATTAINABLE"
+      },
+      {
+        "recall": 0.9,
+        "fpr": 0.007,
+        "cycles": 35000,
+        "normal_cycles": 34978,
+        "expected_tp": 19.8,
+        "expected_fp": 244.846,
+        "expected_fn": 2.1999999999999993,
+        "tp_cost": 594000.0,
+        "fp_cost": 5876304.0,
+        "fn_cost": 1055999.9999999998,
+        "reactive_cost": 10560000.0,
+        "avoided_cost": 8910000.0,
+        "opex": 450000.0,
+        "annual_saving": 2583696.0,
+        "recall_star": 0.6390206060606061,
+        "threshold_status": "ATTAINABLE"
+      },
+      {
+        "recall": 0.6,
+        "fpr": 0.021,
+        "cycles": 35000,
+        "normal_cycles": 34978,
+        "expected_tp": 13.2,
+        "expected_fp": 734.538,
+        "expected_fn": 8.8,
+        "tp_cost": 396000.0,
+        "fp_cost": 17628912.0,
+        "fn_cost": 4224000.0,
+        "reactive_cost": 10560000.0,
+        "avoided_cost": 5940000.0,
+        "opex": 450000.0,
+        "annual_saving": -12138912.0,
+        "recall_star": 1.8261527272727274,
+        "threshold_status": "UNATTAINABLE"
+      },
+      {
+        "recall": 0.6,
+        "fpr": 0.021,
+        "cycles": 35000,
+        "normal_cycles": 34978,
+        "expected_tp": 13.2,
+        "expected_fp": 734.538,
+        "expected_fn": 8.8,
+        "tp_cost": 396000.0,
+        "fp_cost": 17628912.0,
+        "fn_cost": 4224000.0,
+        "reactive_cost": 10560000.0,
+        "avoided_cost": 5940000.0,
+        "opex": 450000.0,
+        "annual_saving": -12138912.0,
+        "recall_star": 1.8261527272727274,
+        "threshold_status": "UNATTAINABLE"
+      },
+      {
+        "recall": 0.6,
+        "fpr": 0.021,
+        "cycles": 35000,
+        "normal_cycles": 34978,
+        "expected_tp": 13.2,
+        "expected_fp": 734.538,
+        "expected_fn": 8.8,
+        "tp_cost": 396000.0,
+        "fp_cost": 17628912.0,
+        "fn_cost": 4224000.0,
+        "reactive_cost": 10560000.0,
+        "avoided_cost": 5940000.0,
+        "opex": 450000.0,
+        "annual_saving": -12138912.0,
+        "recall_star": 1.8261527272727274,
+        "threshold_status": "UNATTAINABLE"
+      }
+    ],
+    "investment": {
+      "flows": [
+        {
+          "year": 0,
+          "benefit": 0,
+          "depreciation": 0,
+          "tax_on_benefit": 0,
+          "tax_shield": 0,
+          "delta_nwc": 0,
+          "fcf": -3200000.0,
+          "discount_factor": 1,
+          "discounted_fcf": -3200000.0,
+          "cumulative_discounted": -3200000.0
+        },
+        {
+          "year": 1,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.9025270758122743,
+          "discounted_fcf": 2080285.9205776171,
+          "cumulative_discounted": -1119714.0794223829
+        },
+        {
+          "year": 2,
+          "benefit": 2583696.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": 516739.2,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": 2304956.8,
+          "discount_factor": 0.8145551225742547,
+          "discounted_fcf": 1877514.3687523617,
+          "cumulative_discounted": 757800.2893299789
+        },
+        {
+          "year": 3,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.7351580528648507,
+          "discounted_fcf": -6964247.511272382,
+          "cumulative_discounted": -6206447.221942403
+        },
+        {
+          "year": 4,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.6635000477119591,
+          "discounted_fcf": -6285421.941581572,
+          "cumulative_discounted": -12491869.163523976
+        },
+        {
+          "year": 5,
+          "benefit": -12138912.0,
+          "depreciation": 640000.0,
+          "tax_on_benefit": -2427782.4,
+          "tax_shield": 128000.0,
+          "delta_nwc": -110000.0,
+          "fcf": -9473129.6,
+          "discount_factor": 0.598826757862779,
+          "discounted_fcf": -5672763.485181924,
+          "cumulative_discounted": -18164632.6487059
+        }
+      ],
+      "npv": -18164632.6487059,
+      "irr": null,
+      "irr_status": "NOT_COMPUTABLE",
+      "dpp": 1.5963810972943184,
+      "dpp_status": "PASS"
+    },
+    "nominal_operating_damage": 44167824.0,
+    "nominal_after_tax_damage": 35334259.2,
+    "npv_damage": 23526549.245393246,
+    "npv_damage_pct": 438.77126436334765,
+    "budget_already_in_opex": 45000.0,
+    "after_tax_budget_pv_affected": 71909.45490382519,
+    "required_recovery_fraction_for_45000_extra": 0.003056523681130408,
+    "recovery_sensitivity": [
+      {
+        "fraction_recovered": 0.0,
+        "extra_budget_usd_per_affected_year": 0.0,
+        "incremental_npv": 0.0
+      },
+      {
+        "fraction_recovered": 0.0,
+        "extra_budget_usd_per_affected_year": 45000.0,
+        "incremental_npv": -71909.45490382519
+      },
+      {
+        "fraction_recovered": 0.0,
+        "extra_budget_usd_per_affected_year": 250000.0,
+        "incremental_npv": -399496.9716879177
+      },
+      {
+        "fraction_recovered": 0.01,
+        "extra_budget_usd_per_affected_year": 0.0,
+        "incremental_npv": 235265.49245393247
+      },
+      {
+        "fraction_recovered": 0.01,
+        "extra_budget_usd_per_affected_year": 45000.0,
+        "incremental_npv": 163356.03755010728
+      },
+      {
+        "fraction_recovered": 0.01,
+        "extra_budget_usd_per_affected_year": 250000.0,
+        "incremental_npv": -164231.47923398524
+      },
+      {
+        "fraction_recovered": 0.25,
+        "extra_budget_usd_per_affected_year": 0.0,
+        "incremental_npv": 5881637.311348312
+      },
+      {
+        "fraction_recovered": 0.25,
+        "extra_budget_usd_per_affected_year": 45000.0,
+        "incremental_npv": 5809727.856444486
+      },
+      {
+        "fraction_recovered": 0.25,
+        "extra_budget_usd_per_affected_year": 250000.0,
+        "incremental_npv": 5482140.339660394
+      },
+      {
+        "fraction_recovered": 0.5,
+        "extra_budget_usd_per_affected_year": 0.0,
+        "incremental_npv": 11763274.622696623
+      },
+      {
+        "fraction_recovered": 0.5,
+        "extra_budget_usd_per_affected_year": 45000.0,
+        "incremental_npv": 11691365.167792797
+      },
+      {
+        "fraction_recovered": 0.5,
+        "extra_budget_usd_per_affected_year": 250000.0,
+        "incremental_npv": 11363777.651008705
+      },
+      {
+        "fraction_recovered": 1.0,
+        "extra_budget_usd_per_affected_year": 0.0,
+        "incremental_npv": 23526549.245393246
+      },
+      {
+        "fraction_recovered": 1.0,
+        "extra_budget_usd_per_affected_year": 45000.0,
+        "incremental_npv": 23454639.79048942
+      },
+      {
+        "fraction_recovered": 1.0,
+        "extra_budget_usd_per_affected_year": 250000.0,
+        "incremental_npv": 23127052.27370533
+      }
+    ]
+  },
+  "recall_npv_zero": 0.717741970748706,
+  "recall_sensitivity": [
+    {
+      "recall": 0.0,
+      "npv": -21115517.38436922
+    },
+    {
+      "recall": 0.005,
+      "npv": -20968420.528918907
+    },
+    {
+      "recall": 0.01,
+      "npv": -20821323.673468594
+    },
+    {
+      "recall": 0.015,
+      "npv": -20674226.81801828
+    },
+    {
+      "recall": 0.02,
+      "npv": -20527129.962567963
+    },
+    {
+      "recall": 0.025,
+      "npv": -20380033.10711765
+    },
+    {
+      "recall": 0.03,
+      "npv": -20232936.251667336
+    },
+    {
+      "recall": 0.035,
+      "npv": -20085839.396217022
+    },
+    {
+      "recall": 0.04,
+      "npv": -19938742.54076671
+    },
+    {
+      "recall": 0.045,
+      "npv": -19791645.68531639
+    },
+    {
+      "recall": 0.05,
+      "npv": -19644548.829866078
+    },
+    {
+      "recall": 0.055,
+      "npv": -19497451.974415764
+    },
+    {
+      "recall": 0.06,
+      "npv": -19350355.11896545
+    },
+    {
+      "recall": 0.065,
+      "npv": -19203258.263515133
+    },
+    {
+      "recall": 0.07,
+      "npv": -19056161.408064824
+    },
+    {
+      "recall": 0.075,
+      "npv": -18909064.552614506
+    },
+    {
+      "recall": 0.08,
+      "npv": -18761967.697164193
+    },
+    {
+      "recall": 0.085,
+      "npv": -18614870.84171388
+    },
+    {
+      "recall": 0.09,
+      "npv": -18467773.986263566
+    },
+    {
+      "recall": 0.095,
+      "npv": -18320677.13081325
+    },
+    {
+      "recall": 0.1,
+      "npv": -18173580.275362935
+    },
+    {
+      "recall": 0.105,
+      "npv": -18026483.41991262
+    },
+    {
+      "recall": 0.11,
+      "npv": -17879386.564462308
+    },
+    {
+      "recall": 0.115,
+      "npv": -17732289.709011994
+    },
+    {
+      "recall": 0.12,
+      "npv": -17585192.853561677
+    },
+    {
+      "recall": 0.125,
+      "npv": -17438095.998111364
+    },
+    {
+      "recall": 0.13,
+      "npv": -17290999.14266105
+    },
+    {
+      "recall": 0.135,
+      "npv": -17143902.287210736
+    },
+    {
+      "recall": 0.14,
+      "npv": -16996805.431760423
+    },
+    {
+      "recall": 0.145,
+      "npv": -16849708.576310106
+    },
+    {
+      "recall": 0.15,
+      "npv": -16702611.720859794
+    },
+    {
+      "recall": 0.155,
+      "npv": -16555514.865409479
+    },
+    {
+      "recall": 0.16,
+      "npv": -16408418.009959165
+    },
+    {
+      "recall": 0.165,
+      "npv": -16261321.15450885
+    },
+    {
+      "recall": 0.17,
+      "npv": -16114224.299058536
+    },
+    {
+      "recall": 0.17500000000000002,
+      "npv": -15967127.443608223
+    },
+    {
+      "recall": 0.18,
+      "npv": -15820030.588157907
+    },
+    {
+      "recall": 0.185,
+      "npv": -15672933.732707594
+    },
+    {
+      "recall": 0.19,
+      "npv": -15525836.877257278
+    },
+    {
+      "recall": 0.195,
+      "npv": -15378740.021806965
+    },
+    {
+      "recall": 0.2,
+      "npv": -15231643.166356651
+    },
+    {
+      "recall": 0.20500000000000002,
+      "npv": -15084546.310906336
+    },
+    {
+      "recall": 0.21,
+      "npv": -14937449.455456022
+    },
+    {
+      "recall": 0.215,
+      "npv": -14790352.600005709
+    },
+    {
+      "recall": 0.22,
+      "npv": -14643255.744555393
+    },
+    {
+      "recall": 0.225,
+      "npv": -14496158.88910508
+    },
+    {
+      "recall": 0.23,
+      "npv": -14349062.033654764
+    },
+    {
+      "recall": 0.23500000000000001,
+      "npv": -14201965.17820445
+    },
+    {
+      "recall": 0.24,
+      "npv": -14054868.32275414
+    },
+    {
+      "recall": 0.245,
+      "npv": -13907771.467303822
+    },
+    {
+      "recall": 0.25,
+      "npv": -13760674.611853508
+    },
+    {
+      "recall": 0.255,
+      "npv": -13613577.756403195
+    },
+    {
+      "recall": 0.26,
+      "npv": -13466480.900952877
+    },
+    {
+      "recall": 0.265,
+      "npv": -13319384.045502566
+    },
+    {
+      "recall": 0.27,
+      "npv": -13172287.19005225
+    },
+    {
+      "recall": 0.275,
+      "npv": -13025190.334601935
+    },
+    {
+      "recall": 0.28,
+      "npv": -12878093.479151623
+    },
+    {
+      "recall": 0.28500000000000003,
+      "npv": -12730996.623701308
+    },
+    {
+      "recall": 0.29,
+      "npv": -12583899.768250994
+    },
+    {
+      "recall": 0.295,
+      "npv": -12436802.91280068
+    },
+    {
+      "recall": 0.3,
+      "npv": -12289706.057350365
+    },
+    {
+      "recall": 0.305,
+      "npv": -12142609.201900052
+    },
+    {
+      "recall": 0.31,
+      "npv": -11995512.346449737
+    },
+    {
+      "recall": 0.315,
+      "npv": -11848415.490999423
+    },
+    {
+      "recall": 0.32,
+      "npv": -11701318.635549108
+    },
+    {
+      "recall": 0.325,
+      "npv": -11554221.780098794
+    },
+    {
+      "recall": 0.33,
+      "npv": -11407124.924648479
+    },
+    {
+      "recall": 0.335,
+      "npv": -11260028.069198165
+    },
+    {
+      "recall": 0.34,
+      "npv": -11112931.213747852
+    },
+    {
+      "recall": 0.34500000000000003,
+      "npv": -10965834.358297536
+    },
+    {
+      "recall": 0.35000000000000003,
+      "npv": -10818737.50284722
+    },
+    {
+      "recall": 0.355,
+      "npv": -10671640.64739691
+    },
+    {
+      "recall": 0.36,
+      "npv": -10524543.791946594
+    },
+    {
+      "recall": 0.365,
+      "npv": -10377446.936496282
+    },
+    {
+      "recall": 0.37,
+      "npv": -10230350.081045965
+    },
+    {
+      "recall": 0.375,
+      "npv": -10083253.225595651
+    },
+    {
+      "recall": 0.38,
+      "npv": -9936156.370145338
+    },
+    {
+      "recall": 0.385,
+      "npv": -9789059.514695022
+    },
+    {
+      "recall": 0.39,
+      "npv": -9641962.659244709
+    },
+    {
+      "recall": 0.395,
+      "npv": -9494865.803794393
+    },
+    {
+      "recall": 0.4,
+      "npv": -9347768.948344078
+    },
+    {
+      "recall": 0.405,
+      "npv": -9200672.092893766
+    },
+    {
+      "recall": 0.41000000000000003,
+      "npv": -9053575.23744345
+    },
+    {
+      "recall": 0.41500000000000004,
+      "npv": -8906478.381993135
+    },
+    {
+      "recall": 0.42,
+      "npv": -8759381.526542824
+    },
+    {
+      "recall": 0.425,
+      "npv": -8612284.671092508
+    },
+    {
+      "recall": 0.43,
+      "npv": -8465187.815642195
+    },
+    {
+      "recall": 0.435,
+      "npv": -8318090.96019188
+    },
+    {
+      "recall": 0.44,
+      "npv": -8170994.104741566
+    },
+    {
+      "recall": 0.445,
+      "npv": -8023897.249291252
+    },
+    {
+      "recall": 0.45,
+      "npv": -7876800.393840938
+    },
+    {
+      "recall": 0.455,
+      "npv": -7729703.538390623
+    },
+    {
+      "recall": 0.46,
+      "npv": -7582606.682940309
+    },
+    {
+      "recall": 0.465,
+      "npv": -7435509.8274899945
+    },
+    {
+      "recall": 0.47000000000000003,
+      "npv": -7288412.972039681
+    },
+    {
+      "recall": 0.47500000000000003,
+      "npv": -7141316.116589363
+    },
+    {
+      "recall": 0.48,
+      "npv": -6994219.261139055
+    },
+    {
+      "recall": 0.485,
+      "npv": -6847122.405688737
+    },
+    {
+      "recall": 0.49,
+      "npv": -6700025.550238423
+    },
+    {
+      "recall": 0.495,
+      "npv": -6552928.694788109
+    },
+    {
+      "recall": 0.5,
+      "npv": -6405831.839337794
+    },
+    {
+      "recall": 0.505,
+      "npv": -6258734.98388748
+    },
+    {
+      "recall": 0.51,
+      "npv": -6111638.128437166
+    },
+    {
+      "recall": 0.515,
+      "npv": -5964541.272986852
+    },
+    {
+      "recall": 0.52,
+      "npv": -5817444.417536534
+    },
+    {
+      "recall": 0.525,
+      "npv": -5670347.562086224
+    },
+    {
+      "recall": 0.53,
+      "npv": -5523250.706635909
+    },
+    {
+      "recall": 0.535,
+      "npv": -5376153.851185592
+    },
+    {
+      "recall": 0.54,
+      "npv": -5229056.99573528
+    },
+    {
+      "recall": 0.545,
+      "npv": -5081960.140284967
+    },
+    {
+      "recall": 0.55,
+      "npv": -4934863.284834649
+    },
+    {
+      "recall": 0.555,
+      "npv": -4787766.429384338
+    },
+    {
+      "recall": 0.56,
+      "npv": -4640669.573934023
+    },
+    {
+      "recall": 0.5650000000000001,
+      "npv": -4493572.718483706
+    },
+    {
+      "recall": 0.5700000000000001,
+      "npv": -4346475.863033395
+    },
+    {
+      "recall": 0.5750000000000001,
+      "npv": -4199379.007583078
+    },
+    {
+      "recall": 0.58,
+      "npv": -4052282.1521327663
+    },
+    {
+      "recall": 0.585,
+      "npv": -3905185.296682452
+    },
+    {
+      "recall": 0.59,
+      "npv": -3758088.4412321406
+    },
+    {
+      "recall": 0.595,
+      "npv": -3610991.5857818234
+    },
+    {
+      "recall": 0.6,
+      "npv": -3463894.7303315094
+    },
+    {
+      "recall": 0.605,
+      "npv": -3316797.8748811977
+    },
+    {
+      "recall": 0.61,
+      "npv": -3169701.019430881
+    },
+    {
+      "recall": 0.615,
+      "npv": -3022604.1639805664
+    },
+    {
+      "recall": 0.62,
+      "npv": -2875507.3085302524
+    },
+    {
+      "recall": 0.625,
+      "npv": -2728410.453079938
+    },
+    {
+      "recall": 0.63,
+      "npv": -2581313.5976296235
+    },
+    {
+      "recall": 0.635,
+      "npv": -2434216.7421793095
+    },
+    {
+      "recall": 0.64,
+      "npv": -2287119.886728995
+    },
+    {
+      "recall": 0.645,
+      "npv": -2140023.031278678
+    },
+    {
+      "recall": 0.65,
+      "npv": -1992926.1758283668
+    },
+    {
+      "recall": 0.655,
+      "npv": -1845829.3203780525
+    },
+    {
+      "recall": 0.66,
+      "npv": -1698732.4649277353
+    },
+    {
+      "recall": 0.665,
+      "npv": -1551635.6094774236
+    },
+    {
+      "recall": 0.67,
+      "npv": -1404538.7540271096
+    },
+    {
+      "recall": 0.675,
+      "npv": -1257441.8985767926
+    },
+    {
+      "recall": 0.68,
+      "npv": -1110345.043126481
+    },
+    {
+      "recall": 0.685,
+      "npv": -963248.1876761666
+    },
+    {
+      "recall": 0.6900000000000001,
+      "npv": -816151.3322258499
+    },
+    {
+      "recall": 0.6950000000000001,
+      "npv": -669054.4767755382
+    },
+    {
+      "recall": 0.7000000000000001,
+      "npv": -521957.6213252213
+    },
+    {
+      "recall": 0.705,
+      "npv": -374860.76587490947
+    },
+    {
+      "recall": 0.71,
+      "npv": -227763.9104245954
+    },
+    {
+      "recall": 0.715,
+      "npv": -80667.05497428414
+    },
+    {
+      "recall": 0.72,
+      "npv": 66429.80047603324
+    },
+    {
+      "recall": 0.725,
+      "npv": 213526.65592634736
+    },
+    {
+      "recall": 0.73,
+      "npv": 360623.51137665904
+    },
+    {
+      "recall": 0.735,
+      "npv": 507720.3668269733
+    },
+    {
+      "recall": 0.74,
+      "npv": 654817.2222772929
+    },
+    {
+      "recall": 0.745,
+      "npv": 801914.0777276044
+    },
+    {
+      "recall": 0.75,
+      "npv": 949010.9331779187
+    },
+    {
+      "recall": 0.755,
+      "npv": 1096107.7886282331
+    },
+    {
+      "recall": 0.76,
+      "npv": 1243204.6440785443
+    },
+    {
+      "recall": 0.765,
+      "npv": 1390301.4995288642
+    },
+    {
+      "recall": 0.77,
+      "npv": 1537398.3549791784
+    },
+    {
+      "recall": 0.775,
+      "npv": 1684495.21042949
+    },
+    {
+      "recall": 0.78,
+      "npv": 1831592.0658798045
+    },
+    {
+      "recall": 0.785,
+      "npv": 1978688.9213301186
+    },
+    {
+      "recall": 0.79,
+      "npv": 2125785.7767804353
+    },
+    {
+      "recall": 0.795,
+      "npv": 2272882.63223075
+    },
+    {
+      "recall": 0.8,
+      "npv": 2419979.487681064
+    },
+    {
+      "recall": 0.805,
+      "npv": 2567076.3431313755
+    },
+    {
+      "recall": 0.81,
+      "npv": 2714173.1985816895
+    },
+    {
+      "recall": 0.8150000000000001,
+      "npv": 2861270.054032004
+    },
+    {
+      "recall": 0.8200000000000001,
+      "npv": 3008366.909482321
+    },
+    {
+      "recall": 0.8250000000000001,
+      "npv": 3155463.7649326352
+    },
+    {
+      "recall": 0.8300000000000001,
+      "npv": 3302560.6203829492
+    },
+    {
+      "recall": 0.835,
+      "npv": 3449657.4758332586
+    },
+    {
+      "recall": 0.84,
+      "npv": 3596754.3312835754
+    },
+    {
+      "recall": 0.845,
+      "npv": 3743851.1867338894
+    },
+    {
+      "recall": 0.85,
+      "npv": 3890948.042184204
+    },
+    {
+      "recall": 0.855,
+      "npv": 4038044.8976345183
+    },
+    {
+      "recall": 0.86,
+      "npv": 4185141.7530848323
+    },
+    {
+      "recall": 0.865,
+      "npv": 4332238.608535146
+    },
+    {
+      "recall": 0.87,
+      "npv": 4479335.463985461
+    },
+    {
+      "recall": 0.875,
+      "npv": 4626432.319435774
+    },
+    {
+      "recall": 0.88,
+      "npv": 4773529.174886089
+    },
+    {
+      "recall": 0.885,
+      "npv": 4920626.030336403
+    },
+    {
+      "recall": 0.89,
+      "npv": 5067722.885786717
+    },
+    {
+      "recall": 0.895,
+      "npv": 5214819.741237031
+    },
+    {
+      "recall": 0.9,
+      "npv": 5361916.596687346
+    },
+    {
+      "recall": 0.905,
+      "npv": 5509013.452137661
+    },
+    {
+      "recall": 0.91,
+      "npv": 5656110.307587976
+    },
+    {
+      "recall": 0.915,
+      "npv": 5803207.163038296
+    },
+    {
+      "recall": 0.92,
+      "npv": 5950304.018488605
+    },
+    {
+      "recall": 0.925,
+      "npv": 6097400.873938918
+    },
+    {
+      "recall": 0.93,
+      "npv": 6244497.729389233
+    },
+    {
+      "recall": 0.935,
+      "npv": 6391594.584839547
+    },
+    {
+      "recall": 0.9400000000000001,
+      "npv": 6538691.4402898615
+    },
+    {
+      "recall": 0.9450000000000001,
+      "npv": 6685788.295740182
+    },
+    {
+      "recall": 0.9500000000000001,
+      "npv": 6832885.151190495
+    },
+    {
+      "recall": 0.9550000000000001,
+      "npv": 6979982.006640805
+    },
+    {
+      "recall": 0.96,
+      "npv": 7127078.862091113
+    },
+    {
+      "recall": 0.965,
+      "npv": 7274175.717541433
+    },
+    {
+      "recall": 0.97,
+      "npv": 7421272.572991747
+    },
+    {
+      "recall": 0.975,
+      "npv": 7568369.428442061
+    },
+    {
+      "recall": 0.98,
+      "npv": 7715466.283892376
+    },
+    {
+      "recall": 0.985,
+      "npv": 7862563.13934269
+    },
+    {
+      "recall": 0.99,
+      "npv": 8009659.994793004
+    },
+    {
+      "recall": 0.995,
+      "npv": 8156756.850243318
+    },
+    {
+      "recall": 1.0,
+      "npv": 8303853.705693632
+    }
+  ],
+  "sensitivities": [
+    {
+      "depreciation_years": 3,
+      "nwc_mode": "annual",
+      "npv": 5409596.60034723,
+      "irr": 0.682513376918,
+      "dpp": 1.5355347095381897
+    },
+    {
+      "depreciation_years": 3,
+      "nwc_mode": "one_time",
+      "npv": 5100272.202435708,
+      "irr": 0.660545078617,
+      "dpp": 1.561368623033701
+    },
+    {
+      "depreciation_years": 3,
+      "nwc_mode": "none",
+      "npv": 5000994.224096358,
+      "irr": 0.643753276043,
+      "dpp": 1.6148179618780678
+    },
+    {
+      "depreciation_years": 5,
+      "nwc_mode": "annual",
+      "npv": 5361916.596687346,
+      "irr": 0.663805256834,
+      "dpp": 1.5963810972943184
+    },
+    {
+      "depreciation_years": 5,
+      "nwc_mode": "one_time",
+      "npv": 5052592.198775822,
+      "irr": 0.641874740518,
+      "dpp": 1.626268665333186
+    },
+    {
+      "depreciation_years": 5,
+      "nwc_mode": "none",
+      "npv": 4953314.220436472,
+      "irr": 0.625477495228,
+      "dpp": 1.6817959540707137
+    },
+    {
+      "depreciation_years": 7,
+      "nwc_mode": "annual",
+      "npv": 5226069.572894849,
+      "irr": 0.651100905573,
+      "dpp": 1.6238595197631325
+    },
+    {
+      "depreciation_years": 7,
+      "nwc_mode": "one_time",
+      "npv": 4916745.174983326,
+      "irr": 0.628961604054,
+      "dpp": 1.6556539101821723
+    },
+    {
+      "depreciation_years": 7,
+      "nwc_mode": "none",
+      "npv": 4817467.1966439765,
+      "irr": 0.612655143989,
+      "dpp": 1.7121220467871434
+    }
+  ],
+  "provenance": {
+    "fleet.pumps": {
+      "value": 140,
+      "unit": "units",
+      "source_file": "variant_02_params.json",
+      "path": "fleet_specs.pumps_count_units"
+    },
+    "fleet.cycles_per_pump": {
+      "value": 250,
+      "unit": "cycles/pump/year",
+      "source_file": "variant_02_params.json",
+      "path": "fleet_specs.cycles_per_unit_annual"
+    },
+    "fleet.annual_hours": {
+      "value": 8760.0,
+      "unit": "hours/year",
+      "source_file": "variant_02_params.json",
+      "path": "fleet_specs.annual_fund_hours"
+    },
+    "fleet.years": {
+      "value": 5,
+      "unit": "years",
+      "source_file": "variant_02_params.json",
+      "path": "fleet_specs.planning_horizon_years"
+    },
+    "financial.wacc": {
+      "value": 0.108,
+      "unit": "fraction",
+      "source_file": "variant_02_params.json",
+      "path": "financial_macro.wacc"
+    },
+    "financial.tax": {
+      "value": 0.2,
+      "unit": "fraction",
+      "source_file": "variant_02_params.json",
+      "path": "financial_macro.profit_tax_rate"
+    },
+    "financial.nwc_inflow": {
+      "value": 110000.0,
+      "unit": "USD/year",
+      "source_file": "variant_02_params.json",
+      "path": "working_capital_impact.annual_nwc_inflow_usd"
+    },
+    "weibull.beta": {
+      "value": 2.3,
+      "unit": "dimensionless",
+      "source_file": "variant_02_params.json",
+      "path": "weibull_distribution.shape_parameter_beta"
+    },
+    "weibull.eta": {
+      "value": 7500.0,
+      "unit": "hours",
+      "source_file": "variant_02_params.json",
+      "path": "weibull_distribution.scale_parameter_eta_hours"
+    },
+    "weibull.annual_failures": {
+      "value": 22,
+      "unit": "events/year",
+      "source_file": "variant_02_params.json",
+      "path": "weibull_distribution.annual_failures_mean"
+    },
+    "economics.catastrophic": {
+      "value": 480000.0,
+      "unit": "USD/event",
+      "source_file": "variant_02_params.json",
+      "path": "confusion_matrix_economics.cost_catastrophic_usd"
+    },
+    "economics.false_positive": {
+      "value": 24000.0,
+      "unit": "USD/event",
+      "source_file": "variant_02_params.json",
+      "path": "confusion_matrix_economics.cost_fp_usd"
+    },
+    "economics.planned": {
+      "value": 30000.0,
+      "unit": "USD/event",
+      "source_file": "variant_02_params.json",
+      "path": "confusion_matrix_economics.cost_plan_usd"
+    },
+    "economics.recall": {
+      "value": 0.9,
+      "unit": "fraction",
+      "source_file": "variant_02_params.json",
+      "path": "confusion_matrix_economics.baseline_recall"
+    },
+    "economics.fpr": {
+      "value": 0.007,
+      "unit": "fraction",
+      "source_file": "variant_02_params.json",
+      "path": "confusion_matrix_economics.target_fpr"
+    },
+    "capex_structure_usd.edge_ai_hardware": {
+      "value": 1000000.0,
+      "unit": "USD",
+      "source_file": "variant_02_params.json",
+      "path": "capex_structure_usd.edge_ai_hardware"
+    },
+    "capex_structure_usd.digital_twin_software_licenses": {
+      "value": 1300000.0,
+      "unit": "USD",
+      "source_file": "variant_02_params.json",
+      "path": "capex_structure_usd.digital_twin_software_licenses"
+    },
+    "capex_structure_usd.isa95_system_integration": {
+      "value": 550000.0,
+      "unit": "USD",
+      "source_file": "variant_02_params.json",
+      "path": "capex_structure_usd.isa95_system_integration"
+    },
+    "capex_structure_usd.cleanroom_iso_validation": {
+      "value": 350000.0,
+      "unit": "USD",
+      "source_file": "variant_02_params.json",
+      "path": "capex_structure_usd.cleanroom_iso_validation"
+    },
+    "opex_structure_usd.sensors_maintenance_annual": {
+      "value": 55000.0,
+      "unit": "USD/year",
+      "source_file": "variant_02_params.json",
+      "path": "opex_structure_usd.sensors_maintenance_annual"
+    },
+    "opex_structure_usd.software_cloud_subscription_annual": {
+      "value": 120000.0,
+      "unit": "USD/year",
+      "source_file": "variant_02_params.json",
+      "path": "opex_structure_usd.software_cloud_subscription_annual"
+    },
+    "opex_structure_usd.mlops_reliability_labor_annual": {
+      "value": 230000.0,
+      "unit": "USD/year",
+      "source_file": "variant_02_params.json",
+      "path": "opex_structure_usd.mlops_reliability_labor_annual"
+    },
+    "opex_structure_usd.sensor_recalibration_drift_annual": {
+      "value": 45000.0,
+      "unit": "USD/year",
+      "source_file": "variant_02_params.json",
+      "path": "opex_structure_usd.sensor_recalibration_drift_annual"
+    },
+    "telemetry.timestamp_id": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "timestamp_id",
+      "unit": "record_id"
+    },
+    "telemetry.pump_id": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "pump_id",
+      "unit": "pump_id"
+    },
+    "telemetry.operating_hours": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "operating_hours",
+      "unit": "hours"
+    },
+    "telemetry.vibration_rms_mm_s": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "vibration_rms_mm_s",
+      "unit": "mm/s"
+    },
+    "telemetry.temperature_bearing_c": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "temperature_bearing_c",
+      "unit": "°C"
+    },
+    "telemetry.vacuum_chamber_pa": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "vacuum_chamber_pa",
+      "unit": "Pa"
+    },
+    "telemetry.hazard_rate_calculated": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "hazard_rate_calculated",
+      "unit": "1/hour"
+    },
+    "telemetry.actual_degradation_state": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "actual_degradation_state",
+      "unit": "binary"
+    },
+    "telemetry.predictor_alarm_flag": {
+      "source_file": "variant_02_telemetry.csv",
+      "path": "predictor_alarm_flag",
+      "unit": "binary"
+    }
+  }
+}

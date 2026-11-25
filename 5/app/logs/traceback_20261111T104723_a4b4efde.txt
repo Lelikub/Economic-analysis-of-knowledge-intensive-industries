@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\work\Economic analysis of knowledge‑intensive industries\5\app\src\orchestrator.py", line 126, in run
+    if self.manifest['docx']['status']!='PASS': raise ValueError('DOCX structural gate failed')
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: DOCX structural gate failed

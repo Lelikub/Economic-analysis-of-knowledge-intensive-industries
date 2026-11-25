@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "engine": "Microsoft Word COM",
+  "page_count": 7,
+  "pdf_pages": 7,
+  "captions": [
+    {
+      "text": "Рисунок 1. Структура первоначальных и текущих затрат.",
+      "page": 2
+    },
+    {
+      "text": "Рисунок 2. Интенсивность отказов и фактическая матрица ошибок.",
+      "page": 3
+    },
+    {
+      "text": "Рисунок 3. NPV(Recall): годовая и инвестиционная безубыточность.",
+      "page": 4
+    },
+    {
+      "text": "Рисунок 4. Свободный денежный поток и накопленный приведённый поток.",
+      "page": 5
+    },
+    {
+      "text": "Рисунок 5. Потеря стоимости при деградации качества.",
+      "page": 6
+    }
+  ],
+  "images": [
+    {
+      "page": 2,
+      "width_points": 484.70001220703125,
+      "height_points": 185.9499969482422
+    },
+    {
+      "page": 3,
+      "width_points": 484.70001220703125,
+      "height_points": 185.9499969482422
+    },
+    {
+      "page": 4,
+      "width_points": 484.70001220703125,
+      "height_points": 185.9499969482422
+    },
+    {
+      "page": 5,
+      "width_points": 484.70001220703125,
+      "height_points": 185.9499969482422
+    },
+    {
+      "page": 6,
+      "width_points": 484.70001220703125,
+      "height_points": 185.9499969482422
+    }
+  ],
+  "caption_image_same_page": true,
+  "nonempty_pages": true,
+  "pdf": "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\output\\Управленческий_доклад_ЭА_5.pdf",
+  "visual_status": "PASS"
+}

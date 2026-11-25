@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\work\Economic analysis of knowledge‑intensive industries\5\app\src\orchestrator.py", line 112, in run
+    if not VerificationService().verify(data,result,self.h): raise ValueError('Independent verification failed')
+                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Independent verification failed

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\work\Economic analysis of knowledge‑intensive industries\5\app\src\orchestrator.py", line 116, in run
+    self.run_pytest('test_core.py','pytest_core')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\Economic analysis of knowledge‑intensive industries\5\app\src\orchestrator.py", line 98, in run_pytest
+    if result['status']!='PASS': raise RuntimeError(stage+' failed; see '+str(log))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: pytest_core failed; see C:\work\Economic analysis of knowledge‑intensive industries\5\app\logs\pytest_core_20261111T104916_431e8782.txt

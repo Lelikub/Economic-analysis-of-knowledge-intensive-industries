@@ -1,0 +1,50 @@
+{
+    "_meta": {
+        "grade_basis": "w_i — массовая доля в СУХОЙ ЧЁРНОЙ МАССЕ; выручка на тонну ЛОМА использует beta",
+        "revenue_formula": "M(p) = beta * sum_i w_i * y_i * k_i * p_i",
+        "payables_base": "alpha * M(p) (стоимость извлекаемых металлов, с y_i)",
+        "Li_product": "LCE (Li2CO3); k = M(Li2CO3)/(2*M(Li)) = 5.323"
+    },
+    "NMC811": {
+        "description": "Lithium Nickel Manganese Cobalt Oxide 811",
+        "black_mass_yield_beta": 0.44,
+        "elements": {
+            "Ni": {
+                "grade_w": 0.27,
+                "yield_y": 0.96,
+                "stoichiometric_k": 1.0
+            },
+            "Co": {
+                "grade_w": 0.035,
+                "yield_y": 0.95,
+                "stoichiometric_k": 1.0
+            },
+            "Li": {
+                "grade_w": 0.04,
+                "yield_y": 0.82,
+                "stoichiometric_k": 5.323
+            }
+        }
+    },
+    "LFP": {
+        "description": "Lithium Iron Phosphate (LiFePO4)",
+        "black_mass_yield_beta": 0.4,
+        "elements": {
+            "Ni": {
+                "grade_w": 0.0,
+                "yield_y": 0.0,
+                "stoichiometric_k": 1.0
+            },
+            "Co": {
+                "grade_w": 0.0,
+                "yield_y": 0.0,
+                "stoichiometric_k": 1.0
+            },
+            "Li": {
+                "grade_w": 0.014,
+                "yield_y": 0.82,
+                "stoichiometric_k": 5.323
+            }
+        }
+    }
+}

@@ -1,0 +1,185 @@
+{
+  "fleet.pumps": {
+    "value": 140,
+    "unit": "units",
+    "source_file": "variant_02_params.json",
+    "path": "fleet_specs.pumps_count_units"
+  },
+  "fleet.cycles_per_pump": {
+    "value": 250,
+    "unit": "cycles/pump/year",
+    "source_file": "variant_02_params.json",
+    "path": "fleet_specs.cycles_per_unit_annual"
+  },
+  "fleet.annual_hours": {
+    "value": 8760.0,
+    "unit": "hours/year",
+    "source_file": "variant_02_params.json",
+    "path": "fleet_specs.annual_fund_hours"
+  },
+  "fleet.years": {
+    "value": 5,
+    "unit": "years",
+    "source_file": "variant_02_params.json",
+    "path": "fleet_specs.planning_horizon_years"
+  },
+  "financial.wacc": {
+    "value": 0.108,
+    "unit": "fraction",
+    "source_file": "variant_02_params.json",
+    "path": "financial_macro.wacc"
+  },
+  "financial.tax": {
+    "value": 0.2,
+    "unit": "fraction",
+    "source_file": "variant_02_params.json",
+    "path": "financial_macro.profit_tax_rate"
+  },
+  "financial.nwc_inflow": {
+    "value": 110000.0,
+    "unit": "USD/year",
+    "source_file": "variant_02_params.json",
+    "path": "working_capital_impact.annual_nwc_inflow_usd"
+  },
+  "weibull.beta": {
+    "value": 2.3,
+    "unit": "dimensionless",
+    "source_file": "variant_02_params.json",
+    "path": "weibull_distribution.shape_parameter_beta"
+  },
+  "weibull.eta": {
+    "value": 7500.0,
+    "unit": "hours",
+    "source_file": "variant_02_params.json",
+    "path": "weibull_distribution.scale_parameter_eta_hours"
+  },
+  "weibull.annual_failures": {
+    "value": 22,
+    "unit": "events/year",
+    "source_file": "variant_02_params.json",
+    "path": "weibull_distribution.annual_failures_mean"
+  },
+  "economics.catastrophic": {
+    "value": 480000.0,
+    "unit": "USD/event",
+    "source_file": "variant_02_params.json",
+    "path": "confusion_matrix_economics.cost_catastrophic_usd"
+  },
+  "economics.false_positive": {
+    "value": 24000.0,
+    "unit": "USD/event",
+    "source_file": "variant_02_params.json",
+    "path": "confusion_matrix_economics.cost_fp_usd"
+  },
+  "economics.planned": {
+    "value": 30000.0,
+    "unit": "USD/event",
+    "source_file": "variant_02_params.json",
+    "path": "confusion_matrix_economics.cost_plan_usd"
+  },
+  "economics.recall": {
+    "value": 0.9,
+    "unit": "fraction",
+    "source_file": "variant_02_params.json",
+    "path": "confusion_matrix_economics.baseline_recall"
+  },
+  "economics.fpr": {
+    "value": 0.007,
+    "unit": "fraction",
+    "source_file": "variant_02_params.json",
+    "path": "confusion_matrix_economics.target_fpr"
+  },
+  "capex_structure_usd.edge_ai_hardware": {
+    "value": 1000000.0,
+    "unit": "USD",
+    "source_file": "variant_02_params.json",
+    "path": "capex_structure_usd.edge_ai_hardware"
+  },
+  "capex_structure_usd.digital_twin_software_licenses": {
+    "value": 1300000.0,
+    "unit": "USD",
+    "source_file": "variant_02_params.json",
+    "path": "capex_structure_usd.digital_twin_software_licenses"
+  },
+  "capex_structure_usd.isa95_system_integration": {
+    "value": 550000.0,
+    "unit": "USD",
+    "source_file": "variant_02_params.json",
+    "path": "capex_structure_usd.isa95_system_integration"
+  },
+  "capex_structure_usd.cleanroom_iso_validation": {
+    "value": 350000.0,
+    "unit": "USD",
+    "source_file": "variant_02_params.json",
+    "path": "capex_structure_usd.cleanroom_iso_validation"
+  },
+  "opex_structure_usd.sensors_maintenance_annual": {
+    "value": 55000.0,
+    "unit": "USD/year",
+    "source_file": "variant_02_params.json",
+    "path": "opex_structure_usd.sensors_maintenance_annual"
+  },
+  "opex_structure_usd.software_cloud_subscription_annual": {
+    "value": 120000.0,
+    "unit": "USD/year",
+    "source_file": "variant_02_params.json",
+    "path": "opex_structure_usd.software_cloud_subscription_annual"
+  },
+  "opex_structure_usd.mlops_reliability_labor_annual": {
+    "value": 230000.0,
+    "unit": "USD/year",
+    "source_file": "variant_02_params.json",
+    "path": "opex_structure_usd.mlops_reliability_labor_annual"
+  },
+  "opex_structure_usd.sensor_recalibration_drift_annual": {
+    "value": 45000.0,
+    "unit": "USD/year",
+    "source_file": "variant_02_params.json",
+    "path": "opex_structure_usd.sensor_recalibration_drift_annual"
+  },
+  "telemetry.timestamp_id": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "timestamp_id",
+    "unit": "record_id"
+  },
+  "telemetry.pump_id": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "pump_id",
+    "unit": "pump_id"
+  },
+  "telemetry.operating_hours": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "operating_hours",
+    "unit": "hours"
+  },
+  "telemetry.vibration_rms_mm_s": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "vibration_rms_mm_s",
+    "unit": "mm/s"
+  },
+  "telemetry.temperature_bearing_c": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "temperature_bearing_c",
+    "unit": "°C"
+  },
+  "telemetry.vacuum_chamber_pa": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "vacuum_chamber_pa",
+    "unit": "Pa"
+  },
+  "telemetry.hazard_rate_calculated": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "hazard_rate_calculated",
+    "unit": "1/hour"
+  },
+  "telemetry.actual_degradation_state": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "actual_degradation_state",
+    "unit": "binary"
+  },
+  "telemetry.predictor_alarm_flag": {
+    "source_file": "variant_02_telemetry.csv",
+    "path": "predictor_alarm_flag",
+    "unit": "binary"
+  }
+}

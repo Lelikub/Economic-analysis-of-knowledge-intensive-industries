@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "engine": "Microsoft Edge headless",
+  "checks": [
+    [
+      "initial",
+      true
+    ],
+    [
+      "slider",
+      true
+    ],
+    [
+      "base_button",
+      true
+    ],
+    [
+      "stress_button",
+      true
+    ],
+    [
+      "svg_elements",
+      true
+    ],
+    [
+      "data_points",
+      true
+    ]
+  ],
+  "source_sha256": "6339d3f07fc027b05340d903c61cd9a422e6b7f5536b9c44521610ed620be9cd",
+  "screenshot": "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\output\\review\\interactive.png",
+  "screenshot_status": "PASS",
+  "visual_status": "NOT_VERIFIED",
+  "error": ""
+}

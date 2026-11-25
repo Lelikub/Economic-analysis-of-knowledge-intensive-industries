@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\work\Economic analysis of knowledge‑intensive industries\5\app\src\orchestrator.py", line 122, in run
+    if plot_audit['numerical_status']!='PASS': raise ValueError('Plot numerical/geometry gate failed')
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Plot numerical/geometry gate failed

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "openxml_valid": true,
+  "images": 5,
+  "explicit_page_breaks": 6,
+  "planned_pages": 7,
+  "sha256": "dcc2cfa1edd663fd580a6b6bc60a33f143686e67e9807d9e07333e1f949a8004",
+  "pagination_visual": "PASS"
+}

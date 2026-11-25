@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "successful_runs_compared": 4,
+  "run_ids": [
+    "20261111T104829_0b597c8b",
+    "20261111T104949_89e3d55a",
+    "20261111T105421_4c72d529",
+    "20261111T105542_b9bad082"
+  ],
+  "metrics_identical": true,
+  "source_hashes_identical": true,
+  "cwd_independent_run": "20261111T105542_b9bad082",
+  "historical_harness_rows": 709
+}

@@ -1,0 +1,84 @@
+{
+    "baseline_spot_prices_usd": {
+        "Ni": 16800.0,
+        "Co": 32500.0,
+        "LCE": 12800.0
+    },
+    "commercial_terms": {
+        "black_mass_payables_alpha": 0.62,
+        "tolling_service_fee_usd_per_ton": 980.0,
+        "recycled_content_premium": 0.0,
+        "tolling_perimeter": {
+            "logistics_borne_by": "customer",
+            "side_revenues_to_plant": true,
+            "ebitda_formula": "(fee + R_scrap + s + carbon - v) * V - F",
+            "note": "давец доставляет лом на ворота завода; завод сохраняет доходы от лома, РОП и углеродной монетизации"
+        }
+    },
+    "stochastic_ornstein_uhlenbeck": {
+        "time_step_dt": 1.0,
+        "discretization_scheme": "euler_maruyama (slide 13)",
+        "exact_scheme_sensitivity": "mu + (x-mu)*exp(-k*dt) + sigma*sqrt((1-exp(-2*k*dt))/(2*k))*z",
+        "initial_state": "ln(spot)",
+        "random_seed": 42,
+        "n_scenarios": 10000,
+        "mc_volume_tpa": 45000.0,
+        "var_convention": "VaR95 = 5-й процентиль EBITDA (знак сохраняется); CVaR95 = mean(EBITDA <= VaR95)",
+        "parameters": {
+            "Ni": {
+                "speed_k": 0.32,
+                "long_term_log_mean_mu": 9.8255,
+                "volatility_sigma": 0.26
+            },
+            "Co": {
+                "speed_k": 0.26,
+                "long_term_log_mean_mu": 10.4631,
+                "volatility_sigma": 0.38
+            },
+            "LCE": {
+                "speed_k": 0.42,
+                "long_term_log_mean_mu": 9.5819,
+                "volatility_sigma": 0.58
+            }
+        },
+        "correlation_matrix": {
+            "labels": [
+                "Ni",
+                "Co",
+                "LCE"
+            ],
+            "data": [
+                [
+                    1.0,
+                    0.58,
+                    0.32
+                ],
+                [
+                    0.58,
+                    1.0,
+                    0.28
+                ],
+                [
+                    0.32,
+                    0.28,
+                    1.0
+                ]
+            ]
+        }
+    },
+    "stress_test_conventions": {
+        "TC02_mothballing_criteria": [
+            "cm >= 0 (short-run)",
+            "EBITDA(V_nom) >= 0 (long-run)"
+        ],
+        "TC03_q_fixed": 0.73,
+        "TC03_envelope": "dPi = -dc0 * W * q/(1-q); точно при фиксированном q",
+        "TC04_guards": [
+            "NRV sum_revenue=0",
+            "ln(0) in OU",
+            "zero product mass (LFP Ni/Co)",
+            "m <= c0 -> q*=0",
+            "q -> 1"
+        ]
+    }
+}
