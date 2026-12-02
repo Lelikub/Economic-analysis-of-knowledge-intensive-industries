@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "warnings": [],
+  "missing": [],
+  "schema_version": "6.2.0",
+  "input_directory": "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data",
+  "external_ground_truth": [],
+  "reference": "Независимый табличный эталон Decimal, численные методы, сверка CSV",
+  "source_hashes": {
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\end_template\\Шаблон_отчета_ЭА_краткий_v2.docx": "cf8b89262c58256410a4d8f80fc3b6a5a47e2166413eb183cea41e67a30189e7",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\lection\\Лекция 11 ЭА слайды.pdf": "f044f35805fa29987fe891b123f2776ffdb9234bac24e56aaa99acfa79af4398",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\Дополнительно.md": "4e05cf375436fa57fdd9ab3b478a9fe3bd873395fbecf411e2979363c65167a5",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\ARCHITECTURE.md": "b27e017e3f31771c789429dfd41b34e940450117abf3803d8c252c5485c26a62",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\README.md": "b12b4303624b64753a22da7e79564331d0574347dc19dcf89250c7ff6f596a23",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\HARNESS_LOG.csv": "e0aca86db129251af72d5ef093378e1a0d878ca3d18ebd7ede60fc0540ce02a0",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\task\\Промт_ЭА_6_оптимизированный.md": "0255f0192887b4810b0c4afaddef0efaae4b7129778e303f83227e99400c0093",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\Задание_к_практическому_занятию_6_ЭА.pdf": "f652e629ecaea0bd3dcb9f9a534e7f9ce3c1c0a3895236634bf44c5a5f766896",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\plant_config.json": "edda8fa2134163496b50748f172cb386c18e0d420dcf363cbc1fe987b10c50f2",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\chemistry_specs.json": "bac6ca466ec396bee61bca3dd644c3fea653d9a7f1c842507bf9cfabc2a2aa26",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\market_parameters.json": "fc9d7ba8397180a31724f8f14dd94140fb2553751ba95732f915df1ee3bbe29b",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\regulatory_scenarios.csv": "8d9d557eb6d8b3a4b8001062c4acab0226d2e72f05226ccb704f49a054d15129"
+  },
+  "units": {
+    "currency": "USD",
+    "input": "т лома",
+    "output_price": "USD/т продукта",
+    "time": "год",
+    "chemistry": "Ni, Co, Li→LCE",
+    "rates": "доли"
+  },
+  "stress_classification": "TC-01–04 — намеренные сценарии"
+}

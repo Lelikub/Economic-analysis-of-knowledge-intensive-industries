@@ -1,0 +1,413 @@
+{
+  "01_cvp": {
+    "status": "PASS",
+    "sha256": "412e7159c00e1fab53399a43d3a1719ad239873e4ecad5ace56ea90ac44e0729",
+    "dimensions": [
+      1944,
+      780
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "EBITDA",
+        "points": 121,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "_child1",
+        "points": 4,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "После аннуитета",
+        "points": 121,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "_child3",
+        "points": 4,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Мощность",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child5",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "NPV с налоговым щитом",
+        "points": 121,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "_child1",
+        "points": 4,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Без немедленного возмещения",
+        "points": 121,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "_child3",
+        "points": 4,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Мощность",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child5",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "cvp_curve": "43354c3630f182b6642bc1d7fc61294c01113305598cfb87bd39ccb003fa2777",
+      "thresholds": "95c7587c3876cd8186459d0ca5a5ee4508c7e9154c4e696b49b346b4f344cd93"
+    },
+    "visual_status": "NOT_VERIFIED"
+  },
+  "02_cobalt": {
+    "status": "PASS",
+    "sha256": "d5cc4b0e790ea86ced117f3c19e5d549232185443d8388203d7aac8ece730138",
+    "dimensions": [
+      1944,
+      780
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "Массовый",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "По стоимости реализации",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Попутная продукция",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Базовая цена",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child4",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Массовый",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "По стоимости реализации",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Попутная продукция",
+        "points": 101,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Базовая цена",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child4",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "cobalt_curve": "07ffec3ec81e61644f9040f94d7fe06d0e93722babb70614621fc4f46e805b21",
+      "material_balance": "6d8f39a7d802dfcf8e244eaf740dc1215714ccd8eb3763d040dc72f3a34587ed"
+    },
+    "visual_status": "NOT_VERIFIED"
+  },
+  "03_margins": {
+    "status": "PASS",
+    "sha256": "90543712a06c486ba4a5d6fde1430878da7db0bd3e89156115551f8fa2482564",
+    "dimensions": [
+      1944,
+      720
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "_child7",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child7",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "allocation": "4cc3af2461985a0063e44b32923b4a592853f98f8917ff7150f913e62b5f0e31"
+    },
+    "visual_status": "NOT_VERIFIED"
+  },
+  "04_logistics": {
+    "status": "PASS",
+    "sha256": "38712e0630e1801ae14c6019ed74b32cd630c1a6b0072fd658a68fbdf02bea5b",
+    "dimensions": [
+      1944,
+      744
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "_child1",
+        "points": 245,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Мощность",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Свободный оптимум",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 63 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 73 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Граница q = 1",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child1",
+        "points": 245,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Мощность",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Свободный оптимум",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 63 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 73 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Граница q = 1",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "_child1",
+        "points": 245,
+        "finite": true,
+        "equal_lengths": true,
+        "inside_x_axis": true,
+        "inside_y_axis": true
+      },
+      {
+        "label": "Мощность",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Свободный оптимум",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 63 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Норматив 73 %",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Граница q = 1",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "logistics_curve": "d7496a8e7040ce75a521d518cfbe9415dd9279332512cbaefa283085447e2e24",
+      "key_points": "3c99c67989b7792d1efe518cc3b4efc8df1c167d616a6ae983c117d040470fa5"
+    },
+    "visual_status": "NOT_VERIFIED"
+  },
+  "05_risk": {
+    "status": "PASS",
+    "sha256": "d95b970399acc00d86bba54e904b6c01322aa0ae48989c3b2e6e9a3f552f76d9",
+    "dimensions": [
+      1944,
+      744
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "VaR₉₅ Эйлера",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "CVaR₉₅ Эйлера",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Толлинг, фикс. EBITDA",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      },
+      {
+        "label": "Нулевой результат",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "risk_histogram": "eef46e37c31838bc7ce012948b83c35c43c6074cd4eb6c096793efe0f38f18ea",
+      "risk": "60916c5d68422e0dd2b232534eb1dea5ef5d66a3eec0f6b43d8c06bd3765d585"
+    },
+    "visual_status": "NOT_VERIFIED"
+  },
+  "06_contracts": {
+    "status": "PASS",
+    "sha256": "df5761ae064af94d7421f42f51b12d8745e0d8d43232d0e290612238ffa64b48",
+    "dimensions": [
+      1944,
+      732
+    ],
+    "dpi": 240.00459999999998,
+    "series": [
+      {
+        "label": "_child2",
+        "points": 2,
+        "finite": true,
+        "equal_lengths": true
+      }
+    ],
+    "source_hashes": {
+      "cash_flows": "75ba7d1852cfc553de33a72e294e0f6660585992c546ae68350323994e59f027",
+      "risk": "60916c5d68422e0dd2b232534eb1dea5ef5d66a3eec0f6b43d8c06bd3765d585"
+    },
+    "visual_status": "NOT_VERIFIED"
+  }
+}

@@ -1,0 +1,33 @@
+series,name,x,y,residual,feasible,method,unit_x,unit_y,note
+cvp,cash,49712.63593856591,0,0.0,False,Аналитический корень,t/year,USD/year,
+cvp,full,99492.76176513509,0,-5.587935447692871e-09,False,Аналитический корень,t/year,USD/year,
+cvp,npv,108223.58920726467,0,2.9802322387695312e-08,False,Аналитический корень,t/year,USD,
+threshold,alpha,0.48433519524630914,0,2.9802322387695312e-08,True,NPV = 0 при Vnom,fraction,USD,
+threshold,subsidy,532.8411843367618,0,2.9802322387695312e-08,True,NPV = 0 при Vnom,USD/t,USD,
+threshold,premium,0.3570126440886602,0,2.9802322387695312e-08,True,NPV = 0 при Vnom,fraction,USD,"Премия ко всем товарным ценам, входит в базу payables"
+threshold,premium_sales_only,0.13566480475369086,0,2.9802322387695312e-08,True,NPV = 0 при Vnom,fraction,USD,"Прирост премии получает завод, исходные payables сохраняются"
+threshold,capex,-9262421.86563392,0,0.0,False,NPV = 0 при Vnom,USD,USD,Предельный CAPEX при текущей волатильности условий
+npv,zero,0.0,-175009580.36017945,,True,Граница мощности,t/year,USD,
+npv,capacity,45000.0,-102239575.46664904,,True,Граница мощности,t/year,USD,
+logistics,free,0.46598950012975504,-25492618.172815945,-3.979039320256561e-09,True,Оптимум / ограничение,fraction,USD/year,
+logistics,capacity,0.6428571428571429,-28287713.384703994,,True,Оптимум / ограничение,fraction,USD/year,
+logistics,target_2027,0.63,-27812593.574092187,,True,Оптимум / ограничение,fraction,USD/year,
+logistics,target_2030,0.73,-33730592.50147329,,False,Оптимум / ограничение,fraction,USD/year,
+logistics,target_2031,0.73,-33730592.50147329,,False,Оптимум / ограничение,fraction,USD/year,
+logistics,asymptote,1.0,,,False,Граница q < 1,fraction,USD/year,Вертикальная асимптота при c₀>0
+risk,euler_min,-38274701.41623047,,,True,Монте-Карло,USD/year,count,
+risk,euler_max,172697079.8790846,,,True,Монте-Карло,USD/year,count,
+risk,euler_VaR95,-20660618.8774236,,,True,Монте-Карло,USD/year,count,
+risk,euler_CVaR95,-24701622.59433613,,,True,Монте-Карло,USD/year,count,
+risk,marginal_exact_min,-35053644.372911066,,,True,Монте-Карло,USD/year,count,
+risk,marginal_exact_max,116848011.51295884,,,True,Монте-Карло,USD/year,count,
+risk,marginal_exact_VaR95,-18373252.257789798,,,True,Монте-Карло,USD/year,count,
+risk,marginal_exact_CVaR95,-22108152.76777746,,,True,Монте-Карло,USD/year,count,
+risk,strict_exact_min,-35052391.47557255,,,True,Монте-Карло,USD/year,count,
+risk,strict_exact_max,116821458.23314124,,,True,Монте-Карло,USD/year,count,
+risk,strict_exact_VaR95,-18372475.568130583,,,True,Монте-Карло,USD/year,count,
+risk,strict_exact_CVaR95,-22106696.127354965,,,True,Монте-Карло,USD/year,count,
+risk,toll_min,4655250.000000004,,,True,Монте-Карло,USD/year,count,
+risk,toll_max,4655250.000000004,,,True,Монте-Карло,USD/year,count,
+risk,toll_VaR95,4655250.000000004,,,True,Монте-Карло,USD/year,count,
+risk,toll_CVaR95,4655250.000000004,,,True,Монте-Карло,USD/year,count,

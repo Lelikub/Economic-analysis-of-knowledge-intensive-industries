@@ -1,0 +1,20 @@
+{
+  "core_tests": {
+    "total": 17,
+    "passed": 17,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "junit": "20261202T222136_d9fa1cde_core_tests.xml",
+    "output": "20261202T222136_d9fa1cde_core_tests.txt"
+  },
+  "artifact_tests": {
+    "total": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "junit": "20261202T222136_d9fa1cde_artifact_tests.xml",
+    "output": "20261202T222136_d9fa1cde_artifact_tests.txt"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "core_tests": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0,
+    "status": "PASS",
+    "junit": "20261125T110151_74580118_core_tests.xml",
+    "output": "20261125T110151_74580118_core_tests.txt"
+  }
+}

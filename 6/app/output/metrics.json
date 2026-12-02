@@ -1,0 +1,803 @@
+{
+  "input": {
+    "schema": "6.2.0",
+    "plant": {
+      "facility": "Saxony-Anhalt Battery Recovery Hub (SBRH-45)",
+      "location": "Bitterfeld-Wolfen, Saxony-Anhalt, Germany",
+      "currency": "USD",
+      "capex": 115000000.0,
+      "fixed": 16200000.0,
+      "capacity": 45000.0,
+      "r": 0.092,
+      "n": 12,
+      "t": 0.3,
+      "variable": 860.0,
+      "scrap": 220.0,
+      "avoided": 1.9,
+      "carbon_price": 85.0,
+      "kappa": 0.3,
+      "subsidy": 75.0,
+      "c0": 130.0,
+      "adr": 310.0,
+      "waste": 70000.0
+    },
+    "chemistries": [
+      {
+        "name": "NMC811",
+        "beta": 0.44,
+        "grades": [
+          0.27,
+          0.035,
+          0.04
+        ],
+        "yields": [
+          0.96,
+          0.95,
+          0.82
+        ],
+        "factors": [
+          1.0,
+          1.0,
+          5.323
+        ]
+      },
+      {
+        "name": "LFP",
+        "beta": 0.4,
+        "grades": [
+          0.0,
+          0.0,
+          0.014
+        ],
+        "yields": [
+          0.0,
+          0.0,
+          0.82
+        ],
+        "factors": [
+          1.0,
+          1.0,
+          5.323
+        ]
+      }
+    ],
+    "market": {
+      "prices": [
+        16800.0,
+        32500.0,
+        12800.0
+      ],
+      "alpha": 0.62,
+      "fee": 980.0,
+      "premium": 0.0,
+      "dt": 1.0,
+      "seed": 42,
+      "samples": 10000,
+      "volume": 45000.0,
+      "k": [
+        0.32,
+        0.26,
+        0.42
+      ],
+      "mu": [
+        9.8255,
+        10.4631,
+        9.5819
+      ],
+      "sigma": [
+        0.26,
+        0.38,
+        0.58
+      ],
+      "correlation": [
+        [
+          1.0,
+          0.58,
+          0.32
+        ],
+        [
+          0.58,
+          1.0,
+          0.28
+        ],
+        [
+          0.32,
+          0.28,
+          1.0
+        ]
+      ],
+      "perimeter": "давец доставляет лом на ворота завода; завод сохраняет доходы от лома, РОП и углеродной монетизации",
+      "stress_q": 0.73
+    },
+    "regulations": [
+      {
+        "year": 2027,
+        "framework": "EU_2023_1542_Art59_Portable_Tier1",
+        "qmin": 0.63,
+        "recovery": [
+          0.9,
+          0.9,
+          0.5
+        ],
+        "content": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "year": 2030,
+        "framework": "EU_2023_1542_Art59_Portable_Tier2",
+        "qmin": 0.73,
+        "recovery": [
+          0.9,
+          0.9,
+          0.5
+        ],
+        "content": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "year": 2031,
+        "framework": "EU_2023_1542_Art8_Content_AnnexXII",
+        "qmin": 0.73,
+        "recovery": [
+          0.95,
+          0.95,
+          0.8
+        ],
+        "content": [
+          0.06,
+          0.16,
+          0.06
+        ]
+      }
+    ]
+  },
+  "cvp": {
+    "masses": [
+      0.114048,
+      0.01463,
+      0.07682153600000001
+    ],
+    "elemental_masses": [
+      0.114048,
+      0.01463,
+      0.014432
+    ],
+    "revenues": [
+      1916.0064,
+      475.475,
+      983.3156608000002
+    ],
+    "metal_value": 3374.7970608,
+    "payables": 2092.374177696,
+    "carbon": 48.449999999999996,
+    "side": 343.45,
+    "cm": 325.87288310400004,
+    "crf": 0.14106080977725213,
+    "af": 7.089141212070817,
+    "depreciation": 9583333.333333334,
+    "annuity": 16221993.124383995,
+    "ebitda": -1535720.2603199985,
+    "fcf": 1799995.817776001,
+    "npv": -102239575.46664904,
+    "npv_zero": -175009580.36017945,
+    "npv_no_refund": -125886937.78764662,
+    "break_evens": {
+      "cash": {
+        "value": 49712.63593856591,
+        "delta": 4712.635938565909,
+        "feasible": false,
+        "residual": 0.0,
+        "unit": "t/year",
+        "note": ""
+      },
+      "full": {
+        "value": 99492.76176513509,
+        "delta": 54492.76176513509,
+        "feasible": false,
+        "residual": -5.587935447692871e-09,
+        "unit": "t/year",
+        "note": ""
+      },
+      "npv": {
+        "value": 108223.58920726467,
+        "delta": 63223.58920726467,
+        "feasible": false,
+        "residual": 2.9802322387695312e-08,
+        "unit": "t/year",
+        "note": ""
+      }
+    },
+    "thresholds": {
+      "alpha": {
+        "value": 0.48433519524630914,
+        "delta": -0.13566480475369086,
+        "feasible": true,
+        "residual": 2.9802322387695312e-08,
+        "unit": "fraction",
+        "note": ""
+      },
+      "subsidy": {
+        "value": 532.8411843367618,
+        "delta": 457.8411843367618,
+        "feasible": true,
+        "residual": 2.9802322387695312e-08,
+        "unit": "USD/t",
+        "note": ""
+      },
+      "premium": {
+        "value": 0.3570126440886602,
+        "delta": 0.3570126440886602,
+        "feasible": true,
+        "residual": 2.9802322387695312e-08,
+        "unit": "fraction",
+        "note": "Премия ко всем товарным ценам, входит в базу payables"
+      },
+      "premium_sales_only": {
+        "value": 0.13566480475369086,
+        "delta": 0.13566480475369086,
+        "feasible": true,
+        "residual": 2.9802322387695312e-08,
+        "unit": "fraction",
+        "note": "Прирост премии получает завод, исходные payables сохраняются"
+      },
+      "capex": {
+        "value": -9262421.86563392,
+        "delta": -124262421.86563392,
+        "feasible": false,
+        "residual": 0.0,
+        "unit": "USD",
+        "note": "Предельный CAPEX при текущей волатильности условий"
+      }
+    }
+  },
+  "allocation": {
+    "pools": [
+      {
+        "name": "annuity",
+        "gross": 4112.862913793422,
+        "side_credit": 343.45,
+        "value": 3769.4129137934224,
+        "methods": [
+          {
+            "name": "mass",
+            "basis": "mass",
+            "costs": [
+              2091.9463486881655,
+              268.35345715232063,
+              1409.1131079529364
+            ],
+            "costs_per_kg": [
+              18.342683332352742,
+              18.342683332352742,
+              18.342683332352742
+            ],
+            "shares": [
+              0.5549793552818533,
+              0.07119237485772231,
+              0.37382826986042444
+            ],
+            "margins": [
+              -175.9399486881655,
+              207.1215428476794,
+              -425.79744715293623
+            ],
+            "credits": 0,
+            "profit": -394.6158529934223,
+            "unallocated": 0,
+            "warning": ""
+          },
+          {
+            "name": "nrv",
+            "basis": "revenue",
+            "costs": [
+              2140.0455010941632,
+              531.0724090654119,
+              1098.2950036338473
+            ],
+            "costs_per_kg": [
+              18.76442814511577,
+              36.300233018825146,
+              14.296707158183445
+            ],
+            "shares": [
+              0.5677397382661605,
+              0.1408899532131535,
+              0.29137030852068596
+            ],
+            "margins": [
+              -224.03910109416324,
+              -55.59740906541185,
+              -114.97934283384711
+            ],
+            "credits": 0,
+            "profit": -394.6158529934223,
+            "unallocated": 0,
+            "warning": ""
+          },
+          {
+            "name": "by_product",
+            "basis": "Co",
+            "costs": [
+              null,
+              870.0908529934222,
+              null
+            ],
+            "costs_per_kg": [
+              null,
+              59.47305898793043,
+              null
+            ],
+            "shares": [
+              null,
+              0.23082927577647344,
+              null
+            ],
+            "margins": [
+              null,
+              -394.6158529934222,
+              null
+            ],
+            "credits": 2899.3220608,
+            "profit": -394.6158529934222,
+            "unallocated": 0,
+            "warning": ""
+          }
+        ]
+      },
+      {
+        "name": "depreciation",
+        "gross": 3965.337140658963,
+        "side_credit": 343.45,
+        "value": 3621.8871406589633,
+        "methods": [
+          {
+            "name": "mass",
+            "basis": "mass",
+            "costs": [
+              2010.0725902265465,
+              257.8507470101569,
+              1353.96380342226
+            ],
+            "costs_per_kg": [
+              17.62479473753636,
+              17.624794737536355,
+              17.62479473753636
+            ],
+            "shares": [
+              0.5549793552818533,
+              0.07119237485772231,
+              0.37382826986042444
+            ],
+            "margins": [
+              -94.0661902265465,
+              217.62425298984311,
+              -370.6481426222599
+            ],
+            "credits": 0,
+            "profit": -247.09007985896324,
+            "unallocated": 0,
+            "warning": ""
+          },
+          {
+            "name": "nrv",
+            "basis": "revenue",
+            "costs": [
+              2056.289257267292,
+              510.2875097907637,
+              1055.3103736009073
+            ],
+            "costs_per_kg": [
+              18.030033470707878,
+              34.8795290355956,
+              13.737168358634579
+            ],
+            "shares": [
+              0.5677397382661605,
+              0.1408899532131535,
+              0.29137030852068596
+            ],
+            "margins": [
+              -140.28285726729223,
+              -34.81250979076367,
+              -71.99471280090711
+            ],
+            "credits": 0,
+            "profit": -247.09007985896324,
+            "unallocated": 0,
+            "warning": ""
+          },
+          {
+            "name": "by_product",
+            "basis": "Co",
+            "costs": [
+              null,
+              722.5650798589631,
+              null
+            ],
+            "costs_per_kg": [
+              null,
+              49.38927408468648,
+              null
+            ],
+            "shares": [
+              null,
+              0.19949961216281858,
+              null
+            ],
+            "margins": [
+              null,
+              -247.09007985896312,
+              null
+            ],
+            "credits": 2899.3220608,
+            "profit": -247.09007985896312,
+            "unallocated": 0,
+            "warning": ""
+          }
+        ]
+      }
+    ]
+  },
+  "logistics": {
+    "m": 455.87288310400004,
+    "fixed": 32421993.124383993,
+    "q_free": 0.46598950012975504,
+    "q_numeric": 0.46598950700053093,
+    "q_capacity": 0.6428571428571429,
+    "q_opt": 0.46598950012975504,
+    "profit_opt": -25492618.172815945,
+    "regimes": [
+      "q=1 вне области модели",
+      "c''(q)>0 и π''(q)<0 при c₀>0"
+    ],
+    "regulations": [
+      {
+        "year": 2027,
+        "qmin": 0.63,
+        "volume": 44100.0,
+        "collection_cost": 351.35135135135135,
+        "capacity_usage": 0.98,
+        "status": "FEASIBLE",
+        "optimal_q": 0.63,
+        "profit": -27812593.574092187,
+        "conditional_profit": -27812593.574092187,
+        "burden": 2319975.40127624,
+        "lambda_q": 34560775.465408094,
+        "lambda_pp": 345607.75465408096,
+        "lambda_t": 493.7253637915442,
+        "mu_capacity": 0.0,
+        "stationarity": 0.0,
+        "primal_violation": 0.0,
+        "complementarity_low": 0.0,
+        "complementarity_high": -0.0,
+        "finite_difference": 34560793.41471195,
+        "conditional_lambda_q": 34560775.465408094,
+        "conditional_lambda_pp": 345607.75465408096,
+        "conditional_lambda_t": 493.7253637915442,
+        "expansion_tons": 0,
+        "expansion_capex": 0.0,
+        "expansion_annuity": 0.0,
+        "expanded_profit": null,
+        "expanded_lambda_t": null,
+        "recovery_ok": [
+          true,
+          true,
+          true
+        ],
+        "recovery": [
+          0.9,
+          0.9,
+          0.5
+        ],
+        "content": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "year": 2030,
+        "qmin": 0.73,
+        "volume": 51100.0,
+        "collection_cost": 481.48148148148147,
+        "capacity_usage": 1.1355555555555557,
+        "status": "INFEASIBLE",
+        "optimal_q": null,
+        "profit": null,
+        "conditional_profit": -33730592.50147329,
+        "burden": 8237974.32865735,
+        "lambda_q": null,
+        "lambda_pp": null,
+        "lambda_t": null,
+        "mu_capacity": null,
+        "stationarity": null,
+        "primal_violation": null,
+        "complementarity_low": null,
+        "complementarity_high": null,
+        "finite_difference": null,
+        "conditional_lambda_q": 92917430.41865964,
+        "conditional_lambda_pp": 929174.3041865964,
+        "conditional_lambda_t": 1327.391863123709,
+        "expansion_tons": 6100.0,
+        "expansion_capex": 15588888.88888889,
+        "expansion_annuity": 2198981.290194275,
+        "expanded_profit": -35929573.791667566,
+        "expanded_lambda_t": 1687.8805992211312,
+        "recovery_ok": [
+          true,
+          true,
+          true
+        ],
+        "recovery": [
+          0.9,
+          0.9,
+          0.5
+        ],
+        "content": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "year": 2031,
+        "qmin": 0.73,
+        "volume": 51100.0,
+        "collection_cost": 481.48148148148147,
+        "capacity_usage": 1.1355555555555557,
+        "status": "INFEASIBLE",
+        "optimal_q": null,
+        "profit": null,
+        "conditional_profit": -33730592.50147329,
+        "burden": 8237974.32865735,
+        "lambda_q": null,
+        "lambda_pp": null,
+        "lambda_t": null,
+        "mu_capacity": null,
+        "stationarity": null,
+        "primal_violation": null,
+        "complementarity_low": null,
+        "complementarity_high": null,
+        "finite_difference": null,
+        "conditional_lambda_q": 92917430.41865964,
+        "conditional_lambda_pp": 929174.3041865964,
+        "conditional_lambda_t": 1327.391863123709,
+        "expansion_tons": 6100.0,
+        "expansion_capex": 15588888.88888889,
+        "expansion_annuity": 2198981.290194275,
+        "expanded_profit": -35929573.791667566,
+        "expanded_lambda_t": 1687.8805992211312,
+        "recovery_ok": [
+          true,
+          true,
+          true
+        ],
+        "recovery": [
+          0.95,
+          0.95,
+          0.8
+        ],
+        "content": [
+          0.06,
+          0.16,
+          0.06
+        ]
+      }
+    ]
+  },
+  "stress": {
+    "TC-01": {
+      "base_cm": 325.87288310400004,
+      "cm": -443.58084675839996,
+      "cm_delta": -769.4537298624,
+      "m": -313.58084675839996,
+      "q_free": 0.0,
+      "q_ref": 0.73,
+      "ebitda_nom": -36161138.104128,
+      "ebitda_q73": -56827684.97305795,
+      "gap_nom": 36161138.104128,
+      "gap_q73": 56827684.97305795,
+      "base_ebitda_nom": -1535720.2603199985,
+      "base_ebitda_q73": -17508599.3770893,
+      "pi_q73": -73049678.09744194,
+      "pi_expanded_q73": -75248659.38763621,
+      "capacity_gap": 6100.0,
+      "expansion_annuity": 2198981.290194275,
+      "annuity": 16221993.124383995,
+      "status_q73": "INFEASIBLE",
+      "metal_delta": -2024.87823648,
+      "payable_relief": 1255.4245066176,
+      "fixed_payables_cm": -1699.005353376,
+      "fixed_payables_gap": 92655240.90191999,
+      "decision": "Пересмотреть договорные условия, сохранить связь payables с выручкой."
+    },
+    "TC-02": {
+      "base_cm": 325.87288310400004,
+      "cm": -837.658197376,
+      "cm_delta": -1163.5310804800001,
+      "cm_delta_fraction": -3.570505988093116,
+      "subsidy_cm": 912.658197376,
+      "subsidy_cm_increment": 837.658197376,
+      "subsidy_ebitda": 1272.658197376,
+      "subsidy_ebitda_increment": 1197.658197376,
+      "ebitda_nom": -53894618.88192,
+      "ni_mass": 0.0,
+      "co_mass": 0.0,
+      "lce_mass": 0.024443216000000004,
+      "metal_value": 312.87316480000004,
+      "ni_cost": null,
+      "co_cost": null,
+      "decision": "Увязать приём LFP с отдельным тарифом или подтверждённой компенсацией."
+    },
+    "TC-03": {
+      "base_c0": 130.0,
+      "c0": 325.0,
+      "q_ref": 0.73,
+      "q_free": 0.15565526298248744,
+      "m": 455.87288310400004,
+      "m_delta": 0.0,
+      "base_profit_q": -33730592.50147329,
+      "profit_q": -70636148.05702886,
+      "delta_formula": -36905555.55555555,
+      "delta_direct": -36905555.55555557,
+      "loss": 36905555.55555557,
+      "capacity_gap": 6100.0,
+      "lambda_cond_t": 4002.288982465273,
+      "lambda_cond_pp": 2801602.287725691,
+      "lambda_cond_q": 280160228.7725691,
+      "lambda_full_t": 4362.777718562695,
+      "pi_expanded_q": -72835129.34722313,
+      "status_q": "INFEASIBLE",
+      "decision": "Оценить расширение вместе с контрактной компенсацией предельных затрат."
+    },
+    "TC-04": {
+      "base_metal_value": 3374.7970608,
+      "metal_value": 0.0,
+      "cm": -956.55,
+      "fallback": "mass",
+      "warning": "Нулевой Σвыручки: распределение по массе",
+      "ou_status": "NOT_APPLICABLE",
+      "zero_mass_method": "N/A",
+      "q_free": 0.0,
+      "q1_guard": true,
+      "near_q1": 0.9999,
+      "near_q1_cost": 1300000.0000001432,
+      "near_q1_profit": -91081174707.28441,
+      "decision": "Сохранить детерминированный стресс и пометить OU как неприменимый."
+    }
+  },
+  "block_errors": {},
+  "risk": {
+    "risks": {
+      "euler": {
+        "mean": 5874656.266342232,
+        "median": 2379759.0246407725,
+        "sigma": 20449124.75846517,
+        "probability_negative": 0.4468,
+        "var": -20660618.8774236,
+        "cvar": -24701622.59433613,
+        "tail_count": 500,
+        "var_ci": [
+          -21143120.645947076,
+          -20225465.02140919
+        ],
+        "cvar_ci": [
+          -25176895.5184059,
+          -24290433.812109996
+        ]
+      },
+      "marginal_exact": {
+        "mean": 3899249.9350822084,
+        "median": 1522391.5996395294,
+        "sigma": 16337406.983584527,
+        "probability_negative": 0.4601,
+        "var": -18373252.257789798,
+        "cvar": -22108152.76777746,
+        "tail_count": 500,
+        "var_ci": [
+          -18801903.354489613,
+          -18089598.11365283
+        ],
+        "cvar_ci": [
+          -22484223.4865092,
+          -21724189.296643425
+        ]
+      },
+      "strict_exact": {
+        "mean": 3899159.088958505,
+        "median": 1522425.2165073752,
+        "sigma": 16336065.593344009,
+        "probability_negative": 0.4601,
+        "var": -18372475.568130583,
+        "cvar": -22106696.127354965,
+        "tail_count": 500,
+        "var_ci": [
+          -18801139.43610411,
+          -18088227.094131693
+        ],
+        "cvar_ci": [
+          -22493041.24171829,
+          -21738279.855750468
+        ]
+      },
+      "toll": {
+        "mean": 4655250.000000004,
+        "median": 4655250.000000004,
+        "sigma": 0.0,
+        "probability_negative": 0.0,
+        "var": 4655250.000000004,
+        "cvar": 4655250.000000004,
+        "tail_count": 10000,
+        "var_ci": [
+          4655250.000000004,
+          4655250.000000004
+        ],
+        "cvar_ci": [
+          4655250.000000004,
+          4655250.000000004
+        ]
+      }
+    },
+    "sigma_inflation": [
+      0.16357318888072037,
+      0.13244533312273665,
+      0.21577955553704364
+    ],
+    "sample_correlation": [
+      [
+        1.0,
+        0.5870589486437509,
+        0.33025009973278363
+      ],
+      [
+        0.5870589486437509,
+        1.0,
+        0.295901948083056
+      ],
+      [
+        0.3302500997327836,
+        0.2959019480830559,
+        1.0
+      ]
+    ],
+    "exact_covariance": [
+      [
+        0.049929737710453,
+        0.04348204138333827,
+        0.034097825530563466
+      ],
+      [
+        0.04348204138333827,
+        0.11259852475596911,
+        0.044775959069315786
+      ],
+      [
+        0.034097825530563466,
+        0.044775959069315786,
+        0.2275864046648305
+      ]
+    ],
+    "sample_price_min": [
+      6305.27651338917,
+      9188.878941283348,
+      1499.5059244579495
+    ],
+    "sample_price_max": [
+      50985.36938246707,
+      156172.3144066074,
+      114849.76586224718
+    ],
+    "fee_cash": 876.55,
+    "fee_npv": 1300.2640674407617,
+    "merchant_npv": -102239575.46664904,
+    "toll_npv": -71517511.77605152,
+    "toll_fcf": 6133675.000000003,
+    "seed": 42
+  }
+}

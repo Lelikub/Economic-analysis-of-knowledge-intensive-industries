@@ -1,0 +1,96 @@
+{
+  "full": {
+    "docx_status": "PASS",
+    "sha256": "286e3bc39e45e1a8802a6dd5c17060dc40d3cb4842fd092f3ba99c8aa9bf6938",
+    "metrics_match": {
+      "NPV merchant": true,
+      "EBITDA merchant": true,
+      "денежная BE": true,
+      "финансовая BE": true,
+      "мощность": true,
+      "NPV toll": true,
+      "CVaR merchant": true,
+      "финансовый тариф": true
+    },
+    "tables": 14,
+    "figures": 6,
+    "visual_status": "NOT_VERIFIED",
+    "pdf_status": "FAIL",
+    "engine": "Р7-Офис (x2t)",
+    "pages": 12,
+    "pdf_sha256": "47f467ff14f494e529f05f327d281671615820f337c219c04029865036762a19",
+    "nonempty_pages": true,
+    "page_count_in_range": true,
+    "figure_pages": [],
+    "figure_caption_same_page": false,
+    "pdf_metrics_match": {
+      "NPV merchant": true,
+      "EBITDA merchant": true,
+      "денежная BE": true,
+      "финансовая BE": true,
+      "мощность": true,
+      "NPV toll": true,
+      "CVaR merchant": true,
+      "финансовый тариф": true
+    },
+    "rendered_pages": {
+      "review/full/page_01.png": "9586a66c3d421276896576b2ad6af4787661c21856c24a5c51f195c985c50099",
+      "review/full/page_02.png": "b8d5d1c58de05f2309592b3066f7482a50ea93570f43bcbadf062451347c09da",
+      "review/full/page_03.png": "a9fa70ee8a087318a8a1be2c59f1aaa26ee3e6e6c02c2225d5f5fda32c47cc8b",
+      "review/full/page_04.png": "baf9a8cfbd7722362bf482ffd4bf83b34491bd1c968069e5613bf3c71e2cea5d",
+      "review/full/page_05.png": "6570594c42e03dba95853f081db54060f869dfbc808a5e3ccbffed127b72d201",
+      "review/full/page_06.png": "40a32d00b91009c2224ed07f7a65b4e430722045a3d7c4ed508743e4ad7978f7",
+      "review/full/page_07.png": "2f352d489c5c4a96163eb7af46b935c43f9f69cbf485244d487f666d12f5d7c0",
+      "review/full/page_08.png": "00c3722ce28b1b0f300612248ef808d4354e2d07ea7ecf2078ccc95c103b9197",
+      "review/full/page_09.png": "036e1a9bae72457663d7a79099d3556c5e0de2bb1a5f4061696952cf617d8a78",
+      "review/full/page_10.png": "abbd6c618fd10712ae667fc916238c4608a37c1a18b5e3b41c571ab4fb24b913",
+      "review/full/page_11.png": "82c51552ed7f8b446cb55e7de1bda5d4ff2fcb13c1a0fcf4781b15f56fd17be1",
+      "review/full/page_12.png": "bedf414d5fc82d50febe04f642c339539753d019c74ad322413ef569341579b9"
+    },
+    "render_status": "PASS"
+  },
+  "memo": {
+    "docx_status": "PASS",
+    "sha256": "da3f917a29c6e9a53c06b15590c0126eab790532baf05e7255146324d69122ff",
+    "metrics_match": {
+      "NPV merchant": true,
+      "EBITDA merchant": true,
+      "денежная BE": true,
+      "финансовая BE": true,
+      "мощность": true,
+      "NPV toll": true,
+      "CVaR merchant": true,
+      "финансовый тариф": true
+    },
+    "tables": 7,
+    "figures": 4,
+    "visual_status": "NOT_VERIFIED",
+    "pdf_status": "FAIL",
+    "engine": "Р7-Офис (x2t)",
+    "pages": 6,
+    "pdf_sha256": "ef86fa3d292b4a9c5129fec4a4c32bd847920e9408eacd2750f3ed1bf6e92e89",
+    "nonempty_pages": true,
+    "page_count_in_range": true,
+    "figure_pages": [],
+    "figure_caption_same_page": false,
+    "pdf_metrics_match": {
+      "NPV merchant": true,
+      "EBITDA merchant": true,
+      "денежная BE": true,
+      "финансовая BE": true,
+      "мощность": true,
+      "NPV toll": true,
+      "CVaR merchant": true,
+      "финансовый тариф": true
+    },
+    "rendered_pages": {
+      "review/memo/page_01.png": "43b24a217c319d947e9632f119a3f72725f2d32634696d71f1dfe62e69544a7d",
+      "review/memo/page_02.png": "892f5528145d926c0c43fcf9b80d2220da4d79bca49b44e32c486bff9f2aa2a5",
+      "review/memo/page_03.png": "9b63d04c3265ac6349f993fff794acfcf25e3319b6c92073ea3246bb68604142",
+      "review/memo/page_04.png": "97d44760b060ff4344e17bfceb74b4bb26533acc2429c8e8defcfe694ebf3cf7",
+      "review/memo/page_05.png": "aeea5969dc5b4b41085c63b65b45cc6fa4006b1df29365a321e34f0573fdab28",
+      "review/memo/page_06.png": "c092d0619fdf079fcc29c45ab3ded337366bc46b159dff61d64ff76954aa5220"
+    },
+    "render_status": "PASS"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "run_id": "20261202T222136_d9fa1cde",
+  "started": "2026-12-02T22:21:36.798+03:00",
+  "status": "PASS",
+  "seed": 42,
+  "data": "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data",
+  "template": "C:\\work\\Economic analysis of knowledge‑intensive industries\\end_template\\Шаблон_отчета_ЭА_краткий_v2.docx",
+  "output": "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\app\\output",
+  "stages": {
+    "load": {
+      "status": "PASS",
+      "duration_seconds": 0.3001420000800863
+    },
+    "calculate": {
+      "status": "PASS",
+      "duration_seconds": 0.22575250000227243
+    },
+    "verification": {
+      "status": "PASS",
+      "duration_seconds": 0.04033710004296154
+    },
+    "core_tests": {
+      "status": "PASS",
+      "duration_seconds": 1.9230412000324577
+    },
+    "export": {
+      "status": "PASS",
+      "duration_seconds": 0.4945999000919983
+    },
+    "csv_verification": {
+      "status": "PASS",
+      "duration_seconds": 0.7370155000826344
+    },
+    "analysis": {
+      "status": "PASS",
+      "duration_seconds": 0.001117000007070601
+    },
+    "plots": {
+      "status": "PASS",
+      "duration_seconds": 6.772519699996337
+    },
+    "reports": {
+      "status": "PASS",
+      "duration_seconds": 1.230911200051196
+    },
+    "render": {
+      "status": "PASS",
+      "duration_seconds": 9.035128999967128
+    },
+    "artifact_tests": {
+      "status": "PASS",
+      "duration_seconds": 1.5621624999912456
+    },
+    "visual_review": {
+      "status": "PASS"
+    }
+  },
+  "blockers": [],
+  "test_summaries": {
+    "core_tests": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0,
+      "skipped": 0,
+      "status": "PASS",
+      "junit": "20261202T222136_d9fa1cde_core_tests.xml",
+      "output": "20261202T222136_d9fa1cde_core_tests.txt"
+    },
+    "artifact_tests": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "status": "PASS",
+      "junit": "20261202T222136_d9fa1cde_artifact_tests.xml",
+      "output": "20261202T222136_d9fa1cde_artifact_tests.txt"
+    }
+  },
+  "git_start": {
+    "branch": "main",
+    "head": "65537629fa2fbbc940b351b9b7e41094f0bd1a36",
+    "status": "?? 5/app/logs/pytest_tmp/\n?? 6/app/\n?? 6/task/"
+  },
+  "versions": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "Pillow": "12.3.0",
+    "python-docx": "1.2.0",
+    "pypdf": "6.18.1",
+    "pytest": "9.1.1"
+  },
+  "code_hashes": {
+    "main.py": "b69a76a65cbdf7cfcd261071a48b39b11fb60039f3834f56d894f5fce66797c4",
+    "requirements.txt": "8a39831acbde834d0ea4985836363abbfc9e8012ce1bac2bfd06c1e49e8afdf6",
+    "src/__init__.py": "7508cd3e411909a57c357a5a38faf343925123bded59668d764103da53164f16",
+    "src/analysis.py": "766c8f6ef551ef64cc979e7bafb8063d3053724c6d21084b0eddcdf7272d70de",
+    "src/artifact_review.py": "e1f144442ee9d6c25f8bc2107188d4528f6a98108411027ab625fac9f4d47636",
+    "src/calculators/__init__.py": "abd3065265fef57d899bb75042639c7c0f1b06140f3c4f83c9d3bfc6a4d15762",
+    "src/calculators/allocation.py": "2a86c797688924e8851737e77b83591e5435e43bd59f47b870bfcaba1da57a5e",
+    "src/calculators/cvp.py": "610c7f873640d176de789c17490fe6c5c4e58b3f07bf13626a755cfb27b86c07",
+    "src/calculators/logistics.py": "b93e8c832e477ba4b25871ce100789a5cc58baf6e0ca275f5c976b4b4ce6488d",
+    "src/calculators/stochastic.py": "ff87a1af3e5319004ffbd37b143d6b290a53a99637b4133226190a97d8cec725",
+    "src/calculators/stress.py": "9dd7a1ee2b7f3bcda571aceadea06d828e9f0a9dc252feb3b8f901d031aeea2a",
+    "src/controller.py": "9eb1addb718ae084032f592bdd64c2225cfbbe278e49681a44fe3b1c6b375102",
+    "src/harness.py": "3d8f5ddbc52863cb81a0d58e7f75113c12dee25439a56e232c277fb21ef3001f",
+    "src/interface.py": "df944841bec6f88f21fd526af39c4bcd7742f84044e0f7b1854d9799a55f69a4",
+    "src/loaders.py": "cd6e3e615af6ef7d1942e8a60fdf76b80535a1f491235863d1a842d12334fb40",
+    "src/models.py": "38aadded66fb46e9a156f6fc8c7245c15a27218f6eda18456c2a9d88fbdd7657",
+    "src/orchestrator.py": "2010291740fd7698534540f971f23852442355e2e1b31428ff4ce70a2e9d4bb3",
+    "src/plotting.py": "99cd445a915c3420539afe2594a8123dbffef350d7289d54a28e50b9a4c5d921",
+    "src/reporting.py": "b3eb3a1b1f315d0797976a213a94bf370ead5dfad4db18cbcb4dfc9a1a7019f8",
+    "src/serialization.py": "d18baf4f8c50fd764c4f99e89be26d09b79595e5a82a9043d301f354b7140574",
+    "src/services.py": "227b67ea17c9a90d007269e0ade391e52e16a1d9981115a8807a2586f9313e1a",
+    "src/validators.py": "7679ebae6c44939b93cdac6108a8310e4972123ef1cf293b1fc8010a94bdab3a",
+    "src/verification.py": "9260eaff3b7b793e728db96804214bd071d6f84e308aeabb7b9d7a7dbbe92c79",
+    "tests/conftest.py": "8659c4f6af34a32f61ecc29774fd873cf628e7e0828ce9ff04773418357a6cc6",
+    "tests/test_artifacts.py": "f0a8fce8f7abc2b6ed63c20f9c897278df5ea82c5e251056f2874ce9d89f74b4",
+    "tests/test_core.py": "6dbff26150858e6ef6922d002dd6635df1b345e251536cdf179697f64e3fbf51",
+    "tools/final_audit.py": "4f129a8ea05fbb0aaf5de8adc8bb712c09d2d04f57f29b660ee13bac1812c495",
+    "tools/render_pdf.ps1": "2f500f57823b3cfa5188c0fbbe53c79f60a5e85256074b2955caa1f89b130284"
+  },
+  "verification": {
+    "PASS": 114
+  },
+  "source_hashes": {
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\end_template\\Шаблон_отчета_ЭА_краткий_v2.docx": "cf8b89262c58256410a4d8f80fc3b6a5a47e2166413eb183cea41e67a30189e7",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\lection\\Лекция 11 ЭА слайды.pdf": "f044f35805fa29987fe891b123f2776ffdb9234bac24e56aaa99acfa79af4398",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\Дополнительно.md": "4e05cf375436fa57fdd9ab3b478a9fe3bd873395fbecf411e2979363c65167a5",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\ARCHITECTURE.md": "b27e017e3f31771c789429dfd41b34e940450117abf3803d8c252c5485c26a62",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\README.md": "b12b4303624b64753a22da7e79564331d0574347dc19dcf89250c7ff6f596a23",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\5\\app\\logs\\HARNESS_LOG.csv": "e0aca86db129251af72d5ef093378e1a0d878ca3d18ebd7ede60fc0540ce02a0",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\task\\Промт_ЭА_6_оптимизированный.md": "0255f0192887b4810b0c4afaddef0efaae4b7129778e303f83227e99400c0093",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\Задание_к_практическому_занятию_6_ЭА.pdf": "f652e629ecaea0bd3dcb9f9a534e7f9ce3c1c0a3895236634bf44c5a5f766896",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\plant_config.json": "edda8fa2134163496b50748f172cb386c18e0d420dcf363cbc1fe987b10c50f2",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\chemistry_specs.json": "bac6ca466ec396bee61bca3dd644c3fea653d9a7f1c842507bf9cfabc2a2aa26",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\market_parameters.json": "fc9d7ba8397180a31724f8f14dd94140fb2553751ba95732f915df1ee3bbe29b",
+    "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\data\\regulatory_scenarios.csv": "8d9d557eb6d8b3a4b8001062c4acab0226d2e72f05226ccb704f49a054d15129"
+  },
+  "source_unchanged": true,
+  "git_end": {
+    "head": "65537629fa2fbbc940b351b9b7e41094f0bd1a36",
+    "status": "?? 5/app/logs/pytest_tmp/\n?? 6/app/\n?? 6/task/",
+    "tracked_diff_stat": ""
+  },
+  "finished": "2026-12-02T22:21:59.290+03:00",
+  "artifacts": {
+    "analysis.json": "9be7535ba01d28327fae1f411b9edd79a34a3b22095585795d23aa44eb013322",
+    "data_quality.json": "62e0967ab27cbece8fe1fe75873a0dbfc87e5b588951f69cf2ab62666b0584e4",
+    "figures/01_cvp.png": "412e7159c00e1fab53399a43d3a1719ad239873e4ecad5ace56ea90ac44e0729",
+    "figures/02_cobalt.png": "d5cc4b0e790ea86ced117f3c19e5d549232185443d8388203d7aac8ece730138",
+    "figures/03_margins.png": "a9a2e3f193f6747295f923cba504d93bdd2c90638e08eb7f4020824d22016627",
+    "figures/04_logistics.png": "38712e0630e1801ae14c6019ed74b32cd630c1a6b0072fd658a68fbdf02bea5b",
+    "figures/05_risk.png": "d95b970399acc00d86bba54e904b6c01322aa0ae48989c3b2e6e9a3f552f76d9",
+    "figures/06_contracts.png": "df5761ae064af94d7421f42f51b12d8745e0d8d43232d0e290612238ffa64b48",
+    "Ground_Truth.csv": "a220cc60263f265a11b8ada5c70c94a6b88b5a23e365a20822a6de2a1958742e",
+    "metrics.json": "d4b6d29c5ed03f60cce7f6814a3e57943039195303ec04d93b75c676dfdc3bed",
+    "plot_validation.json": "9d5ceb2a4f791821dd235e04ec272aefe21691ddb725558f0a3d942f79c8441d",
+    "report_validation.json": "408ddff3cec33c40046c2f1f7807b4033cd00ef4f820848b533e91473612fbae",
+    "review/full/page_01.png": "9586a66c3d421276896576b2ad6af4787661c21856c24a5c51f195c985c50099",
+    "review/full/page_02.png": "9be42a937ac0563eee29c509bd44346e6456e0f7579ca94816196a5d091a35fa",
+    "review/full/page_03.png": "3499d414826996283a6b1408a213e7816b6856ff014b45850477dfda327c5986",
+    "review/full/page_04.png": "1a3f2c74b101abd9685362658556024aa24ba7d23ad6b419fa2c5bbb49496c70",
+    "review/full/page_05.png": "26d108ca809b488823ee1600fba7fd5a281f7e289c9fa3ce44718655641c6a3e",
+    "review/full/page_06.png": "bddba923e12513fc5036a08e49aca852d956d993480bfcdd1d7913d246f7c347",
+    "review/full/page_07.png": "34004e65992ff3753c9e92d1569ba0df1cb1b05aa9396f281e1036b23df39c61",
+    "review/full/page_08.png": "d6bbeb262ffdf623250cf4908d8e31c25128144aaecdb43ce2eb973aa3434370",
+    "review/full/page_09.png": "cd68242b5dff6e485050f371a1212158c9f8889440bed8059659f95b0aa9bfb1",
+    "review/full/page_10.png": "5d1ccd1823981b3fd5583039cd176f57c11ca56ee80f2c559b62c5b764b00580",
+    "review/full/page_11.png": "d9d36e3f88a853e5b878f48f276a60b8a5421db46ea908d6e736380d398af130",
+    "review/full/page_12.png": "9fbaeb5a5d6115716472613fd175efc2f412ba813d51ef3a73d12078387c6d2e",
+    "review/memo/page_01.png": "43a064f3271447eef251d5e26de4d891b8316436c6e79a8a3eaef20717c74615",
+    "review/memo/page_02.png": "8284ee1af035ab582a95719f8f063dba84975eb5288e43d23e87451d1b99ba19",
+    "review/memo/page_03.png": "8cbc0572e8d2ad95cea57af17970c2d92c2086963c053ab7f323984c9efea325",
+    "review/memo/page_04.png": "b675a3d8b7cb18b88a5b9a7c2295d0650eb99481068d7720674a8768bac164a3",
+    "review/memo/page_05.png": "aa70a9535e7a8ecb65cd2111d6cb742bba672d8f78d655116fb16fa842604408",
+    "review/memo/page_06.png": "e6be658e311e49b399907222651a89521f519cce24cc24e25a992c36ca04780c",
+    "tables/allocation.csv": "4cc3af2461985a0063e44b32923b4a592853f98f8917ff7150f913e62b5f0e31",
+    "tables/cash_flows.csv": "75ba7d1852cfc553de33a72e294e0f6660585992c546ae68350323994e59f027",
+    "tables/cobalt_curve.csv": "07ffec3ec81e61644f9040f94d7fe06d0e93722babb70614621fc4f46e805b21",
+    "tables/cvp_curve.csv": "43354c3630f182b6642bc1d7fc61294c01113305598cfb87bd39ccb003fa2777",
+    "tables/key_points.csv": "3c99c67989b7792d1efe518cc3b4efc8df1c167d616a6ae983c117d040470fa5",
+    "tables/logistics_curve.csv": "d7496a8e7040ce75a521d518cfbe9415dd9279332512cbaefa283085447e2e24",
+    "tables/material_balance.csv": "6d8f39a7d802dfcf8e244eaf740dc1215714ccd8eb3763d040dc72f3a34587ed",
+    "tables/mc_scenarios.csv": "a0b951416e870db79031061a11db2970d3216993eef584db2ecac8dc59f698a7",
+    "tables/regulatory.csv": "f4d36413e61372a586561823ca96625744c83e1182beb9930dd1ea28884a14f1",
+    "tables/risk.csv": "60916c5d68422e0dd2b232534eb1dea5ef5d66a3eec0f6b43d8c06bd3765d585",
+    "tables/risk_histogram.csv": "eef46e37c31838bc7ce012948b83c35c43c6074cd4eb6c096793efe0f38f18ea",
+    "tables/stress.csv": "ce57f93bd602af6146177d4114de22288abf746647a9e2ff07ba1c27c71f58a3",
+    "tables/thresholds.csv": "95c7587c3876cd8186459d0ca5a5ee4508c7e9154c4e696b49b346b4f344cd93",
+    "test_results.json": "6c8d7afe91822686b7592482d61e1773eee892b9d04ef0d0612f0c9623285586",
+    "Доклад_руководству_ЭА_6.docx": "2081f3988554754257169756aa029165d0b4ec464c7b885bc3a9fac52254a48f",
+    "Доклад_руководству_ЭА_6.pdf": "013022e606b2639626a79a9799490926cf7607af80274b689a7cd89cc47d9baa",
+    "Отчет_ЭА_6_полный.docx": "c5acaa3c7ed4f0dd3748d145a227396975c98277b3a0bc547489d1ca74b55091",
+    "Отчет_ЭА_6_полный.pdf": "17dc3eef794937acc6580abf8039fd021056fd9681db48eea30e42474823d175"
+  },
+  "preserved_full_docx_source_sha256": "8f88063658e2d999228bfd2c8cf368fd52dfb85c86a264747b61d294b7235132",
+  "shadow_price_revision": {
+    "baseline_run_id": "20261126T153739_6d91b69c",
+    "calculation_sha256": "d4b6d29c5ed03f60cce7f6814a3e57943039195303ec04d93b75c676dfdc3bed",
+    "full_changed_pages": [
+      7,
+      8
+    ],
+    "memo_changed_pages": [
+      4
+    ]
+  },
+  "visual_review": {
+    "timestamp": "2026-12-02T22:27:45.916+03:00",
+    "path": "C:\\work\\Economic analysis of knowledge‑intensive industries\\6\\app\\docs\\VISUAL_REVIEW_20261202.json",
+    "sha256": "4c11f190c9eed5f5686b05c15b902f24a13a26ae216d2990ab2b68bc45ad3a00",
+    "reviewed_files": 28,
+    "reviewer": "Codex"
+  }
+}

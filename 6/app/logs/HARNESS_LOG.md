@@ -1,0 +1,1286 @@
+# Harness Log
+
+История запусков и разработки.
+
+- 2026-11-25T10:41:49.974+03:00 · development · sources/fitz_dependency · **FAIL** ModuleNotFoundError: No module named fitz · Извлечь текст с установленным pypdf и отдельно отрендерить страницы
+- 2026-11-25T10:41:49.993+03:00 · development · sources/fitz_dependency · **PASS** pypdf: извлечены задание и слайды 8–25 · FIXED_AND_RETESTED
+- 2026-11-25T10:41:49.997+03:00 · development · tests/initial_red · **FAIL** logs/dev_red.xml · ModuleNotFoundError: No module named src · logs/dev_red.txt · Реализовать калькуляторы и выполнить pytest
+- 2026-11-25T10:45:35.585+03:00 · development · sources/render_script_policy · **FAIL** PowerShell file requires signature · Использовать одноразовый процесс рендера
+- 2026-11-25T10:45:35.586+03:00 · development · tests/ebitda_expectation · **FAIL** logs/dev_core.xml · Ожидался положительный EBITDA merchant, получено -1535720.26032 USD/год · logs/dev_core.txt · Подтвердить Decimal и исправить ожидание
+- 2026-11-25T10:45:45.316+03:00 · development · sources/render_script_policy · **PASS** logs/source_render.txt, Windows.Data.Pdf · FIXED_AND_RETESTED
+- 2026-11-25T10:46:19.565+03:00 · development · tests/initial_red · **PASS** logs/dev_green.xml: 15 passed · FIXED_AND_RETESTED
+- 2026-11-25T10:46:19.566+03:00 · development · tests/ebitda_expectation · **PASS** logs/dev_green.xml: 15 passed · FIXED_AND_RETESTED
+- 2026-11-25T10:51:04.179+03:00 · development · rendering/word_com_probe · **FAIL** COM HRESULT -2147023584: logon session does not exist · Проверить установленный локальный R7-Office
+- 2026-11-25T10:57:19.486+03:00 · 20261125T105719_ab4ff319 · load/data_quality · **PASS** data_quality.json
+- 2026-11-25T10:57:19.701+03:00 · 20261125T105719_ab4ff319 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-25T10:57:19.702+03:00 · 20261125T105719_ab4ff319 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-25T10:57:19.703+03:00 · 20261125T105719_ab4ff319 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-25T10:57:19.703+03:00 · 20261125T105719_ab4ff319 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-25T10:57:19.704+03:00 · 20261125T105719_ab4ff319 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-25T10:57:19.704+03:00 · 20261125T105719_ab4ff319 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-25T10:57:19.705+03:00 · 20261125T105719_ab4ff319 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-25T10:57:19.705+03:00 · 20261125T105719_ab4ff319 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-25T10:57:19.706+03:00 · 20261125T105719_ab4ff319 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-25T10:57:19.707+03:00 · 20261125T105719_ab4ff319 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-25T10:57:19.707+03:00 · 20261125T105719_ab4ff319 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-25T10:57:19.708+03:00 · 20261125T105719_ab4ff319 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-25T10:57:19.709+03:00 · 20261125T105719_ab4ff319 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-25T10:57:19.709+03:00 · 20261125T105719_ab4ff319 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-25T10:57:19.710+03:00 · 20261125T105719_ab4ff319 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-25T10:57:19.710+03:00 · 20261125T105719_ab4ff319 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD/year residual_npv · Подстановка Decimal
+- 2026-11-25T10:57:19.711+03:00 · 20261125T105719_ab4ff319 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-25T10:57:19.712+03:00 · 20261125T105719_ab4ff319 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T10:57:19.712+03:00 · 20261125T105719_ab4ff319 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-25T10:57:19.713+03:00 · 20261125T105719_ab4ff319 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T10:57:19.714+03:00 · 20261125T105719_ab4ff319 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-25T10:57:19.714+03:00 · 20261125T105719_ab4ff319 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T10:57:19.715+03:00 · 20261125T105719_ab4ff319 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-25T10:57:19.716+03:00 · 20261125T105719_ab4ff319 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T10:57:19.717+03:00 · 20261125T105719_ab4ff319 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-25T10:57:19.717+03:00 · 20261125T105719_ab4ff319 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T10:57:19.718+03:00 · 20261125T105719_ab4ff319 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-25T10:57:19.719+03:00 · 20261125T105719_ab4ff319 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-25T10:57:19.719+03:00 · 20261125T105719_ab4ff319 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.720+03:00 · 20261125T105719_ab4ff319 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-25T10:57:19.720+03:00 · 20261125T105719_ab4ff319 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.721+03:00 · 20261125T105719_ab4ff319 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-25T10:57:19.721+03:00 · 20261125T105719_ab4ff319 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.722+03:00 · 20261125T105719_ab4ff319 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-25T10:57:19.722+03:00 · 20261125T105719_ab4ff319 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.723+03:00 · 20261125T105719_ab4ff319 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-25T10:57:19.723+03:00 · 20261125T105719_ab4ff319 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.724+03:00 · 20261125T105719_ab4ff319 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-25T10:57:19.724+03:00 · 20261125T105719_ab4ff319 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T10:57:19.725+03:00 · 20261125T105719_ab4ff319 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-25T10:57:19.725+03:00 · 20261125T105719_ab4ff319 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-25T10:57:19.726+03:00 · 20261125T105719_ab4ff319 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-25T10:57:19.726+03:00 · 20261125T105719_ab4ff319 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-25T10:57:19.727+03:00 · 20261125T105719_ab4ff319 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-25T10:57:19.727+03:00 · 20261125T105719_ab4ff319 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-25T10:57:19.728+03:00 · 20261125T105719_ab4ff319 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-25T10:57:19.728+03:00 · 20261125T105719_ab4ff319 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-25T10:57:19.729+03:00 · 20261125T105719_ab4ff319 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-25T10:57:19.729+03:00 · 20261125T105719_ab4ff319 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-25T10:57:19.730+03:00 · 20261125T105719_ab4ff319 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-25T10:57:19.730+03:00 · 20261125T105719_ab4ff319 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-25T10:57:19.731+03:00 · 20261125T105719_ab4ff319 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T10:57:19.731+03:00 · 20261125T105719_ab4ff319 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-25T10:57:19.732+03:00 · 20261125T105719_ab4ff319 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-25T10:57:19.732+03:00 · 20261125T105719_ab4ff319 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-25T10:57:19.733+03:00 · 20261125T105719_ab4ff319 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T10:57:19.733+03:00 · 20261125T105719_ab4ff319 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-25T10:57:19.734+03:00 · 20261125T105719_ab4ff319 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-25T10:57:19.734+03:00 · 20261125T105719_ab4ff319 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 360.0 USD/t TC02_subsidy_bridge · Удельные постоянные затраты
+- 2026-11-25T10:57:19.735+03:00 · 20261125T105719_ab4ff319 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-25T10:57:19.735+03:00 · 20261125T105719_ab4ff319 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-25T10:57:19.736+03:00 · 20261125T105719_ab4ff319 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T10:57:19.737+03:00 · 20261125T105719_ab4ff319 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T10:57:19.738+03:00 · 20261125T105719_ab4ff319 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T10:57:21.645+03:00 · 20261125T105719_ab4ff319 · core_tests/test_product_balance_and_premia · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.649+03:00 · 20261125T105719_ab4ff319 · core_tests/test_financial_limits · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.652+03:00 · 20261125T105719_ab4ff319 · core_tests/test_allocation · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.653+03:00 · 20261125T105719_ab4ff319 · core_tests/test_kkt · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.656+03:00 · 20261125T105719_ab4ff319 · core_tests/test_zero_collection · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.658+03:00 · 20261125T105719_ab4ff319 · core_tests/test_mc_reproducible · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.660+03:00 · 20261125T105719_ab4ff319 · core_tests/test_tc01 · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.662+03:00 · 20261125T105719_ab4ff319 · core_tests/test_tc02 · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.665+03:00 · 20261125T105719_ab4ff319 · core_tests/test_tc03 · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.667+03:00 · 20261125T105719_ab4ff319 · core_tests/test_tc04 · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.669+03:00 · 20261125T105719_ab4ff319 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.671+03:00 · 20261125T105719_ab4ff319 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.674+03:00 · 20261125T105719_ab4ff319 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.676+03:00 · 20261125T105719_ab4ff319 · core_tests/test_missing_field · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:21.677+03:00 · 20261125T105719_ab4ff319 · core_tests/test_all_zero_mass · **PASS** 20261125T105719_ab4ff319_core_tests.xml
+- 2026-11-25T10:57:22.347+03:00 · 20261125T105719_ab4ff319 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-25T10:57:22.413+03:00 · 20261125T105719_ab4ff319 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.416+03:00 · 20261125T105719_ab4ff319 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.417+03:00 · 20261125T105719_ab4ff319 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.419+03:00 · 20261125T105719_ab4ff319 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.420+03:00 · 20261125T105719_ab4ff319 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.422+03:00 · 20261125T105719_ab4ff319 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.428+03:00 · 20261125T105719_ab4ff319 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.464+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.466+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.468+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.470+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.471+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.473+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.475+03:00 · 20261125T105719_ab4ff319 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.518+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.520+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.522+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.524+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.526+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.528+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.529+03:00 · 20261125T105719_ab4ff319 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.576+03:00 · 20261125T105719_ab4ff319 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.578+03:00 · 20261125T105719_ab4ff319 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.580+03:00 · 20261125T105719_ab4ff319 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.584+03:00 · 20261125T105719_ab4ff319 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.586+03:00 · 20261125T105719_ab4ff319 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.590+03:00 · 20261125T105719_ab4ff319 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.594+03:00 · 20261125T105719_ab4ff319 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-25T10:57:22.619+03:00 · 20261125T105719_ab4ff319 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-25T10:57:22.622+03:00 · 20261125T105719_ab4ff319 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T10:57:22.626+03:00 · 20261125T105719_ab4ff319 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T10:57:29.218+03:00 · 20261125T105719_ab4ff319 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-25T10:57:29.220+03:00 · 20261125T105719_ab4ff319 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-25T10:57:29.221+03:00 · 20261125T105719_ab4ff319 · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-25T10:57:29.223+03:00 · 20261125T105719_ab4ff319 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-25T10:57:29.225+03:00 · 20261125T105719_ab4ff319 · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-25T10:57:29.227+03:00 · 20261125T105719_ab4ff319 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-25T10:57:36.928+03:00 · 20261125T105719_ab4ff319 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-25T10:57:36.930+03:00 · 20261125T105719_ab4ff319 · artifacts/full_pdf_layout · **FAIL** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T10:57:40.958+03:00 · 20261125T105719_ab4ff319 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-25T10:57:40.961+03:00 · 20261125T105719_ab4ff319 · artifacts/memo_pdf_layout · **FAIL** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T10:57:40.971+03:00 · 20261125T105719_ab4ff319 · render/exception · **FAIL** full: нарушена целостность отчёта или пагинация · 20261125T105719_ab4ff319_render.traceback.txt
+- 2026-11-25T10:57:40.973+03:00 · 20261125T105719_ab4ff319 · artifact_tests/dependency · **BLOCKED** 
+- 2026-11-25T10:57:41.218+03:00 · 20261125T105719_ab4ff319 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-25T11:01:49.964+03:00 · development · rendering/x2t_font_catalog · **FAIL** 20261125T105719_ab4ff319 / report_validation.json · PDF от x2t содержит заменители глифов: непустые страницы с NUL вместо кириллицы · Передать каталог desktop-кэша в XML m_sAllFontsPath
+- 2026-11-25T11:01:49.965+03:00 · development · rendering/x2t_missing_temp · **FAIL** docx_xml_probe.xml · Первый XML-пробник не сформировал PDF из-за отсутствующей временной папки · Создать рабочую папку перед x2t
+- 2026-11-25T11:01:49.966+03:00 · development · rendering/x2t_missing_temp · **PASS** logs/docx_xml_probe.pdf: извлекается кириллица, число NUL = 0 · FIXED_AND_RETESTED
+- 2026-11-25T11:01:51.817+03:00 · 20261125T110151_74580118 · load/data_quality · **PASS** data_quality.json
+- 2026-11-25T11:01:52.022+03:00 · 20261125T110151_74580118 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-25T11:01:52.023+03:00 · 20261125T110151_74580118 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-25T11:01:52.024+03:00 · 20261125T110151_74580118 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-25T11:01:52.025+03:00 · 20261125T110151_74580118 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-25T11:01:52.025+03:00 · 20261125T110151_74580118 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-25T11:01:52.026+03:00 · 20261125T110151_74580118 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-25T11:01:52.026+03:00 · 20261125T110151_74580118 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-25T11:01:52.027+03:00 · 20261125T110151_74580118 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-25T11:01:52.027+03:00 · 20261125T110151_74580118 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-25T11:01:52.028+03:00 · 20261125T110151_74580118 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-25T11:01:52.028+03:00 · 20261125T110151_74580118 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-25T11:01:52.029+03:00 · 20261125T110151_74580118 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-25T11:01:52.030+03:00 · 20261125T110151_74580118 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-25T11:01:52.030+03:00 · 20261125T110151_74580118 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-25T11:01:52.031+03:00 · 20261125T110151_74580118 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-25T11:01:52.031+03:00 · 20261125T110151_74580118 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-11-25T11:01:52.032+03:00 · 20261125T110151_74580118 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-25T11:01:52.033+03:00 · 20261125T110151_74580118 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:01:52.034+03:00 · 20261125T110151_74580118 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-25T11:01:52.035+03:00 · 20261125T110151_74580118 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:01:52.035+03:00 · 20261125T110151_74580118 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-25T11:01:52.036+03:00 · 20261125T110151_74580118 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:01:52.037+03:00 · 20261125T110151_74580118 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-25T11:01:52.037+03:00 · 20261125T110151_74580118 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:01:52.038+03:00 · 20261125T110151_74580118 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-25T11:01:52.038+03:00 · 20261125T110151_74580118 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:01:52.039+03:00 · 20261125T110151_74580118 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-25T11:01:52.040+03:00 · 20261125T110151_74580118 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-25T11:01:52.040+03:00 · 20261125T110151_74580118 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.041+03:00 · 20261125T110151_74580118 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-25T11:01:52.041+03:00 · 20261125T110151_74580118 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.042+03:00 · 20261125T110151_74580118 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-25T11:01:52.042+03:00 · 20261125T110151_74580118 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.043+03:00 · 20261125T110151_74580118 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-25T11:01:52.043+03:00 · 20261125T110151_74580118 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.044+03:00 · 20261125T110151_74580118 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-25T11:01:52.044+03:00 · 20261125T110151_74580118 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.045+03:00 · 20261125T110151_74580118 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-25T11:01:52.045+03:00 · 20261125T110151_74580118 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:01:52.046+03:00 · 20261125T110151_74580118 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-25T11:01:52.047+03:00 · 20261125T110151_74580118 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-25T11:01:52.048+03:00 · 20261125T110151_74580118 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-25T11:01:52.048+03:00 · 20261125T110151_74580118 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-25T11:01:52.049+03:00 · 20261125T110151_74580118 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-25T11:01:52.049+03:00 · 20261125T110151_74580118 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-25T11:01:52.050+03:00 · 20261125T110151_74580118 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-25T11:01:52.050+03:00 · 20261125T110151_74580118 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-25T11:01:52.051+03:00 · 20261125T110151_74580118 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-25T11:01:52.051+03:00 · 20261125T110151_74580118 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-25T11:01:52.052+03:00 · 20261125T110151_74580118 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-25T11:01:52.052+03:00 · 20261125T110151_74580118 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-25T11:01:52.053+03:00 · 20261125T110151_74580118 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:01:52.053+03:00 · 20261125T110151_74580118 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:01:52.054+03:00 · 20261125T110151_74580118 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-25T11:01:52.055+03:00 · 20261125T110151_74580118 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-25T11:01:52.055+03:00 · 20261125T110151_74580118 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:01:52.056+03:00 · 20261125T110151_74580118 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:01:52.056+03:00 · 20261125T110151_74580118 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-25T11:01:52.057+03:00 · 20261125T110151_74580118 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-11-25T11:01:52.058+03:00 · 20261125T110151_74580118 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-25T11:01:52.058+03:00 · 20261125T110151_74580118 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-25T11:01:52.059+03:00 · 20261125T110151_74580118 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:01:52.059+03:00 · 20261125T110151_74580118 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:01:52.060+03:00 · 20261125T110151_74580118 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:01:53.865+03:00 · 20261125T110151_74580118 · core_tests/test_product_balance_and_premia · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.867+03:00 · 20261125T110151_74580118 · core_tests/test_financial_limits · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.869+03:00 · 20261125T110151_74580118 · core_tests/test_allocation · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.871+03:00 · 20261125T110151_74580118 · core_tests/test_kkt · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.873+03:00 · 20261125T110151_74580118 · core_tests/test_zero_collection · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.875+03:00 · 20261125T110151_74580118 · core_tests/test_mc_reproducible · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.877+03:00 · 20261125T110151_74580118 · core_tests/test_tc01 · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.880+03:00 · 20261125T110151_74580118 · core_tests/test_tc02 · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.882+03:00 · 20261125T110151_74580118 · core_tests/test_tc03 · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.883+03:00 · 20261125T110151_74580118 · core_tests/test_tc04 · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.885+03:00 · 20261125T110151_74580118 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.888+03:00 · 20261125T110151_74580118 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.890+03:00 · 20261125T110151_74580118 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.892+03:00 · 20261125T110151_74580118 · core_tests/test_missing_field · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:53.893+03:00 · 20261125T110151_74580118 · core_tests/test_all_zero_mass · **PASS** 20261125T110151_74580118_core_tests.xml
+- 2026-11-25T11:01:54.563+03:00 · 20261125T110151_74580118 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-25T11:01:54.599+03:00 · 20261125T110151_74580118 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.601+03:00 · 20261125T110151_74580118 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.603+03:00 · 20261125T110151_74580118 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.606+03:00 · 20261125T110151_74580118 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.607+03:00 · 20261125T110151_74580118 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.609+03:00 · 20261125T110151_74580118 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.610+03:00 · 20261125T110151_74580118 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.646+03:00 · 20261125T110151_74580118 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.648+03:00 · 20261125T110151_74580118 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.650+03:00 · 20261125T110151_74580118 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.651+03:00 · 20261125T110151_74580118 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.653+03:00 · 20261125T110151_74580118 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.655+03:00 · 20261125T110151_74580118 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.658+03:00 · 20261125T110151_74580118 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.695+03:00 · 20261125T110151_74580118 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.698+03:00 · 20261125T110151_74580118 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.701+03:00 · 20261125T110151_74580118 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.703+03:00 · 20261125T110151_74580118 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.705+03:00 · 20261125T110151_74580118 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.706+03:00 · 20261125T110151_74580118 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.708+03:00 · 20261125T110151_74580118 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.748+03:00 · 20261125T110151_74580118 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.751+03:00 · 20261125T110151_74580118 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.753+03:00 · 20261125T110151_74580118 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.755+03:00 · 20261125T110151_74580118 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.756+03:00 · 20261125T110151_74580118 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.758+03:00 · 20261125T110151_74580118 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.760+03:00 · 20261125T110151_74580118 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:01:54.781+03:00 · 20261125T110151_74580118 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:01:54.782+03:00 · 20261125T110151_74580118 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:01:54.784+03:00 · 20261125T110151_74580118 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:02:01.585+03:00 · 20261125T110151_74580118 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-25T11:02:01.586+03:00 · 20261125T110151_74580118 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-25T11:02:01.588+03:00 · 20261125T110151_74580118 · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-25T11:02:01.590+03:00 · 20261125T110151_74580118 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-25T11:02:01.591+03:00 · 20261125T110151_74580118 · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-25T11:02:01.593+03:00 · 20261125T110151_74580118 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-25T11:02:06.669+03:00 · 20261125T110151_74580118 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-25T11:02:06.671+03:00 · 20261125T110151_74580118 · artifacts/full_pdf_layout · **FAIL** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:02:09.869+03:00 · 20261125T110151_74580118 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-25T11:02:09.872+03:00 · 20261125T110151_74580118 · artifacts/memo_pdf_layout · **FAIL** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:02:09.881+03:00 · 20261125T110151_74580118 · render/exception · **FAIL** full: нарушена целостность отчёта или пагинация · 20261125T110151_74580118_render.traceback.txt
+- 2026-11-25T11:02:09.883+03:00 · 20261125T110151_74580118 · artifact_tests/dependency · **BLOCKED** 
+- 2026-11-25T11:02:10.106+03:00 · 20261125T110151_74580118 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-25T11:04:15.876+03:00 · development · rendering/x2t_font_catalog · **PASS** 20261125T110151_74580118: тексты отчётов извлекаются, NPV и KPI подтверждены · FIXED_AND_RETESTED
+- 2026-11-25T11:04:15.876+03:00 · development · rendering/pdf_caption_images · **FAIL** 20261125T110151_74580118 / report_validation.json · Подписи извлекаются без пробелов; x2t размещает PNG в PDF Pattern · Нормализовать подпись и проверить вложенный /Image в рисуемом /Pattern
+- 2026-11-25T11:04:17.644+03:00 · 20261125T110417_97cc8ab7 · load/data_quality · **PASS** data_quality.json
+- 2026-11-25T11:04:17.848+03:00 · 20261125T110417_97cc8ab7 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-25T11:04:17.849+03:00 · 20261125T110417_97cc8ab7 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-25T11:04:17.849+03:00 · 20261125T110417_97cc8ab7 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-25T11:04:17.850+03:00 · 20261125T110417_97cc8ab7 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-25T11:04:17.851+03:00 · 20261125T110417_97cc8ab7 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-25T11:04:17.851+03:00 · 20261125T110417_97cc8ab7 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-25T11:04:17.852+03:00 · 20261125T110417_97cc8ab7 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-25T11:04:17.852+03:00 · 20261125T110417_97cc8ab7 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-25T11:04:17.853+03:00 · 20261125T110417_97cc8ab7 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-25T11:04:17.853+03:00 · 20261125T110417_97cc8ab7 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-25T11:04:17.854+03:00 · 20261125T110417_97cc8ab7 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-25T11:04:17.854+03:00 · 20261125T110417_97cc8ab7 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-25T11:04:17.855+03:00 · 20261125T110417_97cc8ab7 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-25T11:04:17.855+03:00 · 20261125T110417_97cc8ab7 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-25T11:04:17.856+03:00 · 20261125T110417_97cc8ab7 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-25T11:04:17.857+03:00 · 20261125T110417_97cc8ab7 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-11-25T11:04:17.857+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-25T11:04:17.858+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:04:17.859+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-25T11:04:17.860+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:04:17.860+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-25T11:04:17.861+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:04:17.861+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-25T11:04:17.862+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:04:17.863+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-25T11:04:17.864+03:00 · 20261125T110417_97cc8ab7 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:04:17.864+03:00 · 20261125T110417_97cc8ab7 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-25T11:04:17.865+03:00 · 20261125T110417_97cc8ab7 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-25T11:04:17.865+03:00 · 20261125T110417_97cc8ab7 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.866+03:00 · 20261125T110417_97cc8ab7 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-25T11:04:17.866+03:00 · 20261125T110417_97cc8ab7 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.867+03:00 · 20261125T110417_97cc8ab7 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-25T11:04:17.867+03:00 · 20261125T110417_97cc8ab7 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.868+03:00 · 20261125T110417_97cc8ab7 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-25T11:04:17.868+03:00 · 20261125T110417_97cc8ab7 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.869+03:00 · 20261125T110417_97cc8ab7 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-25T11:04:17.870+03:00 · 20261125T110417_97cc8ab7 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.870+03:00 · 20261125T110417_97cc8ab7 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-25T11:04:17.871+03:00 · 20261125T110417_97cc8ab7 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:04:17.871+03:00 · 20261125T110417_97cc8ab7 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-25T11:04:17.872+03:00 · 20261125T110417_97cc8ab7 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-25T11:04:17.873+03:00 · 20261125T110417_97cc8ab7 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-25T11:04:17.873+03:00 · 20261125T110417_97cc8ab7 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-25T11:04:17.874+03:00 · 20261125T110417_97cc8ab7 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-25T11:04:17.874+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-25T11:04:17.875+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-25T11:04:17.875+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-25T11:04:17.876+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-25T11:04:17.877+03:00 · 20261125T110417_97cc8ab7 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-25T11:04:17.877+03:00 · 20261125T110417_97cc8ab7 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-25T11:04:17.878+03:00 · 20261125T110417_97cc8ab7 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-25T11:04:17.878+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:04:17.879+03:00 · 20261125T110417_97cc8ab7 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:04:17.879+03:00 · 20261125T110417_97cc8ab7 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-25T11:04:17.880+03:00 · 20261125T110417_97cc8ab7 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-25T11:04:17.880+03:00 · 20261125T110417_97cc8ab7 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:04:17.881+03:00 · 20261125T110417_97cc8ab7 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:04:17.882+03:00 · 20261125T110417_97cc8ab7 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-25T11:04:17.882+03:00 · 20261125T110417_97cc8ab7 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-11-25T11:04:17.883+03:00 · 20261125T110417_97cc8ab7 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-25T11:04:17.883+03:00 · 20261125T110417_97cc8ab7 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-25T11:04:17.884+03:00 · 20261125T110417_97cc8ab7 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:04:17.884+03:00 · 20261125T110417_97cc8ab7 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:04:17.885+03:00 · 20261125T110417_97cc8ab7 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:04:19.615+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_product_balance_and_premia · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.619+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_financial_limits · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.621+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_allocation · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.624+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_kkt · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.627+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_zero_collection · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.629+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_mc_reproducible · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.630+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_tc01 · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.631+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_tc02 · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.633+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_tc03 · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.635+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_tc04 · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.636+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.639+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.641+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.643+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_missing_field · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:19.645+03:00 · 20261125T110417_97cc8ab7 · core_tests/test_all_zero_mass · **PASS** 20261125T110417_97cc8ab7_core_tests.xml
+- 2026-11-25T11:04:20.370+03:00 · 20261125T110417_97cc8ab7 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-25T11:04:20.411+03:00 · 20261125T110417_97cc8ab7 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.418+03:00 · 20261125T110417_97cc8ab7 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.421+03:00 · 20261125T110417_97cc8ab7 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.424+03:00 · 20261125T110417_97cc8ab7 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.427+03:00 · 20261125T110417_97cc8ab7 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.429+03:00 · 20261125T110417_97cc8ab7 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.431+03:00 · 20261125T110417_97cc8ab7 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.467+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.469+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.470+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.472+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.473+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.475+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.476+03:00 · 20261125T110417_97cc8ab7 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.514+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.516+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.517+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.519+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.521+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.523+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.525+03:00 · 20261125T110417_97cc8ab7 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.564+03:00 · 20261125T110417_97cc8ab7 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.566+03:00 · 20261125T110417_97cc8ab7 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.567+03:00 · 20261125T110417_97cc8ab7 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.569+03:00 · 20261125T110417_97cc8ab7 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.571+03:00 · 20261125T110417_97cc8ab7 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.573+03:00 · 20261125T110417_97cc8ab7 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.575+03:00 · 20261125T110417_97cc8ab7 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:04:20.594+03:00 · 20261125T110417_97cc8ab7 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:04:20.596+03:00 · 20261125T110417_97cc8ab7 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:04:20.599+03:00 · 20261125T110417_97cc8ab7 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:04:20.619+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.634+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.654+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.667+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.689+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.709+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.738+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.758+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.785+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.808+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.834+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.856+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.881+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.895+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.914+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.928+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.953+03:00 · 20261125T110417_97cc8ab7 · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.973+03:00 · 20261125T110417_97cc8ab7 · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:04:20.978+03:00 · 20261125T110417_97cc8ab7 · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:04:20.984+03:00 · 20261125T110417_97cc8ab7 · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:04:20.988+03:00 · 20261125T110417_97cc8ab7 · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:04:27.626+03:00 · 20261125T110417_97cc8ab7 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-25T11:04:27.628+03:00 · 20261125T110417_97cc8ab7 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-25T11:04:27.630+03:00 · 20261125T110417_97cc8ab7 · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-25T11:04:27.631+03:00 · 20261125T110417_97cc8ab7 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-25T11:04:27.633+03:00 · 20261125T110417_97cc8ab7 · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-25T11:04:27.635+03:00 · 20261125T110417_97cc8ab7 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-25T11:04:33.400+03:00 · 20261125T110417_97cc8ab7 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-25T11:04:33.403+03:00 · 20261125T110417_97cc8ab7 · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:04:36.750+03:00 · 20261125T110417_97cc8ab7 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-25T11:04:36.752+03:00 · 20261125T110417_97cc8ab7 · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:04:38.084+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.088+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.091+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.093+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.095+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.098+03:00 · 20261125T110417_97cc8ab7 · artifact_tests/test_report_audit · **PASS** 20261125T110417_97cc8ab7_artifact_tests.xml
+- 2026-11-25T11:04:38.253+03:00 · 20261125T110417_97cc8ab7 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-25T11:04:38.255+03:00 · 20261125T110417_97cc8ab7 · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-11-25T11:06:37.475+03:00 · development · rendering/pdf_caption_images · **PASS** 20261125T110417_97cc8ab7: 12+6 страниц, все подписи со своими изображениями, артефактный pytest 6/6 · FIXED_AND_RETESTED
+- 2026-11-25T11:06:37.477+03:00 · development · reports/visual_alignment · **WARNING** logs/visual_20261125T110417_97cc8ab7/memo_1.png · Шаблон выравнивал перенос заголовка доклада по ширине · Выровнять заголовки и содержимое таблиц влево
+- 2026-11-25T11:06:40.267+03:00 · 20261125T110639_8ddc7280 · load/data_quality · **PASS** data_quality.json
+- 2026-11-25T11:06:40.515+03:00 · 20261125T110639_8ddc7280 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-25T11:06:40.516+03:00 · 20261125T110639_8ddc7280 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-25T11:06:40.517+03:00 · 20261125T110639_8ddc7280 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-25T11:06:40.519+03:00 · 20261125T110639_8ddc7280 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-25T11:06:40.521+03:00 · 20261125T110639_8ddc7280 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-25T11:06:40.522+03:00 · 20261125T110639_8ddc7280 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-25T11:06:40.523+03:00 · 20261125T110639_8ddc7280 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-25T11:06:40.524+03:00 · 20261125T110639_8ddc7280 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-25T11:06:40.524+03:00 · 20261125T110639_8ddc7280 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-25T11:06:40.525+03:00 · 20261125T110639_8ddc7280 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-25T11:06:40.526+03:00 · 20261125T110639_8ddc7280 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-25T11:06:40.527+03:00 · 20261125T110639_8ddc7280 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-25T11:06:40.528+03:00 · 20261125T110639_8ddc7280 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-25T11:06:40.529+03:00 · 20261125T110639_8ddc7280 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-25T11:06:40.530+03:00 · 20261125T110639_8ddc7280 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-25T11:06:40.530+03:00 · 20261125T110639_8ddc7280 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-11-25T11:06:40.532+03:00 · 20261125T110639_8ddc7280 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-25T11:06:40.535+03:00 · 20261125T110639_8ddc7280 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:06:40.539+03:00 · 20261125T110639_8ddc7280 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-25T11:06:40.542+03:00 · 20261125T110639_8ddc7280 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:06:40.546+03:00 · 20261125T110639_8ddc7280 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-25T11:06:40.548+03:00 · 20261125T110639_8ddc7280 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:06:40.552+03:00 · 20261125T110639_8ddc7280 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-25T11:06:40.556+03:00 · 20261125T110639_8ddc7280 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:06:40.561+03:00 · 20261125T110639_8ddc7280 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-25T11:06:40.563+03:00 · 20261125T110639_8ddc7280 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:06:40.565+03:00 · 20261125T110639_8ddc7280 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-25T11:06:40.566+03:00 · 20261125T110639_8ddc7280 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-25T11:06:40.568+03:00 · 20261125T110639_8ddc7280 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.570+03:00 · 20261125T110639_8ddc7280 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-25T11:06:40.573+03:00 · 20261125T110639_8ddc7280 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.574+03:00 · 20261125T110639_8ddc7280 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-25T11:06:40.577+03:00 · 20261125T110639_8ddc7280 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.580+03:00 · 20261125T110639_8ddc7280 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-25T11:06:40.582+03:00 · 20261125T110639_8ddc7280 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.584+03:00 · 20261125T110639_8ddc7280 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-25T11:06:40.588+03:00 · 20261125T110639_8ddc7280 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.591+03:00 · 20261125T110639_8ddc7280 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-25T11:06:40.593+03:00 · 20261125T110639_8ddc7280 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:06:40.595+03:00 · 20261125T110639_8ddc7280 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-25T11:06:40.598+03:00 · 20261125T110639_8ddc7280 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-25T11:06:40.600+03:00 · 20261125T110639_8ddc7280 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-25T11:06:40.602+03:00 · 20261125T110639_8ddc7280 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-25T11:06:40.604+03:00 · 20261125T110639_8ddc7280 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-25T11:06:40.606+03:00 · 20261125T110639_8ddc7280 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-25T11:06:40.607+03:00 · 20261125T110639_8ddc7280 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-25T11:06:40.609+03:00 · 20261125T110639_8ddc7280 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-25T11:06:40.610+03:00 · 20261125T110639_8ddc7280 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-25T11:06:40.613+03:00 · 20261125T110639_8ddc7280 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-25T11:06:40.615+03:00 · 20261125T110639_8ddc7280 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-25T11:06:40.617+03:00 · 20261125T110639_8ddc7280 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-25T11:06:40.620+03:00 · 20261125T110639_8ddc7280 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:06:40.623+03:00 · 20261125T110639_8ddc7280 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:06:40.624+03:00 · 20261125T110639_8ddc7280 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-25T11:06:40.625+03:00 · 20261125T110639_8ddc7280 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-25T11:06:40.627+03:00 · 20261125T110639_8ddc7280 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:06:40.629+03:00 · 20261125T110639_8ddc7280 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:06:40.631+03:00 · 20261125T110639_8ddc7280 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-25T11:06:40.632+03:00 · 20261125T110639_8ddc7280 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-11-25T11:06:40.634+03:00 · 20261125T110639_8ddc7280 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-25T11:06:40.637+03:00 · 20261125T110639_8ddc7280 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-25T11:06:40.639+03:00 · 20261125T110639_8ddc7280 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:06:40.641+03:00 · 20261125T110639_8ddc7280 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:06:40.643+03:00 · 20261125T110639_8ddc7280 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:06:46.197+03:00 · 20261125T110639_8ddc7280 · core_tests/test_product_balance_and_premia · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.200+03:00 · 20261125T110639_8ddc7280 · core_tests/test_financial_limits · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.203+03:00 · 20261125T110639_8ddc7280 · core_tests/test_allocation · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.206+03:00 · 20261125T110639_8ddc7280 · core_tests/test_kkt · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.209+03:00 · 20261125T110639_8ddc7280 · core_tests/test_zero_collection · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.212+03:00 · 20261125T110639_8ddc7280 · core_tests/test_binding_capacity_and_coincident_bounds · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.215+03:00 · 20261125T110639_8ddc7280 · core_tests/test_project_zero_spot_keeps_independent_blocks · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.217+03:00 · 20261125T110639_8ddc7280 · core_tests/test_mc_reproducible · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.221+03:00 · 20261125T110639_8ddc7280 · core_tests/test_tc01 · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.223+03:00 · 20261125T110639_8ddc7280 · core_tests/test_tc02 · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.224+03:00 · 20261125T110639_8ddc7280 · core_tests/test_tc03 · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.227+03:00 · 20261125T110639_8ddc7280 · core_tests/test_tc04 · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.229+03:00 · 20261125T110639_8ddc7280 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.230+03:00 · 20261125T110639_8ddc7280 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.232+03:00 · 20261125T110639_8ddc7280 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.235+03:00 · 20261125T110639_8ddc7280 · core_tests/test_missing_field · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.237+03:00 · 20261125T110639_8ddc7280 · core_tests/test_all_zero_mass · **PASS** 20261125T110639_8ddc7280_core_tests.xml
+- 2026-11-25T11:06:46.936+03:00 · 20261125T110639_8ddc7280 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-25T11:06:46.977+03:00 · 20261125T110639_8ddc7280 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.981+03:00 · 20261125T110639_8ddc7280 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.982+03:00 · 20261125T110639_8ddc7280 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.984+03:00 · 20261125T110639_8ddc7280 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.988+03:00 · 20261125T110639_8ddc7280 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.991+03:00 · 20261125T110639_8ddc7280 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:06:46.994+03:00 · 20261125T110639_8ddc7280 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.037+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.040+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.042+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.044+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.048+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.053+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.057+03:00 · 20261125T110639_8ddc7280 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.098+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.101+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.103+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.105+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.107+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.108+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.110+03:00 · 20261125T110639_8ddc7280 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.153+03:00 · 20261125T110639_8ddc7280 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.156+03:00 · 20261125T110639_8ddc7280 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.158+03:00 · 20261125T110639_8ddc7280 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.161+03:00 · 20261125T110639_8ddc7280 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.163+03:00 · 20261125T110639_8ddc7280 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.166+03:00 · 20261125T110639_8ddc7280 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.168+03:00 · 20261125T110639_8ddc7280 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:06:47.196+03:00 · 20261125T110639_8ddc7280 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:06:47.198+03:00 · 20261125T110639_8ddc7280 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:06:47.200+03:00 · 20261125T110639_8ddc7280 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:06:47.227+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.244+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.272+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.284+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.310+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.324+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.346+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.359+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.387+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.402+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.428+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.445+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.470+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.482+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.507+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.521+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.550+03:00 · 20261125T110639_8ddc7280 · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.566+03:00 · 20261125T110639_8ddc7280 · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:06:47.571+03:00 · 20261125T110639_8ddc7280 · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:06:47.578+03:00 · 20261125T110639_8ddc7280 · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:06:47.584+03:00 · 20261125T110639_8ddc7280 · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:06:56.172+03:00 · 20261125T110639_8ddc7280 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-25T11:06:56.178+03:00 · 20261125T110639_8ddc7280 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-25T11:06:56.184+03:00 · 20261125T110639_8ddc7280 · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-25T11:06:56.187+03:00 · 20261125T110639_8ddc7280 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-25T11:06:56.188+03:00 · 20261125T110639_8ddc7280 · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-25T11:06:56.189+03:00 · 20261125T110639_8ddc7280 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-25T11:07:02.794+03:00 · 20261125T110639_8ddc7280 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-25T11:07:02.799+03:00 · 20261125T110639_8ddc7280 · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:07:07.447+03:00 · 20261125T110639_8ddc7280 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-25T11:07:07.449+03:00 · 20261125T110639_8ddc7280 · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:07:10.209+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.215+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.222+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.228+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.234+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.239+03:00 · 20261125T110639_8ddc7280 · artifact_tests/test_report_audit · **PASS** 20261125T110639_8ddc7280_artifact_tests.xml
+- 2026-11-25T11:07:10.631+03:00 · 20261125T110639_8ddc7280 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-25T11:07:10.633+03:00 · 20261125T110639_8ddc7280 · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-11-25T11:08:07.521+03:00 · development · reports/visual_alignment · **PASS** logs/visual_20261125T110639_8ddc7280/memo_1.png · FIXED_AND_RETESTED
+- 2026-11-25T11:08:07.522+03:00 · development · plots/margin_legend · **WARNING** logs/visual_20261125T110639_8ddc7280/figures_2.png · Легенда перекрывала верхнюю часть столбца Co · Перенести легенду вправо
+- 2026-11-25T11:08:09.988+03:00 · 20261125T110809_d06ab758 · load/data_quality · **PASS** data_quality.json
+- 2026-11-25T11:08:10.208+03:00 · 20261125T110809_d06ab758 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-25T11:08:10.209+03:00 · 20261125T110809_d06ab758 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-25T11:08:10.209+03:00 · 20261125T110809_d06ab758 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-25T11:08:10.210+03:00 · 20261125T110809_d06ab758 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-25T11:08:10.211+03:00 · 20261125T110809_d06ab758 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-25T11:08:10.212+03:00 · 20261125T110809_d06ab758 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-25T11:08:10.212+03:00 · 20261125T110809_d06ab758 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-25T11:08:10.213+03:00 · 20261125T110809_d06ab758 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-25T11:08:10.214+03:00 · 20261125T110809_d06ab758 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-25T11:08:10.215+03:00 · 20261125T110809_d06ab758 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-25T11:08:10.216+03:00 · 20261125T110809_d06ab758 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-25T11:08:10.216+03:00 · 20261125T110809_d06ab758 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-25T11:08:10.217+03:00 · 20261125T110809_d06ab758 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-25T11:08:10.218+03:00 · 20261125T110809_d06ab758 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-25T11:08:10.218+03:00 · 20261125T110809_d06ab758 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-25T11:08:10.219+03:00 · 20261125T110809_d06ab758 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-11-25T11:08:10.220+03:00 · 20261125T110809_d06ab758 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-25T11:08:10.221+03:00 · 20261125T110809_d06ab758 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:08:10.222+03:00 · 20261125T110809_d06ab758 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-25T11:08:10.223+03:00 · 20261125T110809_d06ab758 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:08:10.224+03:00 · 20261125T110809_d06ab758 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-25T11:08:10.225+03:00 · 20261125T110809_d06ab758 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:08:10.226+03:00 · 20261125T110809_d06ab758 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-25T11:08:10.227+03:00 · 20261125T110809_d06ab758 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:08:10.228+03:00 · 20261125T110809_d06ab758 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-25T11:08:10.229+03:00 · 20261125T110809_d06ab758 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-25T11:08:10.229+03:00 · 20261125T110809_d06ab758 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-25T11:08:10.230+03:00 · 20261125T110809_d06ab758 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-25T11:08:10.231+03:00 · 20261125T110809_d06ab758 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.231+03:00 · 20261125T110809_d06ab758 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-25T11:08:10.232+03:00 · 20261125T110809_d06ab758 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.232+03:00 · 20261125T110809_d06ab758 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-25T11:08:10.233+03:00 · 20261125T110809_d06ab758 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.233+03:00 · 20261125T110809_d06ab758 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-25T11:08:10.234+03:00 · 20261125T110809_d06ab758 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.234+03:00 · 20261125T110809_d06ab758 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-25T11:08:10.235+03:00 · 20261125T110809_d06ab758 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.235+03:00 · 20261125T110809_d06ab758 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-25T11:08:10.236+03:00 · 20261125T110809_d06ab758 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-25T11:08:10.237+03:00 · 20261125T110809_d06ab758 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-25T11:08:10.237+03:00 · 20261125T110809_d06ab758 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-25T11:08:10.238+03:00 · 20261125T110809_d06ab758 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-25T11:08:10.239+03:00 · 20261125T110809_d06ab758 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-25T11:08:10.239+03:00 · 20261125T110809_d06ab758 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-25T11:08:10.240+03:00 · 20261125T110809_d06ab758 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-25T11:08:10.240+03:00 · 20261125T110809_d06ab758 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-25T11:08:10.241+03:00 · 20261125T110809_d06ab758 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-25T11:08:10.241+03:00 · 20261125T110809_d06ab758 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-25T11:08:10.242+03:00 · 20261125T110809_d06ab758 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-25T11:08:10.242+03:00 · 20261125T110809_d06ab758 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-25T11:08:10.243+03:00 · 20261125T110809_d06ab758 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-25T11:08:10.243+03:00 · 20261125T110809_d06ab758 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:08:10.243+03:00 · 20261125T110809_d06ab758 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:08:10.244+03:00 · 20261125T110809_d06ab758 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-25T11:08:10.245+03:00 · 20261125T110809_d06ab758 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-25T11:08:10.245+03:00 · 20261125T110809_d06ab758 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-25T11:08:10.246+03:00 · 20261125T110809_d06ab758 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-25T11:08:10.247+03:00 · 20261125T110809_d06ab758 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-25T11:08:10.248+03:00 · 20261125T110809_d06ab758 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-11-25T11:08:10.248+03:00 · 20261125T110809_d06ab758 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-25T11:08:10.249+03:00 · 20261125T110809_d06ab758 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-25T11:08:10.249+03:00 · 20261125T110809_d06ab758 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:08:10.250+03:00 · 20261125T110809_d06ab758 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:08:10.250+03:00 · 20261125T110809_d06ab758 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-25T11:08:12.164+03:00 · 20261125T110809_d06ab758 · core_tests/test_product_balance_and_premia · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.166+03:00 · 20261125T110809_d06ab758 · core_tests/test_financial_limits · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.168+03:00 · 20261125T110809_d06ab758 · core_tests/test_allocation · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.169+03:00 · 20261125T110809_d06ab758 · core_tests/test_kkt · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.171+03:00 · 20261125T110809_d06ab758 · core_tests/test_zero_collection · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.173+03:00 · 20261125T110809_d06ab758 · core_tests/test_binding_capacity_and_coincident_bounds · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.175+03:00 · 20261125T110809_d06ab758 · core_tests/test_project_zero_spot_keeps_independent_blocks · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.176+03:00 · 20261125T110809_d06ab758 · core_tests/test_mc_reproducible · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.178+03:00 · 20261125T110809_d06ab758 · core_tests/test_tc01 · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.180+03:00 · 20261125T110809_d06ab758 · core_tests/test_tc02 · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.182+03:00 · 20261125T110809_d06ab758 · core_tests/test_tc03 · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.184+03:00 · 20261125T110809_d06ab758 · core_tests/test_tc04 · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.186+03:00 · 20261125T110809_d06ab758 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.188+03:00 · 20261125T110809_d06ab758 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.190+03:00 · 20261125T110809_d06ab758 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.192+03:00 · 20261125T110809_d06ab758 · core_tests/test_missing_field · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.194+03:00 · 20261125T110809_d06ab758 · core_tests/test_all_zero_mass · **PASS** 20261125T110809_d06ab758_core_tests.xml
+- 2026-11-25T11:08:12.871+03:00 · 20261125T110809_d06ab758 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-25T11:08:12.910+03:00 · 20261125T110809_d06ab758 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.913+03:00 · 20261125T110809_d06ab758 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.915+03:00 · 20261125T110809_d06ab758 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.917+03:00 · 20261125T110809_d06ab758 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.919+03:00 · 20261125T110809_d06ab758 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.921+03:00 · 20261125T110809_d06ab758 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.924+03:00 · 20261125T110809_d06ab758 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.974+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.977+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.980+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.983+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.986+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.989+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:08:12.993+03:00 · 20261125T110809_d06ab758 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.045+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.048+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.050+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.053+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.055+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.056+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.058+03:00 · 20261125T110809_d06ab758 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.108+03:00 · 20261125T110809_d06ab758 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.110+03:00 · 20261125T110809_d06ab758 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.111+03:00 · 20261125T110809_d06ab758 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.116+03:00 · 20261125T110809_d06ab758 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.119+03:00 · 20261125T110809_d06ab758 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.122+03:00 · 20261125T110809_d06ab758 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.126+03:00 · 20261125T110809_d06ab758 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-25T11:08:13.150+03:00 · 20261125T110809_d06ab758 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:08:13.153+03:00 · 20261125T110809_d06ab758 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:08:13.157+03:00 · 20261125T110809_d06ab758 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-25T11:08:13.184+03:00 · 20261125T110809_d06ab758 · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.201+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.226+03:00 · 20261125T110809_d06ab758 · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.241+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.261+03:00 · 20261125T110809_d06ab758 · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.275+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.301+03:00 · 20261125T110809_d06ab758 · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.320+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.343+03:00 · 20261125T110809_d06ab758 · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.357+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.378+03:00 · 20261125T110809_d06ab758 · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.402+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.431+03:00 · 20261125T110809_d06ab758 · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.452+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.480+03:00 · 20261125T110809_d06ab758 · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.492+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.513+03:00 · 20261125T110809_d06ab758 · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.525+03:00 · 20261125T110809_d06ab758 · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-25T11:08:13.530+03:00 · 20261125T110809_d06ab758 · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:08:13.538+03:00 · 20261125T110809_d06ab758 · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:08:13.544+03:00 · 20261125T110809_d06ab758 · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-25T11:08:20.847+03:00 · 20261125T110809_d06ab758 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-25T11:08:20.848+03:00 · 20261125T110809_d06ab758 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-25T11:08:20.849+03:00 · 20261125T110809_d06ab758 · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-25T11:08:20.851+03:00 · 20261125T110809_d06ab758 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-25T11:08:20.853+03:00 · 20261125T110809_d06ab758 · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-25T11:08:20.856+03:00 · 20261125T110809_d06ab758 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-25T11:08:27.412+03:00 · 20261125T110809_d06ab758 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-25T11:08:27.414+03:00 · 20261125T110809_d06ab758 · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:08:30.959+03:00 · 20261125T110809_d06ab758 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-25T11:08:30.961+03:00 · 20261125T110809_d06ab758 · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-25T11:08:32.384+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.387+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.389+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.391+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.392+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.395+03:00 · 20261125T110809_d06ab758 · artifact_tests/test_report_audit · **PASS** 20261125T110809_d06ab758_artifact_tests.xml
+- 2026-11-25T11:08:32.601+03:00 · 20261125T110809_d06ab758 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-25T11:08:32.602+03:00 · 20261125T110809_d06ab758 · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-11-25T11:09:58.752+03:00 · 20261125T110809_d06ab758 · visual/evidence_encoding · **FAIL** OSError [Errno 22]: PowerShell pipe turned Cyrillic paths into question marks · Явный UTF-8 для канала PowerShell → Python
+- 2026-11-25T11:09:58.774+03:00 · 20261125T110809_d06ab758 · visual/evidence_encoding · **PASS** docs/VISUAL_REVIEW.json · FIXED_AND_RETESTED
+- 2026-11-25T11:09:58.775+03:00 · 20261125T110809_d06ab758 · plots/margin_legend · **PASS** figures/03_margins.png и review/full/page_06.png · FIXED_AND_RETESTED
+- 2026-11-25T11:09:59.285+03:00 · 20261125T110809_d06ab758 · visual/figures/01_cvp.png · **PASS** SHA-256 412e7159c00e1fab53399a43d3a1719ad239873e4ecad5ace56ea90ac44e0729 · Три корня, нулевая линия и граница мощности видны. Пунктир отмечает условные объёмы.
+- 2026-11-25T11:09:59.286+03:00 · 20261125T110809_d06ab758 · visual/figures/02_cobalt.png · **PASS** SHA-256 d5cc4b0e790ea86ced117f3c19e5d549232185443d8388203d7aac8ece730138 · Обе базы и три кривые различимы. Базовая цена и шкалы видны.
+- 2026-11-25T11:09:59.286+03:00 · 20261125T110809_d06ab758 · visual/figures/03_margins.png · **PASS** SHA-256 a9a2e3f193f6747295f923cba504d93bdd2c90638e08eb7f4020824d22016627 · Легенда перенесена вправо и открывает столбец Co. Отрицательная маржа видна.
+- 2026-11-25T11:09:59.287+03:00 · 20261125T110809_d06ab758 · visual/figures/04_logistics.png · **PASS** SHA-256 38712e0630e1801ae14c6019ed74b32cd630c1a6b0072fd658a68fbdf02bea5b · Три панели, зона сверх мощности, оптимум, нормы и граница q=1 читаются.
+- 2026-11-25T11:09:59.287+03:00 · 20261125T110809_d06ab758 · visual/figures/05_risk.png · **PASS** SHA-256 d95b970399acc00d86bba54e904b6c01322aa0ae48989c3b2e6e9a3f552f76d9 · Полный диапазон, увеличенный хвост, маркер толлинга и линии риска различимы.
+- 2026-11-25T11:09:59.288+03:00 · 20261125T110809_d06ab758 · visual/figures/06_contracts.png · **PASS** SHA-256 df5761ae064af94d7421f42f51b12d8745e0d8d43232d0e290612238ffa64b48 · Отрицательные NPV, две серии хвостовых метрик и нулевая линия видны.
+- 2026-11-25T11:09:59.288+03:00 · 20261125T110809_d06ab758 · visual/Отчет_ЭА_6_полный.docx · **PASS** SHA-256 fcd38eec840579c615a7757133c110ce4536a6ebd492b655528ae6e3def9a45e · Пакет открывается. Просмотрено 12 страниц в рендере Р7-Офис.
+- 2026-11-25T11:09:59.289+03:00 · 20261125T110809_d06ab758 · visual/Отчет_ЭА_6_полный.pdf · **PASS** SHA-256 6961f7f2b8d70076ed6506751a9b35aa007c6f59951678575db8edb3965e5ba0 · Просмотрено 12 растров. Все страницы содержат материал, подписи рядом с рисунками.
+- 2026-11-25T11:09:59.289+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_01.png · **PASS** SHA-256 9586a66c3d421276896576b2ad6af4787661c21856c24a5c51f195c985c50099 · Титульная страница по шаблону, заполнены название и объект.
+- 2026-11-25T11:09:59.290+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_02.png · **PASS** SHA-256 5dd5184745ae2a60160082f87749cbc97aaca95b1b61318799e7fd4a516ca71e · Таблица источников и условия читаются, строки целые.
+- 2026-11-25T11:09:59.290+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_03.png · **PASS** SHA-256 dd14fa8d4eba6871ef546266fe53efcb898f156c17aebf0f9734cb2efea9d66c · Материальный и стоимостный балансы видны, формулы и единицы читаемы.
+- 2026-11-25T11:09:59.291+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_04.png · **PASS** SHA-256 14613e553d8f197d22f72fb3b28be70cb94c4aed1222e99a10edc320c5b735b6 · Три BE, пороги и график с анализом помещаются на странице.
+- 2026-11-25T11:09:59.291+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_05.png · **PASS** SHA-256 5c183c9f5a2790bf5160ac1cf2c575054c49379179e90849adea5a89f34e6909 · Два пула, график Co и интерпретация сверстаны вместе.
+- 2026-11-25T11:09:59.292+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_06.png · **PASS** SHA-256 cf651a6739d1070fd25f9bf946bac179efadeef0a9026c93c48993f060e4f6fa · Таблица и график маржи на одной странице. Легенда открывает столбец.
+- 2026-11-25T11:09:59.292+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_07.png · **PASS** SHA-256 0162520a6b0ded279aa53b90d809243ea838b05c27ac5b4d4a160104c0706975 · Нормативные точки, логистика и прокси расширения видны.
+- 2026-11-25T11:09:59.293+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_08.png · **PASS** SHA-256 ce80f956e3397122925626703c7ec80d42770b54cdd732183029257768fd801c · Множители и извлечение читаются с единицами, заголовки колонок полностью видны.
+- 2026-11-25T11:09:59.294+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_09.png · **PASS** SHA-256 d8fa6765b7e9ce5f2d1ce7efde1bd5c4de0c13d2ec8078e8f3716fcfdbf0fbab · Таблица рисков, гистограмма и увеличенный хвост помещаются вместе с анализом.
+- 2026-11-25T11:09:59.294+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_10.png · **PASS** SHA-256 bdda25a986d44e190f20146306d97fc8b5fe158f2cfa6c811c3931065ae18cb9 · Интервалы, NPV и сравнение OU читаются. Иллюстрация и пояснение на одной странице.
+- 2026-11-25T11:09:59.295+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_11.png · **PASS** SHA-256 c7e3952260b78b324948d21c3ccb60e406c87c1e8ce6259463aca6d140c31cc3 · Видны четыре стресс-теста и выводы.
+- 2026-11-25T11:09:59.295+03:00 · 20261125T110809_d06ab758 · visual/review/full/page_12.png · **PASS** SHA-256 40c1ce952cfd0d7e408eb39e6c5bc2a2e4799387e2c3b67319e9752f431df386 · Таблица проверки и ограничения полностью видны.
+- 2026-11-25T11:09:59.296+03:00 · 20261125T110809_d06ab758 · visual/Доклад_руководству_ЭА_6.docx · **PASS** SHA-256 5595bbf9ffd48cd8ec3a27c5e75191752d832fd54a166300c4d691cf7d79753d · Пакет открывается. Просмотрено 6 страниц в рендере Р7-Офис.
+- 2026-11-25T11:09:59.297+03:00 · 20261125T110809_d06ab758 · visual/Доклад_руководству_ЭА_6.pdf · **PASS** SHA-256 51b9507633f1fa56ed7303bbeebdfb2eaf5aa4099193fdb8affc90a6277c9f57 · Просмотрено 6 растров. Все страницы содержат материал, подписи рядом с рисунками.
+- 2026-11-25T11:09:59.297+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_01.png · **PASS** SHA-256 436fe975d4b7c0c929ffce81e3d9610fe0ead5685ec87bdbaab4c943e7db67da · Название выровнено влево. Решение и KPI видны на первом листе.
+- 2026-11-25T11:09:59.298+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_02.png · **PASS** SHA-256 8284ee1af035ab582a95719f8f063dba84975eb5288e43d23e87451d1b99ba19 · Три BE и пороги сделки читаются. Рисунок и вывод после таблиц.
+- 2026-11-25T11:09:59.298+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_03.png · **PASS** SHA-256 10b1a60dad891bbf666d28029b76d10e09b33de619b772fc8f23cebfc13f3cd3 · Два пула и сравнение методов видны. График с подписью и пояснением расположен целиком.
+- 2026-11-25T11:09:59.299+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_04.png · **PASS** SHA-256 c383360b59e7a555b203d8b62407c42263cb8585e10119933b7bb2aa51f8a4a5 · Нормативы, дефицит мощности, график и оценка расширения видны вместе.
+- 2026-11-25T11:09:59.299+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_05.png · **PASS** SHA-256 5cc48a151a010f3429329834706b38321a260ca178954709bd55576b2c556736 · Сравнение риска, хвост гистограммы, ставки и условия договора видны полностью.
+- 2026-11-25T11:09:59.300+03:00 · 20261125T110809_d06ab758 · visual/review/memo/page_06.png · **PASS** SHA-256 76f0d169fa699aaadb8ea7e529305eddeb8110d9cae87638b9af13899edbc330 · Все TC помещаются в одну таблицу. Условия возвращения к проекту читаются.
+- 2026-11-25T11:09:59.334+03:00 · 20261125T110809_d06ab758 · visual/visual_review · **PASS** VISUAL_REVIEW.json · FIXED_AND_RETESTED
+- 2026-11-26T15:37:41.075+03:00 · 20261126T153739_6d91b69c · load/data_quality · **PASS** data_quality.json
+- 2026-11-26T15:37:41.771+03:00 · 20261126T153739_6d91b69c · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-11-26T15:37:41.773+03:00 · 20261126T153739_6d91b69c · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-11-26T15:37:41.774+03:00 · 20261126T153739_6d91b69c · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-11-26T15:37:41.776+03:00 · 20261126T153739_6d91b69c · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-11-26T15:37:41.777+03:00 · 20261126T153739_6d91b69c · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-11-26T15:37:41.779+03:00 · 20261126T153739_6d91b69c · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-11-26T15:37:41.781+03:00 · 20261126T153739_6d91b69c · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-11-26T15:37:41.783+03:00 · 20261126T153739_6d91b69c · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-11-26T15:37:41.785+03:00 · 20261126T153739_6d91b69c · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-11-26T15:37:41.788+03:00 · 20261126T153739_6d91b69c · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-11-26T15:37:41.790+03:00 · 20261126T153739_6d91b69c · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-11-26T15:37:41.791+03:00 · 20261126T153739_6d91b69c · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-11-26T15:37:41.793+03:00 · 20261126T153739_6d91b69c · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-11-26T15:37:41.794+03:00 · 20261126T153739_6d91b69c · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-11-26T15:37:41.796+03:00 · 20261126T153739_6d91b69c · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-11-26T15:37:41.798+03:00 · 20261126T153739_6d91b69c · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-11-26T15:37:41.800+03:00 · 20261126T153739_6d91b69c · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-11-26T15:37:41.803+03:00 · 20261126T153739_6d91b69c · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-26T15:37:41.805+03:00 · 20261126T153739_6d91b69c · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-11-26T15:37:41.807+03:00 · 20261126T153739_6d91b69c · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-26T15:37:41.809+03:00 · 20261126T153739_6d91b69c · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-11-26T15:37:41.811+03:00 · 20261126T153739_6d91b69c · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-26T15:37:41.814+03:00 · 20261126T153739_6d91b69c · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-11-26T15:37:41.815+03:00 · 20261126T153739_6d91b69c · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-26T15:37:41.817+03:00 · 20261126T153739_6d91b69c · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-11-26T15:37:41.820+03:00 · 20261126T153739_6d91b69c · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-11-26T15:37:41.824+03:00 · 20261126T153739_6d91b69c · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-11-26T15:37:41.827+03:00 · 20261126T153739_6d91b69c · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-11-26T15:37:41.831+03:00 · 20261126T153739_6d91b69c · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.834+03:00 · 20261126T153739_6d91b69c · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-11-26T15:37:41.837+03:00 · 20261126T153739_6d91b69c · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.840+03:00 · 20261126T153739_6d91b69c · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-11-26T15:37:41.842+03:00 · 20261126T153739_6d91b69c · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.844+03:00 · 20261126T153739_6d91b69c · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-11-26T15:37:41.846+03:00 · 20261126T153739_6d91b69c · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.848+03:00 · 20261126T153739_6d91b69c · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-11-26T15:37:41.849+03:00 · 20261126T153739_6d91b69c · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.851+03:00 · 20261126T153739_6d91b69c · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-11-26T15:37:41.853+03:00 · 20261126T153739_6d91b69c · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-11-26T15:37:41.855+03:00 · 20261126T153739_6d91b69c · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-11-26T15:37:41.857+03:00 · 20261126T153739_6d91b69c · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-11-26T15:37:41.858+03:00 · 20261126T153739_6d91b69c · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-11-26T15:37:41.859+03:00 · 20261126T153739_6d91b69c · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-11-26T15:37:41.861+03:00 · 20261126T153739_6d91b69c · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-11-26T15:37:41.863+03:00 · 20261126T153739_6d91b69c · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-11-26T15:37:41.865+03:00 · 20261126T153739_6d91b69c · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-11-26T15:37:41.866+03:00 · 20261126T153739_6d91b69c · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-11-26T15:37:41.867+03:00 · 20261126T153739_6d91b69c · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-11-26T15:37:41.870+03:00 · 20261126T153739_6d91b69c · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-11-26T15:37:41.872+03:00 · 20261126T153739_6d91b69c · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-11-26T15:37:41.873+03:00 · 20261126T153739_6d91b69c · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-11-26T15:37:41.874+03:00 · 20261126T153739_6d91b69c · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-26T15:37:41.876+03:00 · 20261126T153739_6d91b69c · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-11-26T15:37:41.878+03:00 · 20261126T153739_6d91b69c · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-11-26T15:37:41.880+03:00 · 20261126T153739_6d91b69c · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-11-26T15:37:41.882+03:00 · 20261126T153739_6d91b69c · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-11-26T15:37:41.884+03:00 · 20261126T153739_6d91b69c · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-11-26T15:37:41.886+03:00 · 20261126T153739_6d91b69c · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-11-26T15:37:41.888+03:00 · 20261126T153739_6d91b69c · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-11-26T15:37:41.889+03:00 · 20261126T153739_6d91b69c · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-11-26T15:37:41.891+03:00 · 20261126T153739_6d91b69c · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-11-26T15:37:41.893+03:00 · 20261126T153739_6d91b69c · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-11-26T15:37:41.895+03:00 · 20261126T153739_6d91b69c · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-26T15:37:41.898+03:00 · 20261126T153739_6d91b69c · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-11-26T15:37:45.014+03:00 · 20261126T153739_6d91b69c · core_tests/test_product_balance_and_premia · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.016+03:00 · 20261126T153739_6d91b69c · core_tests/test_financial_limits · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.017+03:00 · 20261126T153739_6d91b69c · core_tests/test_allocation · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.021+03:00 · 20261126T153739_6d91b69c · core_tests/test_kkt · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.023+03:00 · 20261126T153739_6d91b69c · core_tests/test_zero_collection · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.025+03:00 · 20261126T153739_6d91b69c · core_tests/test_binding_capacity_and_coincident_bounds · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.029+03:00 · 20261126T153739_6d91b69c · core_tests/test_project_zero_spot_keeps_independent_blocks · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.031+03:00 · 20261126T153739_6d91b69c · core_tests/test_mc_reproducible · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.033+03:00 · 20261126T153739_6d91b69c · core_tests/test_tc01 · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.037+03:00 · 20261126T153739_6d91b69c · core_tests/test_tc02 · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.040+03:00 · 20261126T153739_6d91b69c · core_tests/test_tc03 · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.042+03:00 · 20261126T153739_6d91b69c · core_tests/test_tc04 · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.045+03:00 · 20261126T153739_6d91b69c · core_tests/test_bad_correlation[matrix0] · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.048+03:00 · 20261126T153739_6d91b69c · core_tests/test_bad_correlation[matrix1] · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.050+03:00 · 20261126T153739_6d91b69c · core_tests/test_bad_correlation[matrix2] · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.054+03:00 · 20261126T153739_6d91b69c · core_tests/test_missing_field · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.056+03:00 · 20261126T153739_6d91b69c · core_tests/test_all_zero_mass · **PASS** 20261126T153739_6d91b69c_core_tests.xml
+- 2026-11-26T15:37:45.846+03:00 · 20261126T153739_6d91b69c · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-11-26T15:37:45.887+03:00 · 20261126T153739_6d91b69c · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.890+03:00 · 20261126T153739_6d91b69c · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.892+03:00 · 20261126T153739_6d91b69c · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.896+03:00 · 20261126T153739_6d91b69c · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.900+03:00 · 20261126T153739_6d91b69c · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.902+03:00 · 20261126T153739_6d91b69c · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.905+03:00 · 20261126T153739_6d91b69c · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.940+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.943+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.945+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.947+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.949+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.951+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.953+03:00 · 20261126T153739_6d91b69c · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.990+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.992+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.994+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.996+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-11-26T15:37:45.998+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.000+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.002+03:00 · 20261126T153739_6d91b69c · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.040+03:00 · 20261126T153739_6d91b69c · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.042+03:00 · 20261126T153739_6d91b69c · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.044+03:00 · 20261126T153739_6d91b69c · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.046+03:00 · 20261126T153739_6d91b69c · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.049+03:00 · 20261126T153739_6d91b69c · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.052+03:00 · 20261126T153739_6d91b69c · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.054+03:00 · 20261126T153739_6d91b69c · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-11-26T15:37:46.072+03:00 · 20261126T153739_6d91b69c · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-11-26T15:37:46.075+03:00 · 20261126T153739_6d91b69c · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-11-26T15:37:46.077+03:00 · 20261126T153739_6d91b69c · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-11-26T15:37:46.099+03:00 · 20261126T153739_6d91b69c · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.113+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.135+03:00 · 20261126T153739_6d91b69c · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.150+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.174+03:00 · 20261126T153739_6d91b69c · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.191+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.210+03:00 · 20261126T153739_6d91b69c · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.222+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.247+03:00 · 20261126T153739_6d91b69c · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.262+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.289+03:00 · 20261126T153739_6d91b69c · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.304+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.328+03:00 · 20261126T153739_6d91b69c · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.346+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.364+03:00 · 20261126T153739_6d91b69c · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.377+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.403+03:00 · 20261126T153739_6d91b69c · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.416+03:00 · 20261126T153739_6d91b69c · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-11-26T15:37:46.420+03:00 · 20261126T153739_6d91b69c · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-26T15:37:46.424+03:00 · 20261126T153739_6d91b69c · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-26T15:37:46.428+03:00 · 20261126T153739_6d91b69c · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-11-26T15:37:54.564+03:00 · 20261126T153739_6d91b69c · plots/01_cvp · **PASS** plot_validation.json
+- 2026-11-26T15:37:54.566+03:00 · 20261126T153739_6d91b69c · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-11-26T15:37:54.568+03:00 · 20261126T153739_6d91b69c · plots/03_margins · **PASS** plot_validation.json
+- 2026-11-26T15:37:54.571+03:00 · 20261126T153739_6d91b69c · plots/04_logistics · **PASS** plot_validation.json
+- 2026-11-26T15:37:54.573+03:00 · 20261126T153739_6d91b69c · plots/05_risk · **PASS** plot_validation.json
+- 2026-11-26T15:37:54.575+03:00 · 20261126T153739_6d91b69c · plots/06_contracts · **PASS** plot_validation.json
+- 2026-11-26T15:38:12.567+03:00 · 20261126T153739_6d91b69c · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-11-26T15:38:12.570+03:00 · 20261126T153739_6d91b69c · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-26T15:38:16.883+03:00 · 20261126T153739_6d91b69c · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-11-26T15:38:16.886+03:00 · 20261126T153739_6d91b69c · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-11-26T15:38:18.955+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:18.957+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:18.959+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:18.960+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:18.962+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:18.964+03:00 · 20261126T153739_6d91b69c · artifact_tests/test_report_audit · **PASS** 20261126T153739_6d91b69c_artifact_tests.xml
+- 2026-11-26T15:38:19.268+03:00 · 20261126T153739_6d91b69c · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-11-26T15:38:19.271+03:00 · 20261126T153739_6d91b69c · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-11-26T15:39:27.178+03:00 · 20261126T153739_6d91b69c · visual/figures/01_cvp.png · **PASS** SHA-256 412e7159c00e1fab53399a43d3a1719ad239873e4ecad5ace56ea90ac44e0729 · Три корня, нулевая линия и граница мощности видны. Пунктир отмечает условные объёмы.
+- 2026-11-26T15:39:27.186+03:00 · 20261126T153739_6d91b69c · visual/figures/02_cobalt.png · **PASS** SHA-256 d5cc4b0e790ea86ced117f3c19e5d549232185443d8388203d7aac8ece730138 · Обе базы и три кривые различимы. Базовая цена и шкалы видны.
+- 2026-11-26T15:39:27.190+03:00 · 20261126T153739_6d91b69c · visual/figures/03_margins.png · **PASS** SHA-256 a9a2e3f193f6747295f923cba504d93bdd2c90638e08eb7f4020824d22016627 · Легенда перенесена вправо и открывает столбец Co. Отрицательная маржа видна.
+- 2026-11-26T15:39:27.193+03:00 · 20261126T153739_6d91b69c · visual/figures/04_logistics.png · **PASS** SHA-256 38712e0630e1801ae14c6019ed74b32cd630c1a6b0072fd658a68fbdf02bea5b · Три панели, зона сверх мощности, оптимум, нормы и граница q=1 читаются.
+- 2026-11-26T15:39:27.195+03:00 · 20261126T153739_6d91b69c · visual/figures/05_risk.png · **PASS** SHA-256 d95b970399acc00d86bba54e904b6c01322aa0ae48989c3b2e6e9a3f552f76d9 · Полный диапазон, увеличенный хвост, маркер толлинга и линии риска различимы.
+- 2026-11-26T15:39:27.197+03:00 · 20261126T153739_6d91b69c · visual/figures/06_contracts.png · **PASS** SHA-256 df5761ae064af94d7421f42f51b12d8745e0d8d43232d0e290612238ffa64b48 · Отрицательные NPV, две серии хвостовых метрик и нулевая линия видны.
+- 2026-11-26T15:39:27.199+03:00 · 20261126T153739_6d91b69c · visual/Отчет_ЭА_6_полный.docx · **PASS** SHA-256 fcd38eec840579c615a7757133c110ce4536a6ebd492b655528ae6e3def9a45e · Пакет открывается. Просмотрено 12 страниц в рендере Р7-Офис.
+- 2026-11-26T15:39:27.200+03:00 · 20261126T153739_6d91b69c · visual/Отчет_ЭА_6_полный.pdf · **PASS** SHA-256 6961f7f2b8d70076ed6506751a9b35aa007c6f59951678575db8edb3965e5ba0 · Просмотрено 12 растров. Все страницы содержат материал, подписи рядом с рисунками.
+- 2026-11-26T15:39:27.202+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_01.png · **PASS** SHA-256 9586a66c3d421276896576b2ad6af4787661c21856c24a5c51f195c985c50099 · Титульная страница по шаблону, заполнены название и объект.
+- 2026-11-26T15:39:27.204+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_02.png · **PASS** SHA-256 5dd5184745ae2a60160082f87749cbc97aaca95b1b61318799e7fd4a516ca71e · Таблица источников и условия читаются, строки целые.
+- 2026-11-26T15:39:27.206+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_03.png · **PASS** SHA-256 dd14fa8d4eba6871ef546266fe53efcb898f156c17aebf0f9734cb2efea9d66c · Материальный и стоимостный балансы видны, формулы и единицы читаемы.
+- 2026-11-26T15:39:27.207+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_04.png · **PASS** SHA-256 14613e553d8f197d22f72fb3b28be70cb94c4aed1222e99a10edc320c5b735b6 · Три BE, пороги и график с анализом помещаются на странице.
+- 2026-11-26T15:39:27.209+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_05.png · **PASS** SHA-256 5c183c9f5a2790bf5160ac1cf2c575054c49379179e90849adea5a89f34e6909 · Два пула, график Co и интерпретация сверстаны вместе.
+- 2026-11-26T15:39:27.210+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_06.png · **PASS** SHA-256 cf651a6739d1070fd25f9bf946bac179efadeef0a9026c93c48993f060e4f6fa · Таблица и график маржи на одной странице. Легенда открывает столбец.
+- 2026-11-26T15:39:27.212+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_07.png · **PASS** SHA-256 0162520a6b0ded279aa53b90d809243ea838b05c27ac5b4d4a160104c0706975 · Нормативные точки, логистика и прокси расширения видны.
+- 2026-11-26T15:39:27.213+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_08.png · **PASS** SHA-256 ce80f956e3397122925626703c7ec80d42770b54cdd732183029257768fd801c · Множители и извлечение читаются с единицами, заголовки колонок полностью видны.
+- 2026-11-26T15:39:27.215+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_09.png · **PASS** SHA-256 d8fa6765b7e9ce5f2d1ce7efde1bd5c4de0c13d2ec8078e8f3716fcfdbf0fbab · Таблица рисков, гистограмма и увеличенный хвост помещаются вместе с анализом.
+- 2026-11-26T15:39:27.216+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_10.png · **PASS** SHA-256 bdda25a986d44e190f20146306d97fc8b5fe158f2cfa6c811c3931065ae18cb9 · Интервалы, NPV и сравнение OU читаются. Иллюстрация и пояснение на одной странице.
+- 2026-11-26T15:39:27.245+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_11.png · **PASS** SHA-256 c7e3952260b78b324948d21c3ccb60e406c87c1e8ce6259463aca6d140c31cc3 · Видны четыре стресс-теста и выводы.
+- 2026-11-26T15:39:27.248+03:00 · 20261126T153739_6d91b69c · visual/review/full/page_12.png · **PASS** SHA-256 40c1ce952cfd0d7e408eb39e6c5bc2a2e4799387e2c3b67319e9752f431df386 · Таблица проверки и ограничения полностью видны.
+- 2026-11-26T15:39:27.250+03:00 · 20261126T153739_6d91b69c · visual/Доклад_руководству_ЭА_6.docx · **PASS** SHA-256 ea1ff0caa8b93945c168b22f81d4f14360190832dc4ad81d8350e82167b5d6d9 · Обновлённый доклад открыт и проверен на шести страницах рендера Р7-Офис.
+- 2026-11-26T15:39:27.254+03:00 · 20261126T153739_6d91b69c · visual/Доклад_руководству_ЭА_6.pdf · **PASS** SHA-256 c105b187c42a90716ce44a890b068df25178fd3252648eef81162f4270bdcc09 · Обновлённый доклад открыт и проверен на шести страницах рендера Р7-Офис.
+- 2026-11-26T15:39:27.257+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_01.png · **PASS** SHA-256 43a064f3271447eef251d5e26de4d891b8316436c6e79a8a3eaef20717c74615 · На первой странице видны решение, таблица KPI и четыре числовых условия пересмотра.
+- 2026-11-26T15:39:27.260+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_02.png · **PASS** SHA-256 8284ee1af035ab582a95719f8f063dba84975eb5288e43d23e87451d1b99ba19 · Три порога безубыточности и график с анализом читаются и помещаются на одной странице.
+- 2026-11-26T15:39:27.263+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_03.png · **PASS** SHA-256 8cbc0572e8d2ad95cea57af17970c2d92c2086963c053ab7f323984c9efea325 · Сопоставление пулов, график и оговорка о запасах читаются. Страница целая.
+- 2026-11-26T15:39:27.264+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_04.png · **PASS** SHA-256 9dd026fa028d1ad322ddf8cbb6628fda5bf01bf8d8e69391a6832618b10582cf · Статусы мощностей, локальная цена ужесточения и учебная трактовка норм видны вместе с графиком.
+- 2026-11-26T15:39:27.266+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_05.png · **PASS** SHA-256 aa70a9535e7a8ecb65cd2111d6cb742bba672d8f78d655116fb16fa842604408 · Таблица и график читаются. Годовой риск отделён от инвестиционного горизонта, точный OU прокомментирован.
+- 2026-11-26T15:39:27.270+03:00 · 20261126T153739_6d91b69c · visual/review/memo/page_06.png · **PASS** SHA-256 e6be658e311e49b399907222651a89521f519cce24cc24e25a992c36ca04780c · Все четыре сценария и сравнение фиксированных и плавающих payables видны.
+- 2026-11-26T15:39:27.373+03:00 · 20261126T153739_6d91b69c · visual/visual_review · **PASS** VISUAL_REVIEW_20261126.json
+- 2026-11-26T15:39:51.460+03:00 · 20261126T153739_6d91b69c · memo_revision/management_content · **PASS** | 8 / 8  Сверка новых фрагментов DOCX и PDF · metrics.json и отрендерованный доклад
+- 2026-11-26T15:39:51.478+03:00 · 20261126T153739_6d91b69c · memo_revision/full_report_preserved · **PASS** | 2 / 2  Сохранение исходного полного отчёта · SHA-256 исходных DOCX и PDF
+- 2026-12-02T22:20:30.046+03:00 · 20261202T222028_689fd089 · load/data_quality · **PASS** data_quality.json
+- 2026-12-02T22:20:30.785+03:00 · 20261202T222028_689fd089 · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-12-02T22:20:30.788+03:00 · 20261202T222028_689fd089 · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-12-02T22:20:30.790+03:00 · 20261202T222028_689fd089 · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-12-02T22:20:30.792+03:00 · 20261202T222028_689fd089 · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-12-02T22:20:30.794+03:00 · 20261202T222028_689fd089 · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-12-02T22:20:30.796+03:00 · 20261202T222028_689fd089 · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-12-02T22:20:30.799+03:00 · 20261202T222028_689fd089 · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-12-02T22:20:30.801+03:00 · 20261202T222028_689fd089 · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-12-02T22:20:30.803+03:00 · 20261202T222028_689fd089 · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-12-02T22:20:30.805+03:00 · 20261202T222028_689fd089 · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-12-02T22:20:30.806+03:00 · 20261202T222028_689fd089 · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-12-02T22:20:30.808+03:00 · 20261202T222028_689fd089 · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-12-02T22:20:30.810+03:00 · 20261202T222028_689fd089 · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-12-02T22:20:30.812+03:00 · 20261202T222028_689fd089 · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-12-02T22:20:30.814+03:00 · 20261202T222028_689fd089 · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-12-02T22:20:30.817+03:00 · 20261202T222028_689fd089 · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-12-02T22:20:30.818+03:00 · 20261202T222028_689fd089 · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-12-02T22:20:30.821+03:00 · 20261202T222028_689fd089 · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:20:30.823+03:00 · 20261202T222028_689fd089 · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-12-02T22:20:30.826+03:00 · 20261202T222028_689fd089 · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:20:30.828+03:00 · 20261202T222028_689fd089 · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-12-02T22:20:30.830+03:00 · 20261202T222028_689fd089 · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:20:30.832+03:00 · 20261202T222028_689fd089 · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-12-02T22:20:30.833+03:00 · 20261202T222028_689fd089 · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:20:30.835+03:00 · 20261202T222028_689fd089 · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-12-02T22:20:30.837+03:00 · 20261202T222028_689fd089 · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:20:30.839+03:00 · 20261202T222028_689fd089 · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-12-02T22:20:30.842+03:00 · 20261202T222028_689fd089 · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-12-02T22:20:30.844+03:00 · 20261202T222028_689fd089 · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.847+03:00 · 20261202T222028_689fd089 · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-12-02T22:20:30.849+03:00 · 20261202T222028_689fd089 · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.850+03:00 · 20261202T222028_689fd089 · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-12-02T22:20:30.851+03:00 · 20261202T222028_689fd089 · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.853+03:00 · 20261202T222028_689fd089 · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-12-02T22:20:30.855+03:00 · 20261202T222028_689fd089 · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.857+03:00 · 20261202T222028_689fd089 · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-12-02T22:20:30.858+03:00 · 20261202T222028_689fd089 · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.861+03:00 · 20261202T222028_689fd089 · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-12-02T22:20:30.863+03:00 · 20261202T222028_689fd089 · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-12-02T22:20:30.865+03:00 · 20261202T222028_689fd089 · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-12-02T22:20:30.867+03:00 · 20261202T222028_689fd089 · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-12-02T22:20:30.869+03:00 · 20261202T222028_689fd089 · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-12-02T22:20:30.871+03:00 · 20261202T222028_689fd089 · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-12-02T22:20:30.875+03:00 · 20261202T222028_689fd089 · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-12-02T22:20:30.878+03:00 · 20261202T222028_689fd089 · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-12-02T22:20:30.880+03:00 · 20261202T222028_689fd089 · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-12-02T22:20:30.882+03:00 · 20261202T222028_689fd089 · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-12-02T22:20:30.884+03:00 · 20261202T222028_689fd089 · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-12-02T22:20:30.885+03:00 · 20261202T222028_689fd089 · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-12-02T22:20:30.887+03:00 · 20261202T222028_689fd089 · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-12-02T22:20:30.889+03:00 · 20261202T222028_689fd089 · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-12-02T22:20:30.890+03:00 · 20261202T222028_689fd089 · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-12-02T22:20:30.892+03:00 · 20261202T222028_689fd089 · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-12-02T22:20:30.894+03:00 · 20261202T222028_689fd089 · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-12-02T22:20:30.895+03:00 · 20261202T222028_689fd089 · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-12-02T22:20:30.897+03:00 · 20261202T222028_689fd089 · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-12-02T22:20:30.898+03:00 · 20261202T222028_689fd089 · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-12-02T22:20:30.899+03:00 · 20261202T222028_689fd089 · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-12-02T22:20:30.908+03:00 · 20261202T222028_689fd089 · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-12-02T22:20:30.909+03:00 · 20261202T222028_689fd089 · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-12-02T22:20:30.911+03:00 · 20261202T222028_689fd089 · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-12-02T22:20:30.913+03:00 · 20261202T222028_689fd089 · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:20:30.915+03:00 · 20261202T222028_689fd089 · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:20:30.917+03:00 · 20261202T222028_689fd089 · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:20:33.202+03:00 · 20261202T222028_689fd089 · core_tests/test_product_balance_and_premia · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.204+03:00 · 20261202T222028_689fd089 · core_tests/test_financial_limits · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.206+03:00 · 20261202T222028_689fd089 · core_tests/test_allocation · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.207+03:00 · 20261202T222028_689fd089 · core_tests/test_kkt · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.209+03:00 · 20261202T222028_689fd089 · core_tests/test_zero_collection · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.211+03:00 · 20261202T222028_689fd089 · core_tests/test_binding_capacity_and_coincident_bounds · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.212+03:00 · 20261202T222028_689fd089 · core_tests/test_project_zero_spot_keeps_independent_blocks · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.214+03:00 · 20261202T222028_689fd089 · core_tests/test_mc_reproducible · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.215+03:00 · 20261202T222028_689fd089 · core_tests/test_tc01 · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.218+03:00 · 20261202T222028_689fd089 · core_tests/test_tc02 · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.220+03:00 · 20261202T222028_689fd089 · core_tests/test_tc03 · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.223+03:00 · 20261202T222028_689fd089 · core_tests/test_tc04 · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.224+03:00 · 20261202T222028_689fd089 · core_tests/test_bad_correlation[matrix0] · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.226+03:00 · 20261202T222028_689fd089 · core_tests/test_bad_correlation[matrix1] · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.229+03:00 · 20261202T222028_689fd089 · core_tests/test_bad_correlation[matrix2] · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.230+03:00 · 20261202T222028_689fd089 · core_tests/test_missing_field · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.232+03:00 · 20261202T222028_689fd089 · core_tests/test_all_zero_mass · **PASS** 20261202T222028_689fd089_core_tests.xml
+- 2026-12-02T22:20:33.903+03:00 · 20261202T222028_689fd089 · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-12-02T22:20:33.951+03:00 · 20261202T222028_689fd089 · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.953+03:00 · 20261202T222028_689fd089 · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.956+03:00 · 20261202T222028_689fd089 · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.958+03:00 · 20261202T222028_689fd089 · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.959+03:00 · 20261202T222028_689fd089 · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.961+03:00 · 20261202T222028_689fd089 · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:20:33.963+03:00 · 20261202T222028_689fd089 · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.003+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.005+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.007+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.009+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.010+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.012+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.014+03:00 · 20261202T222028_689fd089 · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.051+03:00 · 20261202T222028_689fd089 · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.053+03:00 · 20261202T222028_689fd089 · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.054+03:00 · 20261202T222028_689fd089 · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.056+03:00 · 20261202T222028_689fd089 · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.059+03:00 · 20261202T222028_689fd089 · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.061+03:00 · 20261202T222028_689fd089 · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.062+03:00 · 20261202T222028_689fd089 · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.099+03:00 · 20261202T222028_689fd089 · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.101+03:00 · 20261202T222028_689fd089 · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.103+03:00 · 20261202T222028_689fd089 · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.104+03:00 · 20261202T222028_689fd089 · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.106+03:00 · 20261202T222028_689fd089 · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.107+03:00 · 20261202T222028_689fd089 · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.109+03:00 · 20261202T222028_689fd089 · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:20:34.125+03:00 · 20261202T222028_689fd089 · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:20:34.127+03:00 · 20261202T222028_689fd089 · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:20:34.129+03:00 · 20261202T222028_689fd089 · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:20:34.148+03:00 · 20261202T222028_689fd089 · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.166+03:00 · 20261202T222028_689fd089 · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.191+03:00 · 20261202T222028_689fd089 · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.209+03:00 · 20261202T222028_689fd089 · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.233+03:00 · 20261202T222028_689fd089 · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.253+03:00 · 20261202T222028_689fd089 · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.278+03:00 · 20261202T222028_689fd089 · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.295+03:00 · 20261202T222028_689fd089 · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.311+03:00 · 20261202T222028_689fd089 · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.328+03:00 · 20261202T222028_689fd089 · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.352+03:00 · 20261202T222028_689fd089 · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.369+03:00 · 20261202T222028_689fd089 · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.392+03:00 · 20261202T222028_689fd089 · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.409+03:00 · 20261202T222028_689fd089 · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.437+03:00 · 20261202T222028_689fd089 · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.457+03:00 · 20261202T222028_689fd089 · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.485+03:00 · 20261202T222028_689fd089 · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.504+03:00 · 20261202T222028_689fd089 · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:20:34.509+03:00 · 20261202T222028_689fd089 · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:20:34.514+03:00 · 20261202T222028_689fd089 · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:20:34.522+03:00 · 20261202T222028_689fd089 · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:20:41.871+03:00 · 20261202T222028_689fd089 · plots/01_cvp · **PASS** plot_validation.json
+- 2026-12-02T22:20:41.874+03:00 · 20261202T222028_689fd089 · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-12-02T22:20:41.877+03:00 · 20261202T222028_689fd089 · plots/03_margins · **PASS** plot_validation.json
+- 2026-12-02T22:20:41.880+03:00 · 20261202T222028_689fd089 · plots/04_logistics · **PASS** plot_validation.json
+- 2026-12-02T22:20:41.883+03:00 · 20261202T222028_689fd089 · plots/05_risk · **PASS** plot_validation.json
+- 2026-12-02T22:20:41.887+03:00 · 20261202T222028_689fd089 · plots/06_contracts · **PASS** plot_validation.json
+- 2026-12-02T22:20:59.037+03:00 · 20261202T222028_689fd089 · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-12-02T22:20:59.039+03:00 · 20261202T222028_689fd089 · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-12-02T22:21:03.281+03:00 · 20261202T222028_689fd089 · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-12-02T22:21:03.283+03:00 · 20261202T222028_689fd089 · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-12-02T22:21:05.532+03:00 · 20261202T222028_689fd089 · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.534+03:00 · 20261202T222028_689fd089 · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.537+03:00 · 20261202T222028_689fd089 · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.538+03:00 · 20261202T222028_689fd089 · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.540+03:00 · 20261202T222028_689fd089 · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.542+03:00 · 20261202T222028_689fd089 · artifact_tests/test_report_audit · **PASS** 20261202T222028_689fd089_artifact_tests.xml
+- 2026-12-02T22:21:05.829+03:00 · 20261202T222028_689fd089 · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-12-02T22:21:05.831+03:00 · 20261202T222028_689fd089 · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-12-02T22:21:37.097+03:00 · 20261202T222136_d9fa1cde · load/data_quality · **PASS** data_quality.json
+- 2026-12-02T22:21:37.324+03:00 · 20261202T222136_d9fa1cde · verification/mass_0 · **PASS** | 0.114048 / 0.114048 t/t mass_0 · Decimal: β×w×y×k
+- 2026-12-02T22:21:37.325+03:00 · 20261202T222136_d9fa1cde · verification/mass_1 · **PASS** | 0.01463 / 0.01463 t/t mass_1 · Decimal: β×w×y×k
+- 2026-12-02T22:21:37.326+03:00 · 20261202T222136_d9fa1cde · verification/mass_2 · **PASS** | 0.07682153600000001 / 0.076821536 t/t mass_2 · Decimal: β×w×y×k
+- 2026-12-02T22:21:37.327+03:00 · 20261202T222136_d9fa1cde · verification/metal_value · **PASS** | 3374.7970608 / 3374.7970608 USD/t metal_value · Decimal: Σmp
+- 2026-12-02T22:21:37.327+03:00 · 20261202T222136_d9fa1cde · verification/cm · **PASS** | 325.87288310400004 / 325.872883104 USD/t cm · Decimal: баланс выручки и расходов
+- 2026-12-02T22:21:37.328+03:00 · 20261202T222136_d9fa1cde · verification/AF · **PASS** | 7.089141212070817 / 7.0891412120708175 year AF · Decimal: сумма коэффициентов дисконтирования
+- 2026-12-02T22:21:37.328+03:00 · 20261202T222136_d9fa1cde · verification/EBITDA · **PASS** | -1535720.2603199985 / -1535720.26032 USD/year EBITDA · Decimal
+- 2026-12-02T22:21:37.329+03:00 · 20261202T222136_d9fa1cde · verification/NPV_nom · **PASS** | -102239575.46664904 / -102239575.46664904 USD NPV_nom · Decimal: 12 отдельных дисконтированных потоков
+- 2026-12-02T22:21:37.330+03:00 · 20261202T222136_d9fa1cde · verification/NPV_zero · **PASS** | -175009580.36017945 / -175009580.36017945 USD NPV_zero · Decimal: поток при V=0
+- 2026-12-02T22:21:37.330+03:00 · 20261202T222136_d9fa1cde · verification/NPV_no_refund · **PASS** | -125886937.78764662 / -125886937.78764664 USD NPV_no_refund · Decimal: налог с max(EBIT,0)
+- 2026-12-02T22:21:37.331+03:00 · 20261202T222136_d9fa1cde · verification/root_cash · **PASS** | 49712.63593856591 / 49712.63593856591 t/year root_cash · Brent + Decimal
+- 2026-12-02T22:21:37.332+03:00 · 20261202T222136_d9fa1cde · verification/residual_cash · **PASS** | -1.88517061536e-09 / 0 USD/year residual_cash · Подстановка Decimal
+- 2026-12-02T22:21:37.333+03:00 · 20261202T222136_d9fa1cde · verification/root_full · **PASS** | 99492.76176513509 / 99492.76176513509 t/year root_full · Brent + Decimal
+- 2026-12-02T22:21:37.333+03:00 · 20261202T222136_d9fa1cde · verification/residual_full · **PASS** | -4.688962866000361e-09 / 0 USD/year residual_full · Подстановка Decimal
+- 2026-12-02T22:21:37.334+03:00 · 20261202T222136_d9fa1cde · verification/root_npv · **PASS** | 108223.58920726467 / 108223.58920726467 t/year root_npv · Brent + Decimal
+- 2026-12-02T22:21:37.335+03:00 · 20261202T222136_d9fa1cde · verification/residual_npv · **PASS** | 3.607295395646433e-09 / 0 USD residual_npv · Подстановка Decimal
+- 2026-12-02T22:21:37.335+03:00 · 20261202T222136_d9fa1cde · verification/threshold_alpha · **PASS** | 0.48433519524630914 / 0.4843351952463092 fraction threshold_alpha · Brent + Decimal
+- 2026-12-02T22:21:37.336+03:00 · 20261202T222136_d9fa1cde · verification/threshold_resid_alpha · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_alpha · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:21:37.336+03:00 · 20261202T222136_d9fa1cde · verification/threshold_subsidy · **PASS** | 532.8411843367618 / 532.8411843367617 USD/t threshold_subsidy · Brent + Decimal
+- 2026-12-02T22:21:37.337+03:00 · 20261202T222136_d9fa1cde · verification/threshold_resid_subsidy · **PASS** | 2.924057093641327e-08 / 0 USD threshold_resid_subsidy · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:21:37.337+03:00 · 20261202T222136_d9fa1cde · verification/threshold_premium · **PASS** | 0.3570126440886602 / 0.35701264408865996 fraction threshold_premium · Brent + Decimal
+- 2026-12-02T22:21:37.338+03:00 · 20261202T222136_d9fa1cde · verification/threshold_resid_premium · **PASS** | 3.734141897152413e-08 / 0 USD threshold_resid_premium · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:21:37.339+03:00 · 20261202T222136_d9fa1cde · verification/threshold_premium_sales_only · **PASS** | 0.13566480475369086 / 0.13566480475369092 fraction threshold_premium_sales_only · Brent + Decimal
+- 2026-12-02T22:21:37.340+03:00 · 20261202T222136_d9fa1cde · verification/threshold_resid_premium_sales_only · **PASS** | 2.528351485677339e-08 / 0 USD threshold_resid_premium_sales_only · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:21:37.340+03:00 · 20261202T222136_d9fa1cde · verification/threshold_capex · **PASS** | -9262421.86563392 / -9262421.86563393 USD threshold_capex · Brent + Decimal
+- 2026-12-02T22:21:37.341+03:00 · 20261202T222136_d9fa1cde · verification/threshold_resid_capex · **PASS** | -7.189814494088503e-09 / 0 USD threshold_resid_capex · Decimal: подстановка в отдельные годовые потоки
+- 2026-12-02T22:21:37.342+03:00 · 20261202T222136_d9fa1cde · verification/NPV_tolling · **PASS** | -71517511.77605152 / -71517511.77605154 USD NPV_tolling · Decimal: толлинговый поток
+- 2026-12-02T22:21:37.342+03:00 · 20261202T222136_d9fa1cde · verification/fee_financial_residual · **PASS** | 6.9097761183901955e-09 / 0 USD fee_financial_residual · Decimal: финансовый fee
+- 2026-12-02T22:21:37.343+03:00 · 20261202T222136_d9fa1cde · verification/pool_annuity_mass · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_mass · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.343+03:00 · 20261202T222136_d9fa1cde · verification/profit_annuity_mass · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_mass · Выручка − чистый пул
+- 2026-12-02T22:21:37.344+03:00 · 20261202T222136_d9fa1cde · verification/pool_annuity_nrv · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_nrv · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.344+03:00 · 20261202T222136_d9fa1cde · verification/profit_annuity_nrv · **PASS** | -394.6158529934223 / -394.6158529934223 USD/t profit_annuity_nrv · Выручка − чистый пул
+- 2026-12-02T22:21:37.345+03:00 · 20261202T222136_d9fa1cde · verification/pool_annuity_by_product · **PASS** | 3769.4129137934224 / 3769.4129137934224 USD/t pool_annuity_by_product · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.345+03:00 · 20261202T222136_d9fa1cde · verification/profit_annuity_by_product · **PASS** | -394.6158529934222 / -394.6158529934223 USD/t profit_annuity_by_product · Выручка − чистый пул
+- 2026-12-02T22:21:37.346+03:00 · 20261202T222136_d9fa1cde · verification/pool_depreciation_mass · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_mass · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.347+03:00 · 20261202T222136_d9fa1cde · verification/profit_depreciation_mass · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_mass · Выручка − чистый пул
+- 2026-12-02T22:21:37.347+03:00 · 20261202T222136_d9fa1cde · verification/pool_depreciation_nrv · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_nrv · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.348+03:00 · 20261202T222136_d9fa1cde · verification/profit_depreciation_nrv · **PASS** | -247.09007985896324 / -247.09007985896324 USD/t profit_depreciation_nrv · Выручка − чистый пул
+- 2026-12-02T22:21:37.348+03:00 · 20261202T222136_d9fa1cde · verification/pool_depreciation_by_product · **PASS** | 3621.8871406589633 / 3621.8871406589633 USD/t pool_depreciation_by_product · Сумма аллокаций и кредитов
+- 2026-12-02T22:21:37.349+03:00 · 20261202T222136_d9fa1cde · verification/profit_depreciation_by_product · **PASS** | -247.09007985896312 / -247.09007985896324 USD/t profit_depreciation_by_product · Выручка − чистый пул
+- 2026-12-02T22:21:37.350+03:00 · 20261202T222136_d9fa1cde · verification/q_free · **PASS** | 0.46598950012975504 / 0.465989500088758 fraction q_free · bounded: альтернативная запись π
+- 2026-12-02T22:21:37.350+03:00 · 20261202T222136_d9fa1cde · verification/volume_2027 · **PASS** | 44100.0 / 44100.0 t/year volume_2027 · CSV: qmin×W
+- 2026-12-02T22:21:37.351+03:00 · 20261202T222136_d9fa1cde · verification/profit_at_target_2027 · **PASS** | -27812593.574092187 / -27812593.574092187 USD/year profit_at_target_2027 · Перегруппированная π(q)
+- 2026-12-02T22:21:37.351+03:00 · 20261202T222136_d9fa1cde · verification/burden_2027 · **PASS** | 2319975.40127624 / 2319975.4012762383 USD/year burden_2027 · Вычитание двух уровней прибыли
+- 2026-12-02T22:21:37.352+03:00 · 20261202T222136_d9fa1cde · verification/kkt_stationarity_2027 · **PASS** | 0.0 / 0 KKT kkt_stationarity_2027 · Остаток ККТ
+- 2026-12-02T22:21:37.353+03:00 · 20261202T222136_d9fa1cde · verification/kkt_primal_violation_2027 · **PASS** | 0.0 / 0 KKT kkt_primal_violation_2027 · Остаток ККТ
+- 2026-12-02T22:21:37.353+03:00 · 20261202T222136_d9fa1cde · verification/kkt_complementarity_low_2027 · **PASS** | 0.0 / 0 KKT kkt_complementarity_low_2027 · Остаток ККТ
+- 2026-12-02T22:21:37.353+03:00 · 20261202T222136_d9fa1cde · verification/kkt_complementarity_high_2027 · **PASS** | -0.0 / 0 KKT kkt_complementarity_high_2027 · Остаток ККТ
+- 2026-12-02T22:21:37.354+03:00 · 20261202T222136_d9fa1cde · verification/lambda_fd_2027 · **PASS** | 34560775.465408094 / 34560793.41471195 USD/year per fraction lambda_fd_2027 · Разностная огибающая
+- 2026-12-02T22:21:37.354+03:00 · 20261202T222136_d9fa1cde · verification/volume_2030 · **PASS** | 51100.0 / 51100.0 t/year volume_2030 · CSV: qmin×W
+- 2026-12-02T22:21:37.355+03:00 · 20261202T222136_d9fa1cde · verification/profit_at_target_2030 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2030 · Перегруппированная π(q)
+- 2026-12-02T22:21:37.355+03:00 · 20261202T222136_d9fa1cde · verification/kkt_2030 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-12-02T22:21:37.356+03:00 · 20261202T222136_d9fa1cde · verification/conditional_burden_2030 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2030 · Разность прибыли без ограничения мощности
+- 2026-12-02T22:21:37.357+03:00 · 20261202T222136_d9fa1cde · verification/volume_2031 · **PASS** | 51100.0 / 51100.0 t/year volume_2031 · CSV: qmin×W
+- 2026-12-02T22:21:37.357+03:00 · 20261202T222136_d9fa1cde · verification/profit_at_target_2031 · **PASS** | -33730592.50147329 / -33730592.50147329 USD/year profit_at_target_2031 · Перегруппированная π(q)
+- 2026-12-02T22:21:37.358+03:00 · 20261202T222136_d9fa1cde · verification/kkt_2031 · **NOT_APPLICABLE** qmin·W > Vcap, допустимое множество пусто
+- 2026-12-02T22:21:37.359+03:00 · 20261202T222136_d9fa1cde · verification/conditional_burden_2031 · **PASS** | 8237974.32865735 / 8237974.328657344 USD/year conditional_burden_2031 · Разность прибыли без ограничения мощности
+- 2026-12-02T22:21:37.360+03:00 · 20261202T222136_d9fa1cde · verification/TC01_price_payables_bridge · **PASS** | -769.4537298624 / -769.4537298624 USD/t TC01_price_payables_bridge · Баланс плавающих payables
+- 2026-12-02T22:21:37.360+03:00 · 20261202T222136_d9fa1cde · verification/TC02_subsidy_bridge · **PASS** | 360.0000000000001 / 359.9999999999999 USD/t TC02_subsidy_bridge · Разница порогов с ограничением РОП ≥ 0
+- 2026-12-02T22:21:37.361+03:00 · 20261202T222136_d9fa1cde · verification/TC03_envelope · **PASS** | -36905555.55555557 / -36905555.55555555 USD/year TC03_envelope · Точная огибающая при фиксированном q
+- 2026-12-02T22:21:37.361+03:00 · 20261202T222136_d9fa1cde · verification/TC04_guard · **WARNING** NRV → масса, OU → N/A, q=1 → контролируемая ошибка · Нулевой Σвыручки: распределение по массе
+- 2026-12-02T22:21:37.362+03:00 · 20261202T222136_d9fa1cde · verification/correlation_0_1 · **PASS** | 0.5870589486437509 / 0.58 correlation correlation_0_1 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:21:37.362+03:00 · 20261202T222136_d9fa1cde · verification/correlation_0_2 · **PASS** | 0.33025009973278363 / 0.32 correlation correlation_0_2 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:21:37.363+03:00 · 20261202T222136_d9fa1cde · verification/correlation_1_2 · **PASS** | 0.295901948083056 / 0.28 correlation correlation_1_2 · Консервативный допуск 4/√(N−1)
+- 2026-12-02T22:21:39.234+03:00 · 20261202T222136_d9fa1cde · core_tests/test_product_balance_and_premia · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.240+03:00 · 20261202T222136_d9fa1cde · core_tests/test_financial_limits · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.243+03:00 · 20261202T222136_d9fa1cde · core_tests/test_allocation · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.246+03:00 · 20261202T222136_d9fa1cde · core_tests/test_kkt · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.249+03:00 · 20261202T222136_d9fa1cde · core_tests/test_zero_collection · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.250+03:00 · 20261202T222136_d9fa1cde · core_tests/test_binding_capacity_and_coincident_bounds · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.252+03:00 · 20261202T222136_d9fa1cde · core_tests/test_project_zero_spot_keeps_independent_blocks · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.254+03:00 · 20261202T222136_d9fa1cde · core_tests/test_mc_reproducible · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.258+03:00 · 20261202T222136_d9fa1cde · core_tests/test_tc01 · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.260+03:00 · 20261202T222136_d9fa1cde · core_tests/test_tc02 · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.266+03:00 · 20261202T222136_d9fa1cde · core_tests/test_tc03 · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.267+03:00 · 20261202T222136_d9fa1cde · core_tests/test_tc04 · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.269+03:00 · 20261202T222136_d9fa1cde · core_tests/test_bad_correlation[matrix0] · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.271+03:00 · 20261202T222136_d9fa1cde · core_tests/test_bad_correlation[matrix1] · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.273+03:00 · 20261202T222136_d9fa1cde · core_tests/test_bad_correlation[matrix2] · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.275+03:00 · 20261202T222136_d9fa1cde · core_tests/test_missing_field · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.279+03:00 · 20261202T222136_d9fa1cde · core_tests/test_all_zero_mass · **PASS** 20261202T222136_d9fa1cde_core_tests.xml
+- 2026-12-02T22:21:39.919+03:00 · 20261202T222136_d9fa1cde · verification/scenario_count · **PASS** | 10000 / 10000 count scenario_count · CSV: число строк
+- 2026-12-02T22:21:39.957+03:00 · 20261202T222136_d9fa1cde · verification/euler_mean · **PASS** | 5874656.266342232 / 5874656.266342232 USD/year euler_mean · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.960+03:00 · 20261202T222136_d9fa1cde · verification/euler_median · **PASS** | 2379759.0246407725 / 2379759.0246407725 USD/year euler_median · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.963+03:00 · 20261202T222136_d9fa1cde · verification/euler_std · **PASS** | 20449124.75846517 / 20449124.75846517 USD/year euler_std · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.966+03:00 · 20261202T222136_d9fa1cde · verification/euler_var · **PASS** | -20660618.8774236 / -20660618.8774236 USD/year euler_var · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.968+03:00 · 20261202T222136_d9fa1cde · verification/euler_cvar · **PASS** | -24701622.59433613 / -24701622.594336122 USD/year euler_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.969+03:00 · 20261202T222136_d9fa1cde · verification/euler_tail_count · **PASS** | 500 / 500 count euler_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:21:39.971+03:00 · 20261202T222136_d9fa1cde · verification/euler_p_loss · **PASS** | 0.4468 / 0.4468 fraction euler_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.005+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_mean · **PASS** | 3899249.9350822084 / 3899249.9350822084 USD/year marginal_exact_mean · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.007+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_median · **PASS** | 1522391.5996395294 / 1522391.5996395294 USD/year marginal_exact_median · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.009+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_std · **PASS** | 16337406.983584527 / 16337406.983584527 USD/year marginal_exact_std · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.011+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_var · **PASS** | -18373252.257789798 / -18373252.257789798 USD/year marginal_exact_var · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.013+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_cvar · **PASS** | -22108152.76777746 / -22108152.76777746 USD/year marginal_exact_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.014+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_tail_count · **PASS** | 500 / 500 count marginal_exact_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.016+03:00 · 20261202T222136_d9fa1cde · verification/marginal_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction marginal_exact_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.054+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_mean · **PASS** | 3899159.088958505 / 3899159.088958505 USD/year strict_exact_mean · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.057+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_median · **PASS** | 1522425.2165073752 / 1522425.2165073752 USD/year strict_exact_median · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.059+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_std · **PASS** | 16336065.593344009 / 16336065.593344009 USD/year strict_exact_std · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.060+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_var · **PASS** | -18372475.568130583 / -18372475.568130583 USD/year strict_exact_var · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.061+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_cvar · **PASS** | -22106696.127354965 / -22106696.127354965 USD/year strict_exact_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.063+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_tail_count · **PASS** | 500 / 500 count strict_exact_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.064+03:00 · 20261202T222136_d9fa1cde · verification/strict_exact_p_loss · **PASS** | 0.4601 / 0.4601 fraction strict_exact_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.109+03:00 · 20261202T222136_d9fa1cde · verification/toll_mean · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_mean · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.111+03:00 · 20261202T222136_d9fa1cde · verification/toll_median · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_median · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.113+03:00 · 20261202T222136_d9fa1cde · verification/toll_std · **PASS** | 0.0 / 0.0 USD/year toll_std · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.116+03:00 · 20261202T222136_d9fa1cde · verification/toll_var · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_var · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.119+03:00 · 20261202T222136_d9fa1cde · verification/toll_cvar · **PASS** | 4655250.000000004 / 4655250.000000004 USD/year toll_cvar · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.122+03:00 · 20261202T222136_d9fa1cde · verification/toll_tail_count · **PASS** | 10000 / 10000 count toll_tail_count · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.126+03:00 · 20261202T222136_d9fa1cde · verification/toll_p_loss · **PASS** | 0.0 / 0.0 fraction toll_p_loss · CSV: сортировка и statistics
+- 2026-12-02T22:21:40.146+03:00 · 20261202T222136_d9fa1cde · verification/histogram_euler · **PASS** | 10000 / 10000 count histogram_euler · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:21:40.149+03:00 · 20261202T222136_d9fa1cde · verification/histogram_marginal_exact · **PASS** | 10000 / 10000 count histogram_marginal_exact · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:21:40.151+03:00 · 20261202T222136_d9fa1cde · verification/histogram_strict_exact · **PASS** | 10000 / 10000 count histogram_strict_exact · CSV: сумма частот по всем интервалам
+- 2026-12-02T22:21:40.175+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_euler_Ni · **PASS** | 9.764366436192217 / 9.759971232466118 log price mean_log_euler_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.190+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_euler_Ni · **PASS** | 0.26214709082942117 / 0.26 log price sigma_log_euler_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.211+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_marginal_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_marginal_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.225+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_marginal_exact_Ni · **PASS** | 0.2252948876224874 / 0.22344963126049908 log price sigma_log_marginal_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.243+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_strict_exact_Ni · **PASS** | 9.759301375268711 / 9.755524041992127 log price mean_log_strict_exact_Ni · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.257+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_strict_exact_Ni · **PASS** | 0.22529488762248737 / 0.22344963126049908 log price sigma_log_strict_exact_Ni · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.281+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_euler_Co · **PASS** | 10.41743829577316 / 10.408262572555193 log price mean_log_euler_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.294+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_euler_Co · **PASS** | 0.3824819738738276 / 0.38 log price sigma_log_euler_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.317+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_marginal_exact_Co · **PASS** | 10.414064081202179 / 10.405961506226074 log price mean_log_marginal_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.332+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_marginal_exact_Co · **PASS** | 0.337748730721621 / 0.33555703651684776 log price sigma_log_marginal_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.362+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_strict_exact_Co · **PASS** | 10.414063955732344 / 10.405961506226074 log price mean_log_strict_exact_Co · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.378+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_strict_exact_Co · **PASS** | 0.33774837952258124 / 0.33555703651684776 log price sigma_log_strict_exact_Co · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.400+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_euler_LCE · **PASS** | 9.508447641915998 / 9.50957426094647 log price mean_log_euler_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.414+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_euler_LCE · **PASS** | 0.5851929025467038 / 0.58 log price sigma_log_euler_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.436+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_marginal_exact_LCE · **PASS** | 9.499039893274558 / 9.49996655717949 log price mean_log_marginal_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.449+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_marginal_exact_LCE · **PASS** | 0.4813314221986632 / 0.47706016880979535 log price sigma_log_marginal_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.476+03:00 · 20261202T222136_d9fa1cde · verification/mean_log_strict_exact_LCE · **PASS** | 9.499036473538789 / 9.49996655717949 log price mean_log_strict_exact_LCE · CSV: среднее лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.489+03:00 · 20261202T222136_d9fa1cde · verification/sigma_log_strict_exact_LCE · **PASS** | 0.4813292904830152 / 0.47706016880979535 log price sigma_log_strict_exact_LCE · CSV: σ лог-цены и 4 стандартные ошибки OU
+- 2026-12-02T22:21:40.495+03:00 · 20261202T222136_d9fa1cde · verification/exact_covariance_0_1 · **PASS** | 0.044664626951274836 / 0.04348204138333827 log price squared exact_covariance_0_1 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:21:40.501+03:00 · 20261202T222136_d9fa1cde · verification/exact_covariance_0_2 · **PASS** | 0.03579864911854752 / 0.034097825530563466 log price squared exact_covariance_0_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:21:40.508+03:00 · 20261202T222136_d9fa1cde · verification/exact_covariance_1_2 · **PASS** | 0.0480574029434459 / 0.044775959069315786 log price squared exact_covariance_1_2 · CSV: ковариация лог-цен и 4 стандартные ошибки
+- 2026-12-02T22:21:47.278+03:00 · 20261202T222136_d9fa1cde · plots/01_cvp · **PASS** plot_validation.json
+- 2026-12-02T22:21:47.282+03:00 · 20261202T222136_d9fa1cde · plots/02_cobalt · **PASS** plot_validation.json
+- 2026-12-02T22:21:47.284+03:00 · 20261202T222136_d9fa1cde · plots/03_margins · **PASS** plot_validation.json
+- 2026-12-02T22:21:47.287+03:00 · 20261202T222136_d9fa1cde · plots/04_logistics · **PASS** plot_validation.json
+- 2026-12-02T22:21:47.290+03:00 · 20261202T222136_d9fa1cde · plots/05_risk · **PASS** plot_validation.json
+- 2026-12-02T22:21:47.292+03:00 · 20261202T222136_d9fa1cde · plots/06_contracts · **PASS** plot_validation.json
+- 2026-12-02T22:21:53.695+03:00 · 20261202T222136_d9fa1cde · artifacts/full_docx · **PASS** Числа, таблицы, рисунки · Отчет_ЭА_6_полный.docx
+- 2026-12-02T22:21:53.697+03:00 · 20261202T222136_d9fa1cde · artifacts/full_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-12-02T22:21:57.553+03:00 · 20261202T222136_d9fa1cde · artifacts/memo_docx · **PASS** Числа, таблицы, рисунки · Доклад_руководству_ЭА_6.docx
+- 2026-12-02T22:21:57.555+03:00 · 20261202T222136_d9fa1cde · artifacts/memo_pdf_layout · **PASS** Пагинация и подписи · Р7-Офис (x2t)
+- 2026-12-02T22:21:59.111+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_csv_reference_has_no_failures · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.112+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_scenario_rows_and_toll_perimeter · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.115+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_docx_uses_project_values[\u041e\u0442\u0447\u0435\u0442_\u042d\u0410_6_\u043f\u043e\u043b\u043d\u044b\u0439] · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.117+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_docx_uses_project_values[\u0414\u043e\u043a\u043b\u0430\u0434_\u0440\u0443\u043a\u043e\u0432\u043e\u0434\u0441\u0442\u0432\u0443_\u042d\u0410_6] · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.118+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_plot_integrity_and_source_hashes · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.121+03:00 · 20261202T222136_d9fa1cde · artifact_tests/test_report_audit · **PASS** 20261202T222136_d9fa1cde_artifact_tests.xml
+- 2026-12-02T22:21:59.286+03:00 · 20261202T222136_d9fa1cde · manifest/sources_unchanged · **PASS** SHA-256
+- 2026-12-02T22:21:59.288+03:00 · 20261202T222136_d9fa1cde · artifacts/visual_review · **NOT_VERIFIED** Отдельное подтверждение текущих хэшей после просмотра
+- 2026-12-02T22:23:45.383+03:00 · 20261202T222136_d9fa1cde · report_revision/baseline_sha · **WARNING** Хэш исходного полного DOCX отличается от предыдущего manifest · Сверить текст и повторно отрендерить рабочую копию
+- 2026-12-02T22:24:31.105+03:00 · 20261202T222136_d9fa1cde · report_revision/preserved_package · **PASS** Правка только раздела 4 в текущем полном DOCX · Сверка XML и страниц с рабочей копией · FIXED_AND_RETESTED
+- 2026-12-02T22:25:21.606+03:00 · 20261202T222136_d9fa1cde · report_revision/style_refs · **WARNING** Ссылки на стили заголовков и таблиц изменены редактором в рабочем DOCX · Сопоставить идентификаторы по именам стилей
+- 2026-12-02T22:26:03.166+03:00 · 20261202T222136_d9fa1cde · report_revision/style_refs_probe · **FAIL** Свойство style_id возвращало стиль по умолчанию, а не неразрешённый ID · Сопоставить идентификаторы из XML
+- 2026-12-02T22:26:08.251+03:00 · 20261202T222136_d9fa1cde · report_revision/style_refs_probe · **PASS** Заголовки, таблицы и рендер полного отчёта · FIXED_AND_RETESTED
+- 2026-12-02T22:27:45.346+03:00 · 20261202T222136_d9fa1cde · report_revision/shadow_prices · **PASS** | 2 / 2  Сверка формул и итоговых отчётов · DOCX, PDF и metrics.json
+- 2026-12-02T22:27:45.867+03:00 · 20261202T222136_d9fa1cde · visual/figures/01_cvp.png · **PASS** SHA-256 412e7159c00e1fab53399a43d3a1719ad239873e4ecad5ace56ea90ac44e0729 · Три корня, нулевая линия и граница мощности видны. Пунктир отмечает условные объёмы.
+- 2026-12-02T22:27:45.867+03:00 · 20261202T222136_d9fa1cde · visual/figures/02_cobalt.png · **PASS** SHA-256 d5cc4b0e790ea86ced117f3c19e5d549232185443d8388203d7aac8ece730138 · Обе базы и три кривые различимы. Базовая цена и шкалы видны.
+- 2026-12-02T22:27:45.868+03:00 · 20261202T222136_d9fa1cde · visual/figures/03_margins.png · **PASS** SHA-256 a9a2e3f193f6747295f923cba504d93bdd2c90638e08eb7f4020824d22016627 · Легенда перенесена вправо и открывает столбец Co. Отрицательная маржа видна.
+- 2026-12-02T22:27:45.868+03:00 · 20261202T222136_d9fa1cde · visual/figures/04_logistics.png · **PASS** SHA-256 38712e0630e1801ae14c6019ed74b32cd630c1a6b0072fd658a68fbdf02bea5b · Три панели, зона сверх мощности, оптимум, нормы и граница q=1 читаются.
+- 2026-12-02T22:27:45.869+03:00 · 20261202T222136_d9fa1cde · visual/figures/05_risk.png · **PASS** SHA-256 d95b970399acc00d86bba54e904b6c01322aa0ae48989c3b2e6e9a3f552f76d9 · Полный диапазон, увеличенный хвост, маркер толлинга и линии риска различимы.
+- 2026-12-02T22:27:45.870+03:00 · 20261202T222136_d9fa1cde · visual/figures/06_contracts.png · **PASS** SHA-256 df5761ae064af94d7421f42f51b12d8745e0d8d43232d0e290612238ffa64b48 · Отрицательные NPV, две серии хвостовых метрик и нулевая линия видны.
+- 2026-12-02T22:27:45.871+03:00 · 20261202T222136_d9fa1cde · visual/Отчет_ЭА_6_полный.docx · **PASS** SHA-256 c5acaa3c7ed4f0dd3748d145a227396975c98277b3a0bc547489d1ca74b55091 · Документ открыт и отрендерен. Раздел о теневых ценах и пагинация проверены.
+- 2026-12-02T22:27:45.871+03:00 · 20261202T222136_d9fa1cde · visual/Отчет_ЭА_6_полный.pdf · **PASS** SHA-256 17dc3eef794937acc6580abf8039fd021056fd9681db48eea30e42474823d175 · Документ открыт и отрендерен. Раздел о теневых ценах и пагинация проверены.
+- 2026-12-02T22:27:45.872+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_01.png · **PASS** SHA-256 9586a66c3d421276896576b2ad6af4787661c21856c24a5c51f195c985c50099 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.872+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_02.png · **PASS** SHA-256 9be42a937ac0563eee29c509bd44346e6456e0f7579ca94816196a5d091a35fa · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.873+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_03.png · **PASS** SHA-256 3499d414826996283a6b1408a213e7816b6856ff014b45850477dfda327c5986 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.873+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_04.png · **PASS** SHA-256 1a3f2c74b101abd9685362658556024aa24ba7d23ad6b419fa2c5bbb49496c70 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.874+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_05.png · **PASS** SHA-256 26d108ca809b488823ee1600fba7fd5a281f7e289c9fa3ce44718655641c6a3e · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.874+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_06.png · **PASS** SHA-256 bddba923e12513fc5036a08e49aca852d956d993480bfcdd1d7913d246f7c347 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.875+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_07.png · **PASS** SHA-256 34004e65992ff3753c9e92d1569ba0df1cb1b05aa9396f281e1036b23df39c61 · Проверены таблица нормативов, н/д при 73 % и пояснение к затенённой области графика.
+- 2026-12-02T22:27:45.875+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_08.png · **PASS** SHA-256 d6bbeb262ffdf623250cf4908d8e31c25128144aaecdb43ce2eb973aa3434370 · Подраздел о теневых ценах, формулы, таблицы и три единицы оценки видны целиком.
+- 2026-12-02T22:27:45.876+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_09.png · **PASS** SHA-256 cd68242b5dff6e485050f371a1212158c9f8889440bed8059659f95b0aa9bfb1 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.876+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_10.png · **PASS** SHA-256 5d1ccd1823981b3fd5583039cd176f57c11ca56ee80f2c559b62c5b764b00580 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.877+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_11.png · **PASS** SHA-256 d9d36e3f88a853e5b878f48f276a60b8a5421db46ea908d6e736380d398af130 · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.877+03:00 · 20261202T222136_d9fa1cde · visual/review/full/page_12.png · **PASS** SHA-256 9fbaeb5a5d6115716472613fd175efc2f412ba813d51ef3a73d12078387c6d2e · Страница визуально проверена и совпала по SHA-256 с рендером исходного рабочего DOCX.
+- 2026-12-02T22:27:45.878+03:00 · 20261202T222136_d9fa1cde · visual/Доклад_руководству_ЭА_6.docx · **PASS** SHA-256 2081f3988554754257169756aa029165d0b4ec464c7b885bc3a9fac52254a48f · Документ открыт и отрендерен. Раздел о теневых ценах и пагинация проверены.
+- 2026-12-02T22:27:45.878+03:00 · 20261202T222136_d9fa1cde · visual/Доклад_руководству_ЭА_6.pdf · **PASS** SHA-256 013022e606b2639626a79a9799490926cf7607af80274b689a7cd89cc47d9baa · Документ открыт и отрендерен. Раздел о теневых ценах и пагинация проверены.
+- 2026-12-02T22:27:45.879+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_01.png · **PASS** SHA-256 43a064f3271447eef251d5e26de4d891b8316436c6e79a8a3eaef20717c74615 · На первой странице видны решение, таблица KPI и четыре числовых условия пересмотра.
+- 2026-12-02T22:27:45.879+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_02.png · **PASS** SHA-256 8284ee1af035ab582a95719f8f063dba84975eb5288e43d23e87451d1b99ba19 · Три порога безубыточности и график с анализом читаются и помещаются на одной странице.
+- 2026-12-02T22:27:45.880+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_03.png · **PASS** SHA-256 8cbc0572e8d2ad95cea57af17970c2d92c2086963c053ab7f323984c9efea325 · Сопоставление пулов, график и оговорка о запасах читаются. Страница целая.
+- 2026-12-02T22:27:45.881+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_04.png · **PASS** SHA-256 b675a3d8b7cb18b88a5b9a7c2295d0650eb99481068d7720674a8768bac164a3 · Видно различие между предельной оценкой и бюджетом на переход. Читаются таблица и график.
+- 2026-12-02T22:27:45.881+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_05.png · **PASS** SHA-256 aa70a9535e7a8ecb65cd2111d6cb742bba672d8f78d655116fb16fa842604408 · Таблица и график читаются. Годовой риск отделён от инвестиционного горизонта, точный OU прокомментирован.
+- 2026-12-02T22:27:45.882+03:00 · 20261202T222136_d9fa1cde · visual/review/memo/page_06.png · **PASS** SHA-256 e6be658e311e49b399907222651a89521f519cce24cc24e25a992c36ca04780c · Все четыре сценария и сравнение фиксированных и плавающих payables видны.
+- 2026-12-02T22:27:45.917+03:00 · 20261202T222136_d9fa1cde · visual/visual_review · **PASS** VISUAL_REVIEW_20261202.json

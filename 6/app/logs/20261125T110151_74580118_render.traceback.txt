@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\work\Economic analysis of knowledge‑intensive industries\6\app\src\orchestrator.py", line 66, in stage
+    value = fn()
+  File "C:\work\Economic analysis of knowledge‑intensive industries\6\app\src\orchestrator.py", line 193, in <lambda>
+    reports = self.stage("render", lambda: self.audit(paths, result), paths is not None)
+                                           ~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\work\Economic analysis of knowledge‑intensive industries\6\app\src\orchestrator.py", line 221, in audit
+    raise RuntimeError(f"{key}: нарушена целостность отчёта или пагинация")
+RuntimeError: full: нарушена целостность отчёта или пагинация

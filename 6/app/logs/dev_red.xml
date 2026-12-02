@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="1.908" timestamp="2026-11-25T10:39:42.642956+03:00" hostname="Lelikub_NVD"><testcase classname="" name="6.app.tests.test_core" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\work\Economic analysis of knowledge‑intensive industries\6\app\tests\test_core.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\ildar\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+6\app\tests\test_core.py:7: in &lt;module&gt;
+    from src.calculators.allocation import AllocationCalculator
+E   ModuleNotFoundError: No module named 'src'</error></testcase></testsuite></testsuites>
