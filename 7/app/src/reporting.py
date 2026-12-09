@@ -272,15 +272,14 @@ class ReportBuilder:
         self.table(("Площадка","LC при Z=0","LC при Z=3,5","Мин. покрытие"),
                    ((self.sites[site],fmt(r["first"]),fmt(r["last"]),pct(r["min_coverage"]))
                     for site,r in self.a["sensitivity"].items()))
-        self.figure("03_sensitivity","Стоимость доставки и покрытие на сетке Z","sensitivity.csv и ranking_inversions.csv")
+        self.figure("03_sensitivity","Стоимость доставки на сетке Z","sensitivity.csv и ranking_inversions.csv")
         changes = [r for r in self.a["inversions"] if r["metric"]=="landed"]
         items = [f'{r["site_a"]}/{r["site_b"]} при Z={fmt(r["z"],2)}' for r in changes]
         self.par("Смены порядка по стоимости: "+(", ".join(items) if items else "отсутствуют")+". "
                  "Пунктир указывает на пороги смены источника. Ступенчатый переход фиксируется по знакам с двух сторон. "
                  "Тарифные флаги, блокада и таможенные задержки в сетке зафиксированы на мирных значениях.")
         if all(v["min_coverage"]==1 for v in self.a["sensitivity"].values()):
-            self.par("При этих настройках покрытие всех трёх площадок остаётся 100% на всей сетке. "
-                     "График показывает совпадающие линии.")
+            self.par("При этих настройках покрытие спроса для всех трёх площадок составляет 100% на всей сетке Z от 0 до 3,5.")
         self.par("Границы сетки, экстремумы и подтверждённые смены рангов описаны в critical_points.csv. "
                  "Исторический максимум Z лежит за пределами сценарной сетки.")
 

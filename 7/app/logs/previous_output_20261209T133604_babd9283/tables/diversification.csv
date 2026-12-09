@@ -1,0 +1,13 @@
+﻿scenario,primary,backup,primary_coverage,coverage_union,additional_network_share
+1_baseline,USA,KOR,1.0,1.0,0.0
+1_baseline,USA,VNM,1.0,1.0,0.0
+2_gpr_spike_tariffs_roo,USA,KOR,1.0,1.0,0.0
+2_gpr_spike_tariffs_roo,USA,VNM,1.0,1.0,0.0
+3_chokepoint_blockade,USA,KOR,0.7000000000000001,0.7000000000000001,0.0
+3_chokepoint_blockade,USA,VNM,0.7000000000000001,0.7000000000000001,0.0
+4_precursor_export_embargo,USA,KOR,1.0,1.0,0.0
+4_precursor_export_embargo,USA,VNM,1.0,1.0,0.0
+5_test_subsidy_100pct,USA,KOR,1.0,1.0,0.0
+5_test_subsidy_100pct,USA,VNM,1.0,1.0,0.0
+6_test_ideal_yield,USA,KOR,1.0,1.0,0.0
+6_test_ideal_yield,USA,VNM,1.0,1.0,0.0

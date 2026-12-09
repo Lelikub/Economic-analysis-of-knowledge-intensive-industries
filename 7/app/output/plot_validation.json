@@ -7,7 +7,7 @@
     "labels": true,
     "frame": true,
     "finite_axes": true,
-    "visual_evidence": "visual_review_20261209T121805_cebdf4b7.json"
+    "visual_evidence": "visual_review_20261209T133604_babd9283.json"
   },
   {
     "file": "02_structure.png",
@@ -17,17 +17,17 @@
     "labels": true,
     "frame": true,
     "finite_axes": true,
-    "visual_evidence": "visual_review_20261209T121805_cebdf4b7.json"
+    "visual_evidence": "visual_review_20261209T133604_babd9283.json"
   },
   {
     "file": "03_sensitivity.png",
-    "sha256": "6b628d8352fc0bd9cd338989bf922b815c8cfafe773133978fd61663dd8c4d50",
+    "sha256": "18fdd7d85e0d1a82879953fee3f9a83fbfd17034ad1ace9a61e7fd37ffa6e3b1",
     "data_status": "PASS",
     "visual_status": "PASS",
     "labels": true,
     "frame": true,
     "finite_axes": true,
-    "visual_evidence": "visual_review_20261209T121805_cebdf4b7.json"
+    "visual_evidence": "visual_review_20261209T133604_babd9283.json"
   },
   {
     "file": "04_yield.png",
@@ -37,6 +37,6 @@
     "labels": true,
     "frame": true,
     "finite_axes": true,
-    "visual_evidence": "visual_review_20261209T121805_cebdf4b7.json"
+    "visual_evidence": "visual_review_20261209T133604_babd9283.json"
   }
 ]

@@ -70,3 +70,27 @@
 2026-12-09T12:19:32+03:00 | 20261209T121928_68cc4169 | calculation | network | INFO | 6_test_ideal_yield VNM OK  air=0 roo=0 unserved=
 2026-12-09T12:19:39+03:00 | 20261209T121928_68cc4169 | plots | plotting | INFO | 01_gpr, 02_structure, 03_sensitivity, 04_yield
 2026-12-09T12:19:49+03:00 | 20261209T121928_68cc4169 | finish | orchestrator | INFO | PARTIAL | C:\work\Economic analysis of knowledge‑intensive industries\7\app\logs\strict_smoke
+2026-12-09T13:36:04+03:00 | 20261209T133604_babd9283 | start | orchestrator | INFO | data=None template=C:\work\Economic analysis of knowledge‑intensive industries\end_template\Шаблон_отчета_ЭА_краткий_v2.docx output=C:\work\Economic analysis of knowledge‑intensive industries\7\app\output strict=False
+2026-12-09T13:36:04+03:00 | 20261209T133604_babd9283 | inputs | validation | INFO | {'plants': 3, 'markets': 7, 'supply': 9, 'routes': 21, 'scenarios': 6, 'gpr': 120}; SHA256 {'jurisdictions.json': '5490be001679c8cb35a858a37129c56adc61ee2c44a75d888b28680fc13d40e9', 'demand_markets.csv': '7c20a8b0a20e8fedeaf7a2949294ba7eab2f96853a6e2c6512e346447f09de88', 'inbound_supply.csv': 'b044233b726c16821a2da055e7a7fa554a420978bd66c7e84f0dd98eab9dd2f5', 'logistics_matrix.csv': '2400274e4763dd2ccc812b1b5a92606476d7d1b3b0d71f0a51eca728b42d1801', 'geopolitics_scenarios.json': '38d62d91d585166febd93bc57aa87611801b67d89b635b1f2331c6c5a3b65aa5', 'gpr_timeseries.csv': '5843917f6894f5cd59a84c18aeadc19f9f9e8b05b476603d04baaefc3b924ff4'}
+2026-12-09T13:36:04+03:00 | 20261209T133604_babd9283 | baseline | network | INFO | [('KOR', 1.0, 2178.1157260698737), ('USA', 1.0, 2889.60498995971), ('VNM', 1.0, 2088.5166850176042)]
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 1_baseline KOR OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 1_baseline USA OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 1_baseline VNM OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 2_gpr_spike_tariffs_roo KOR OK monomers_resins:JPN->CHN(RISK_THRESHOLD);pag_components:JPN->EUR(RISK_THRESHOLD) air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 2_gpr_spike_tariffs_roo USA OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 2_gpr_spike_tariffs_roo VNM OK monomers_resins:CHN->JPN(RISK_THRESHOLD);ultrapure_solvents:CHN->KOR(RISK_THRESHOLD) air=2 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 3_chokepoint_blockade KOR STOPPED monomers_resins:JPN->None(RISK_THRESHOLD);pag_components:JPN->EUR(RISK_THRESHOLD) air=0 roo=0 unserved=CHN:SHORTAGE;EUR:SHORTAGE;JPN:SHORTAGE;KOR:SHORTAGE;SEA:SHORTAGE;TWN:SHORTAGE;USA:SHORTAGE
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 3_chokepoint_blockade USA OK  air=3 roo=0 unserved=CHN:TOTAL_BLOCK
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 3_chokepoint_blockade VNM OK monomers_resins:CHN->JPN(EXPORT_BAN);ultrapure_solvents:CHN->KOR(EXPORT_BAN) air=6 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 4_precursor_export_embargo KOR STOPPED monomers_resins:JPN->None(RISK_THRESHOLD);pag_components:JPN->EUR(RISK_THRESHOLD) air=0 roo=0 unserved=CHN:SHORTAGE;EUR:SHORTAGE;JPN:SHORTAGE;KOR:SHORTAGE;SEA:SHORTAGE;TWN:SHORTAGE;USA:SHORTAGE
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 4_precursor_export_embargo USA OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 4_precursor_export_embargo VNM OK monomers_resins:CHN->JPN(EXPORT_BAN);ultrapure_solvents:CHN->KOR(EXPORT_BAN) air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 5_test_subsidy_100pct KOR OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 5_test_subsidy_100pct USA OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 5_test_subsidy_100pct VNM OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 6_test_ideal_yield KOR OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 6_test_ideal_yield USA OK  air=0 roo=0 unserved=
+2026-12-09T13:36:06+03:00 | 20261209T133604_babd9283 | calculation | network | INFO | 6_test_ideal_yield VNM OK  air=0 roo=0 unserved=
+2026-12-09T13:36:11+03:00 | 20261209T133604_babd9283 | plots | plotting | INFO | 01_gpr, 02_structure, 03_sensitivity, 04_yield
+2026-12-09T13:36:20+03:00 | 20261209T133604_babd9283 | finish | orchestrator | INFO | PARTIAL | C:\work\Economic analysis of knowledge‑intensive industries\7\app\output
+2026-12-09T13:36:50+03:00 | 20261209T133604_babd9283 | visual_review | final_audit | INFO | 24 reviewed artifacts; PARTIAL

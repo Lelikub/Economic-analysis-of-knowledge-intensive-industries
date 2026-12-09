@@ -84,7 +84,7 @@ class PlotBuilder:
         ax.set_ylim(0,max(bottom)*1.23)
         save("02_structure",fig,all(isclose(v,r["landed"],abs_tol=1e-8) for v,r in zip(bottom,rows) if isfinite(r["landed"])))
 
-        fig,(top,bot) = plt.subplots(2,1,figsize=(9,5.2),sharex=True,layout="constrained")
+        fig,ax = plt.subplots(figsize=(9,3.8),layout="constrained")
         valid = True
         for i,site in enumerate(sites):
             sr = [r for r in t["sensitivity"] if r["site"]==site]
@@ -93,18 +93,16 @@ class PlotBuilder:
             coverage = [r["coverage"]*100 for r in sr]
             switches = [j for j in range(1,len(sr)) if (sr[j]["switched_materials"],sr[j]["status"])
                         != (sr[j-1]["switched_materials"],sr[j-1]["status"])]
+            bounds = [0,*switches,len(xs)]
+            for k,(a,b) in enumerate(zip(bounds,bounds[1:])):
+                ax.plot(xs[a:b],lc[a:b],color=PALETTE[i],lw=2,
+                        label=NAMES.get(site,site) if k==0 else None)
             for j in switches:
-                top.axvline(xs[j-1],color=PALETTE[i],lw=0.9,ls=":",alpha=0.7)
-            for ax,ys in ((top,lc),(bot,coverage)):
-                bounds = [0,*switches,len(xs)]
-                for k,(a,b) in enumerate(zip(bounds,bounds[1:])):
-                    ax.plot(xs[a:b],ys[a:b],color=PALETTE[i],lw=2,
-                            label=NAMES.get(site,site) if k==0 else None)
-                    if k and isfinite(ys[a]):
-                        ax.scatter(xs[a],ys[a],s=22,facecolors="white",edgecolor=PALETTE[i],zorder=4)
-                for j in switches:
-                    if isfinite(ys[j-1]):
-                        ax.scatter(xs[j-1],ys[j-1],s=15,color=PALETTE[i],zorder=4)
+                ax.axvline(xs[j-1],color=PALETTE[i],lw=0.9,ls=":",alpha=0.7)
+                if isfinite(lc[j]):
+                    ax.scatter(xs[j],lc[j],s=22,facecolors="white",edgecolor=PALETTE[i],zorder=4)
+                if isfinite(lc[j-1]):
+                    ax.scatter(xs[j-1],lc[j-1],s=15,color=PALETTE[i],zorder=4)
             valid &= len(xs)==36 and xs==sorted(set(xs)) and all(0<=v<=100 for v in coverage)
             for kind,j in (("LEFT_EDGE",0),("RIGHT_EDGE",-1)):
                 points.append(dict(series=site,x=xs[j],y=lc[j] if isfinite(lc[j]) else None,kind=kind,
@@ -118,11 +116,10 @@ class PlotBuilder:
                 points.append(dict(series=f'{r["site_a"]}/{r["site_b"]}',x=r["z"],y=r["residual"],kind=r["kind"],
                     method="Brent on same state" if r["kind"]=="ROOT" else "left and right signs across regime change",
                     status="CONFIRMED",meaning="Landed difference, USD/kg; jump has no zero"))
-        top.set(title="Чувствительность к Z при мирной настройке прочих факторов",ylabel="Долл. США / кг")
-        top.legend(frameon=False,ncol=3,loc="upper left")
-        bot.set(xlabel="Сценарный Z, σ",ylabel="Обеспеченный спрос, %",ylim=(-5,110),xlim=(0,3.5))
+        ax.set(title="Чувствительность стоимости доставки к Z",xlabel="Сценарный Z, σ",
+               ylabel="Долл. США / кг",xlim=(0,3.5))
+        ax.legend(frameon=False,ncol=3,loc="upper left")
         if all(r["coverage"] == 1 for r in t["sensitivity"]):
-            bot.text(0.10,84,"Все три площадки: 100% на всей сетке",color="#32495a")
             points.append(dict(series="coverage_all",x="0..3.5",y=100,kind="GRID_PLATEAU",
                                method="all sampled coverage values identical",status="CONFIRMED",
                                meaning="Coverage, percent"))
