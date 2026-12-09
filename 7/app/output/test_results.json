@@ -1,0 +1,18 @@
+{
+  "core": {
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "stdout_stderr": "20261209T121805_cebdf4b7_core.txt",
+    "junit": "20261209T121805_cebdf4b7_core.xml"
+  },
+  "artifacts": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "stdout_stderr": "20261209T121805_cebdf4b7_artifact.txt",
+    "junit": "20261209T121805_cebdf4b7_artifact.xml"
+  }
+}

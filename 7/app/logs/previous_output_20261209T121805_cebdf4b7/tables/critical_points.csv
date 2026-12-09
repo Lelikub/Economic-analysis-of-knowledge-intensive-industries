@@ -1,0 +1,30 @@
+﻿series,x,y,kind,method,status,meaning
+KOR,2020-01-01,2.356414792686911,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2020-01-01..2020-01-01
+KOR,2022-03-01,8.230911113864206,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2022-01-01..2022-04-01
+KOR,2023-10-01,1.7902197397081898,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2023-10-01..2023-10-01
+KOR,2025-06-01,3.944580419461227,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2025-05-01..2025-06-01
+KOR,2026-03-01,6.932784178789783,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2026-03-01..2026-04-01
+USA,2020-01-01,2.356414792686911,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2020-01-01..2020-01-01
+USA,2022-03-01,8.230911113864206,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2022-01-01..2022-04-01
+USA,2025-06-01,3.944580419461227,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2025-06-01..2025-06-01
+USA,2026-03-01,6.932784178789783,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2026-03-01..2026-04-01
+VNM,2020-01-01,2.356414792686911,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2020-01-01..2020-01-01
+VNM,2022-03-01,8.230911113864206,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2021-12-01..2022-04-01
+VNM,2023-10-01,1.7902197397081898,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2023-10-01..2023-10-01
+VNM,2025-06-01,3.944580419461227,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2025-05-01..2025-06-01
+VNM,2026-03-01,6.932784178789783,EPISODE_PEAK,max Z in strict threshold episode,CONFIRMED,2026-03-01..2026-04-01
+KOR,0.0,2178.1157260698737,LEFT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+KOR,3.5,3642.2645137888194,RIGHT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+KOR,0.0,2178.1157260698737,GRID_MIN,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+KOR,3.5,3642.2645137888194,GRID_MAX,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+USA,0.0,2889.60498995971,LEFT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+USA,3.5,3309.8522422848223,RIGHT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+USA,0.0,2889.60498995971,GRID_MIN,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+USA,3.5,3309.8522422848223,GRID_MAX,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+VNM,0.0,2088.5166850176042,LEFT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+VNM,3.5,4315.37861519924,RIGHT_EDGE,sampled domain endpoint,CONFIRMED,"Landed, USD/kg"
+VNM,0.0,2088.5166850176042,GRID_MIN,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+VNM,3.5,4315.37861519924,GRID_MAX,finite grid comparison,CONFIRMED,"Landed, USD/kg"
+KOR/USA,1.5,,JUMP,left and right signs across regime change,CONFIRMED,"Landed difference, USD/kg; jump has no zero"
+KOR/VNM,1.4,,JUMP,left and right signs across regime change,CONFIRMED,"Landed difference, USD/kg; jump has no zero"
+USA/VNM,1.4,,JUMP,left and right signs across regime change,CONFIRMED,"Landed difference, USD/kg; jump has no zero"

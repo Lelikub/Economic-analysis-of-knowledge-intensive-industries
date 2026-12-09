@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+.output_*
+logs/*_tmp/
+logs/*_r7/

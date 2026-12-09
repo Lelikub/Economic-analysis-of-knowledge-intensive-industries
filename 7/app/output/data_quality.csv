@@ -1,0 +1,62 @@
+﻿check,status,detail
+sites,PASS,"['KOR', 'USA', 'VNM']"
+plant_keys,PASS,"3 rows, 3 unique"
+market_keys,PASS,"7 rows, 7 unique"
+route_keys,PASS,"21 rows, 21 unique"
+route_coverage,PASS,missing []; extra []
+supply_keys,PASS,"9 rows, 9 unique"
+supply_coverage,PASS,"['monomers_resins', 'pag_components', 'ultrapure_solvents']"
+demand_weights,PASS,1.00
+site:KOR,PASS,
+site:USA,PASS,
+site:VNM,PASS,
+market:CHN,PASS,
+market:TWN,PASS,
+market:KOR,PASS,
+market:JPN,PASS,
+market:USA,PASS,
+market:EUR,PASS,
+market:SEA,PASS,
+supply:USA:monomers_resins,PASS,
+supply:USA:pag_components,PASS,
+supply:USA:ultrapure_solvents,PASS,
+supply:KOR:monomers_resins,PASS,
+supply:KOR:pag_components,PASS,
+supply:KOR:ultrapure_solvents,PASS,
+supply:VNM:monomers_resins,PASS,
+supply:VNM:pag_components,PASS,
+supply:VNM:ultrapure_solvents,PASS,
+route:USA:CHN,PASS,
+route:USA:TWN,PASS,
+route:USA:KOR,PASS,
+route:USA:JPN,PASS,
+route:USA:USA,PASS,
+route:USA:EUR,PASS,
+route:USA:SEA,PASS,
+route:KOR:CHN,PASS,
+route:KOR:TWN,PASS,
+route:KOR:KOR,PASS,
+route:KOR:JPN,PASS,
+route:KOR:USA,PASS,
+route:KOR:EUR,PASS,
+route:KOR:SEA,PASS,
+route:VNM:CHN,PASS,
+route:VNM:TWN,PASS,
+route:VNM:KOR,PASS,
+route:VNM:JPN,PASS,
+route:VNM:USA,PASS,
+route:VNM:EUR,PASS,
+route:VNM:SEA,PASS,
+scenario_keys,PASS,"6 rows, 6 unique"
+baseline,PASS,
+scenario:1_baseline,PASS,
+scenario:2_gpr_spike_tariffs_roo,PASS,
+scenario:3_chokepoint_blockade,PASS,
+scenario:4_precursor_export_embargo,PASS,
+scenario:5_test_subsidy_100pct,PASS,
+scenario:6_test_ideal_yield,PASS,
+roo,PASS,
+gpr_keys,PASS,"120 rows, 120 unique"
+gpr_dates,PASS,
+gpr_month_gaps,PASS,
+gpr_values,PASS,

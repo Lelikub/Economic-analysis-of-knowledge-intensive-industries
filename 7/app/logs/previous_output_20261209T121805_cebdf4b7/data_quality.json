@@ -1,0 +1,307 @@
+[
+  {
+    "check": "sites",
+    "status": "PASS",
+    "detail": "['KOR', 'USA', 'VNM']"
+  },
+  {
+    "check": "plant_keys",
+    "status": "PASS",
+    "detail": "3 rows, 3 unique"
+  },
+  {
+    "check": "market_keys",
+    "status": "PASS",
+    "detail": "7 rows, 7 unique"
+  },
+  {
+    "check": "route_keys",
+    "status": "PASS",
+    "detail": "21 rows, 21 unique"
+  },
+  {
+    "check": "route_coverage",
+    "status": "PASS",
+    "detail": "missing []; extra []"
+  },
+  {
+    "check": "supply_keys",
+    "status": "PASS",
+    "detail": "9 rows, 9 unique"
+  },
+  {
+    "check": "supply_coverage",
+    "status": "PASS",
+    "detail": "['monomers_resins', 'pag_components', 'ultrapure_solvents']"
+  },
+  {
+    "check": "demand_weights",
+    "status": "PASS",
+    "detail": "1.00"
+  },
+  {
+    "check": "site:KOR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "site:USA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "site:VNM",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:CHN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:TWN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:KOR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:JPN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:USA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:EUR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "market:SEA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:USA:monomers_resins",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:USA:pag_components",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:USA:ultrapure_solvents",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:KOR:monomers_resins",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:KOR:pag_components",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:KOR:ultrapure_solvents",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:VNM:monomers_resins",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:VNM:pag_components",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "supply:VNM:ultrapure_solvents",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:CHN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:TWN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:KOR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:JPN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:USA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:EUR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:USA:SEA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:CHN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:TWN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:KOR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:JPN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:USA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:EUR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:KOR:SEA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:CHN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:TWN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:KOR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:JPN",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:USA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:EUR",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "route:VNM:SEA",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario_keys",
+    "status": "PASS",
+    "detail": "6 rows, 6 unique"
+  },
+  {
+    "check": "baseline",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:1_baseline",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:2_gpr_spike_tariffs_roo",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:3_chokepoint_blockade",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:4_precursor_export_embargo",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:5_test_subsidy_100pct",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "scenario:6_test_ideal_yield",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "roo",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "gpr_keys",
+    "status": "PASS",
+    "detail": "120 rows, 120 unique"
+  },
+  {
+    "check": "gpr_dates",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "gpr_month_gaps",
+    "status": "PASS",
+    "detail": ""
+  },
+  {
+    "check": "gpr_values",
+    "status": "PASS",
+    "detail": ""
+  }
+]

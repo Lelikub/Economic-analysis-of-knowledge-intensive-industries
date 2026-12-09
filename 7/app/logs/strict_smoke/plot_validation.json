@@ -1,0 +1,38 @@
+[
+  {
+    "file": "01_gpr.png",
+    "sha256": "8427e94d34787e2f61a9f56bfce41191ca990940dc348f535bb7422b6500098d",
+    "data_status": "PASS",
+    "visual_status": "NOT_VERIFIED",
+    "labels": true,
+    "frame": true,
+    "finite_axes": true
+  },
+  {
+    "file": "02_structure.png",
+    "sha256": "98da17112d24eef74eb0e6229ced30f0ea2d5690255c89f7a45844478351354e",
+    "data_status": "PASS",
+    "visual_status": "NOT_VERIFIED",
+    "labels": true,
+    "frame": true,
+    "finite_axes": true
+  },
+  {
+    "file": "03_sensitivity.png",
+    "sha256": "6b628d8352fc0bd9cd338989bf922b815c8cfafe773133978fd61663dd8c4d50",
+    "data_status": "PASS",
+    "visual_status": "NOT_VERIFIED",
+    "labels": true,
+    "frame": true,
+    "finite_axes": true
+  },
+  {
+    "file": "04_yield.png",
+    "sha256": "741484cf10153b38aa09370382627bb05c947d9f22e108547d2a23740b7c1aaa",
+    "data_status": "PASS",
+    "visual_status": "NOT_VERIFIED",
+    "labels": true,
+    "frame": true,
+    "finite_axes": true
+  }
+]

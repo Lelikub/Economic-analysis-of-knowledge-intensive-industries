@@ -1,0 +1,18 @@
+{
+  "core": {
+    "passed": 14,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "stdout_stderr": "20261209T121928_68cc4169_core.txt",
+    "junit": "20261209T121928_68cc4169_core.xml"
+  },
+  "artifacts": {
+    "passed": 5,
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "stdout_stderr": "20261209T121928_68cc4169_artifact.txt",
+    "junit": "20261209T121928_68cc4169_artifact.xml"
+  }
+}

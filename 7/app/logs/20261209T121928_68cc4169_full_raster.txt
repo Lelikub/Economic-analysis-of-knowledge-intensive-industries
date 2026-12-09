@@ -1,0 +1,3 @@
+Rendered 9 PDF pages
+
+--- stderr ---

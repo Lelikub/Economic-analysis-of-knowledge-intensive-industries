@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="11" failures="3" skipped="0" tests="14" time="0.218" timestamp="2026-12-09T12:03:23.287777+03:00" hostname="Lelikub_NVD"><testcase classname="7.app.tests.test_core" name="test_a_stopped[baseline_utilization]" time="0.002"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_a_stopped[baseline_yield]" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_b_shelf_life[60-2-SURFACE]" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_b_shelf_life[61-2-AIR]" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_b_shelf_life[61-61-UNSERVED]" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_c_roo_and_replacement" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_d_full_grant" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_gpr_causal_windows" time="0.001"><failure message="ModuleNotFoundError: No module named 'src'">def test_gpr_causal_windows():
+&gt;       from src.calculators.gpr import calibrate
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:81: ModuleNotFoundError</failure></testcase><testcase classname="7.app.tests.test_core" name="test_repeatability_and_order" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_unit_yield_and_utilization" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_zero_weight_and_blocked_market" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_wrong_weights_duplicate_and_missing_route" time="0.001"><error message="failed on setup with &quot;ModuleNotFoundError: No module named 'src'&quot;">@pytest.fixture
+    def case():
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:13: ModuleNotFoundError</error></testcase><testcase classname="7.app.tests.test_core" name="test_invalid_schema" time="0.005"><failure message="ModuleNotFoundError: No module named 'src'">tmp_path = WindowsPath('C:/work/Economic analysis of knowledge‑intensive industries/7/app/logs/red_tmp/test_invalid_schema0')
+
+    def test_invalid_schema(tmp_path):
+        import shutil
+&gt;       from src.loaders import InputLoader
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:132: ModuleNotFoundError</failure></testcase><testcase classname="7.app.tests.test_core" name="test_inversions" time="0.001"><failure message="ModuleNotFoundError: No module named 'src'">def test_inversions():
+&gt;       from src.services import find_pair_events
+E       ModuleNotFoundError: No module named 'src'
+
+7\app\tests\test_core.py:142: ModuleNotFoundError</failure></testcase></testsuite></testsuites>
