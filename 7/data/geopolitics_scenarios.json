@@ -1,0 +1,131 @@
+{
+  "rules_of_origin_config": {
+    "restricted_material_origins": [
+      "CHN"
+    ],
+    "foreign_content_threshold_share": 0.45,
+    "non_substantial_transformation_modes": [
+      "blending_purification_only"
+    ],
+    "punitive_origin_tariffs_by_market": {
+      "USA": 0.5,
+      "EUR": 0.25
+    }
+  },
+  "scenarios": {
+    "1_baseline": {
+      "title_ru": "1. Базовый (мирный) сценарий",
+      "z_gpr": 0.0,
+      "detour_days_by_chokepoint": {},
+      "customs_delay_days": 0,
+      "war_risk_insurance_add": 0.0,
+      "freight_mult": 1.0,
+      "export_ban_origins": [],
+      "roo_strict_enforcement": false,
+      "blocked_chokepoints_sea": [],
+      "blocked_corridors_total": [],
+      "tariff_overrides": {},
+      "subsidy_override_pct": null,
+      "yield_override": null
+    },
+    "2_gpr_spike_tariffs_roo": {
+      "title_ru": "2. Шок GPR (Z=2.0) + торговая война + жёсткий контроль RoO",
+      "z_gpr": 2.0,
+      "detour_days_by_chokepoint": {
+        "Malacca_South_China_Sea": 24,
+        "Malacca_Suez_Red_Sea": 28,
+        "Suez_Red_Sea": 22,
+        "Taiwan_Strait_East_China": 18,
+        "Transpacific_East_China": 15
+      },
+      "customs_delay_days": 5,
+      "war_risk_insurance_add": 0.018,
+      "freight_mult": 1.6,
+      "export_ban_origins": [],
+      "roo_strict_enforcement": true,
+      "blocked_chokepoints_sea": [],
+      "blocked_corridors_total": [],
+      "tariff_overrides": {
+        "USA->CHN": 0.35,
+        "KOR->CHN": 0.08
+      },
+      "subsidy_override_pct": null,
+      "yield_override": null
+    },
+    "3_chokepoint_blockade": {
+      "title_ru": "3. Морская блокада проливов Южно-Китайского и Восточно-Китайского морей",
+      "z_gpr": 2.6,
+      "detour_days_by_chokepoint": {
+        "Suez_Red_Sea": 25
+      },
+      "customs_delay_days": 7,
+      "war_risk_insurance_add": 0.028,
+      "freight_mult": 2.0,
+      "export_ban_origins": [
+        "CHN"
+      ],
+      "roo_strict_enforcement": true,
+      "blocked_chokepoints_sea": [
+        "Malacca_South_China_Sea",
+        "Malacca_Suez_Red_Sea",
+        "Taiwan_Strait_East_China",
+        "Transpacific_East_China"
+      ],
+      "blocked_corridors_total": [
+        "USA->CHN"
+      ],
+      "tariff_overrides": {},
+      "subsidy_override_pct": null,
+      "yield_override": null
+    },
+    "4_precursor_export_embargo": {
+      "title_ru": "4. Экспортные запреты на химические прекурсоры из КНР",
+      "z_gpr": 1.7,
+      "detour_days_by_chokepoint": {
+        "Malacca_South_China_Sea": 10
+      },
+      "customs_delay_days": 4,
+      "war_risk_insurance_add": 0.008,
+      "freight_mult": 1.25,
+      "export_ban_origins": [
+        "CHN"
+      ],
+      "roo_strict_enforcement": true,
+      "blocked_chokepoints_sea": [],
+      "blocked_corridors_total": [],
+      "tariff_overrides": {},
+      "subsidy_override_pct": null,
+      "yield_override": null
+    },
+    "5_test_subsidy_100pct": {
+      "title_ru": "5. Тест-кейс: 100% государственная субсидия на CAPEX",
+      "z_gpr": 0.0,
+      "detour_days_by_chokepoint": {},
+      "customs_delay_days": 0,
+      "war_risk_insurance_add": 0.0,
+      "freight_mult": 1.0,
+      "export_ban_origins": [],
+      "roo_strict_enforcement": false,
+      "blocked_chokepoints_sea": [],
+      "blocked_corridors_total": [],
+      "tariff_overrides": {},
+      "subsidy_override_pct": 1.0,
+      "yield_override": null
+    },
+    "6_test_ideal_yield": {
+      "title_ru": "6. Тест-кейс: Идеальный выход годной продукции (Yield = 100%)",
+      "z_gpr": 0.0,
+      "detour_days_by_chokepoint": {},
+      "customs_delay_days": 0,
+      "war_risk_insurance_add": 0.0,
+      "freight_mult": 1.0,
+      "export_ban_origins": [],
+      "roo_strict_enforcement": false,
+      "blocked_chokepoints_sea": [],
+      "blocked_corridors_total": [],
+      "tariff_overrides": {},
+      "subsidy_override_pct": null,
+      "yield_override": 1.0
+    }
+  }
+}

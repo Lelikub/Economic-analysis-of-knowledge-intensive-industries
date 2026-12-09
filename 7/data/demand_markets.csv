@@ -1,0 +1,8 @@
+market_code,market_name_ru,demand_share,market_price_usd_per_kg,total_shelf_life_days,min_remaining_shelf_life_days
+CHN,Китай,0.3,4200.0,120,60
+TWN,Тайвань,0.17,4200.0,120,60
+KOR,Южная Корея,0.16,4200.0,120,60
+JPN,Япония,0.14,4200.0,120,60
+USA,США,0.1,4200.0,120,60
+EUR,Европейский союз,0.08,4200.0,120,60
+SEA,Юго-Восточная Азия (Сингапур/Малайзия),0.05,4200.0,120,60

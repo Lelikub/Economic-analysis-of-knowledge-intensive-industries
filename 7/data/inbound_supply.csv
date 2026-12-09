@@ -1,0 +1,10 @@
+target_plant,material_id,material_name_ru,origin_country,base_price_usd_per_kg_load,inbound_transit_days,inbound_freight_usd_per_kg_load,inbound_tariff_base,chokepoint_exposed,export_control_risk_flag,alt_supplier_price_mult,alt_purification_usd_per_kg_load,alt_yield_penalty
+USA,monomers_resins,Полимерные смолы и мономеры,JPN,320.0,18,16.0,0.0,True,False,1.25,90.0,0.04
+USA,pag_components,Фотогенераторы кислоты,EUR,160.0,16,12.0,0.02,False,False,1.2,60.0,0.03
+USA,ultrapure_solvents,Сверхчистые растворители,USA,110.0,2,5.0,0.0,False,False,1.1,20.0,0.01
+KOR,monomers_resins,Полимерные смолы и мономеры,JPN,290.0,4,8.0,0.0,False,True,1.3,110.0,0.05
+KOR,pag_components,Фотогенераторы кислоты,JPN,145.0,4,6.0,0.0,False,True,1.25,70.0,0.04
+KOR,ultrapure_solvents,Сверхчистые растворители,KOR,95.0,1,3.0,0.0,False,False,1.1,15.0,0.01
+VNM,monomers_resins,Полимерные смолы и мономеры,CHN,250.0,6,12.0,0.0,True,True,1.45,160.0,0.09
+VNM,pag_components,Фотогенераторы кислоты,JPN,150.0,10,14.0,0.02,True,False,1.25,80.0,0.04
+VNM,ultrapure_solvents,Сверхчистые растворители,CHN,85.0,6,8.0,0.0,True,True,1.3,50.0,0.03
